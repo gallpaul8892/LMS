@@ -2,6 +2,7 @@
   "historyMonths": 3,
   "keepDays": 120,
   "maxRounds": 5,
+  "fixtureDaysAhead": 14,
   "requestDelayMs": 400,
   "leagues": [
     { "key": "premier-league",         "name": "Premier League",                "country": "England",  "slug": "premier-league" },

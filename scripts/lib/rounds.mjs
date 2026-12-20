@@ -8,15 +8,33 @@ import { ukDate, addDays } from './util.mjs';
 
 const shape = r => ({ id: r.id, ko: r.ko, day: ukDate(r.ko), h: r.hn, a: r.an, hs: r.hs, as: r.as });
 
+/** Half a round = teams / 4 matches (a full round is teams / 2). Teams counted from the newest 45 days of results. */
+export function halfRound(results) {
+  if (!results.length) return 1;
+  const latest = results.map(r => ukDate(r.ko)).sort().at(-1);
+  const teams = new Set();
+  for (const r of results) if (ukDate(r.ko) >= addDays(latest, -45)) { teams.add(r.h); teams.add(r.a); }
+  return Math.max(1, Math.floor(teams.size / 4));
+}
+
+/** The next round: upcoming fixtures from the first match day, joined to following days (consecutive, or within 3 days if the round is still small). */
+export function nextRound(fixtures, minSize) {
+  const fx = fixtures.map(f => ({ id: f.id, ko: f.ko, day: f.day, h: f.hn, a: f.an })).sort((a, b) => a.ko.localeCompare(b.ko) || a.id.localeCompare(b.id));
+  if (!fx.length) return null;
+  const out = [];
+  for (const f of fx) {
+    const gap = out.length && f.day > addDays(out.at(-1).day, 1);
+    if (gap && (out.length >= minSize || f.day > addDays(out.at(-1).day, 3))) break;
+    out.push(f);
+  }
+  return { from: out[0].day, to: out.at(-1).day, matches: out };
+}
+
 export function buildRounds(results, today, maxRounds = 5) {
   const ms = results.filter(r => r.hs !== null && r.as !== null).map(shape).sort((a, b) => a.ko.localeCompare(b.ko) || a.id.localeCompare(b.id));
   if (!ms.length) return [];
 
-  // half a round = teams / 4 matches (a full round is teams / 2)
-  const latest = ms.at(-1).day;
-  const teams = new Set();
-  for (const r of results) if (ukDate(r.ko) >= addDays(latest, -45)) { teams.add(r.h); teams.add(r.a); }
-  const minSize = Math.max(1, Math.floor(teams.size / 4));
+  const minSize = halfRound(results);
 
   // clusters of consecutive match days
   const clusters = [];

@@ -113,3 +113,5 @@ h2 .lgc { font-size: 13px; font-weight: 400; margin-left: 6px; }
   .match.res { grid-template-columns: 1fr 70px 1fr; }
   .match.res .time { grid-column: 1 / -1; }
 }
+.win { color: var(--accent); }
+.small { font-size: 13px; margin: 6px 0 0; }

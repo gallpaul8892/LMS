@@ -46,6 +46,41 @@ function filterMatches(list) {
   return q ? list.filter(m => m.h.toLowerCase().includes(q) || m.a.toLowerCase().includes(q)) : list;
 }
 
+function fixtureRow(m) {
+  return `<div class="match res">
+    <span class="time">${fmtTime(m.ko)}</span>
+    <span class="team home"><span class="nm">${esc(m.h)}</span></span>
+    <span class="score"><span class="pts muted">v</span></span>
+    <span class="team"><span class="nm">${esc(m.a)}</span></span>
+  </div>`;
+}
+
+// Winning teams of a round: one line per win, plus a count of draws.
+function winnersBlock(l, r) {
+  const ms = filterMatches(r.matches);
+  const wins = ms.filter(m => m.hs !== m.as).map(m => (m.hs > m.as ? { w: m.h, l: m.a, s: `${m.hs}–${m.as}` } : { w: m.a, l: m.h, s: `${m.as}–${m.hs}` }));
+  const draws = ms.length - wins.length;
+  if (!ms.length) return '';
+  return `<h3>${esc(l.name)} <span class="muted">· ${r.partial ? 'round in progress' : 'previous round'}, ${range(r)}</span></h3>
+  <div class="tbl"><table><tbody>${wins.map(w => `<tr><td class="l"><b class="win">${esc(w.w)}</b> <span class="muted">beat ${esc(w.l)}</span></td><td>${w.s}</td></tr>`).join('')
+    || `<tr><td class="l muted">No winners — every match was drawn.</td><td></td></tr>`}</tbody></table></div>
+  ${draws ? `<p class="muted small">${draws} draw${draws > 1 ? 's' : ''} not listed.</p>` : ''}`;
+}
+
+function nextBlock(l) {
+  const n = l.next;
+  const ms = n ? (state.q.trim() ? n.matches.filter(m => m.h.toLowerCase().includes(state.q.trim().toLowerCase()) || m.a.toLowerCase().includes(state.q.trim().toLowerCase())) : n.matches) : [];
+  if (n && !ms.length) return '';
+  let h = `<h3>${esc(l.name)}${n ? ` <span class="muted">· ${range(n)}</span>` : ''}</h3>`;
+  if (!n) return state.q.trim() ? '' : h + `<div class="empty">No fixtures announced yet.</div>`;
+  let day = '';
+  for (const m of ms) {
+    if (m.day !== day) { day = m.day; h += `<div class="lgname">${fmtDay(day)}</div>`; }
+    h += fixtureRow(m);
+  }
+  return h;
+}
+
 function renderResults() {
   const el = $('#results');
   if (!D) return (el.innerHTML = `<div class="empty">No data yet. Run the <b>Update</b> workflow in GitHub Actions first.</div>`);
@@ -62,6 +97,12 @@ function renderResults() {
     <div class="stat"><b>${latest.length ? (goals / latest.length).toFixed(2) : '–'}</b><span>goals per game</span></div>
     <div class="stat"><b>${hw} / ${dr} / ${aw}</b><span>home wins / draws / away wins</span></div>
   </div>`;
+
+  const win = view.filter(l => l.rounds[0]).map(l => winnersBlock(l, l.rounds[0])).join('');
+  html += `<h2>Winning teams · previous round</h2>${win || `<div class="empty">${state.q ? `No winning team matches “${esc(state.q)}”.` : 'No results stored yet.'}</div>`}`;
+  const nxt = view.map(nextBlock).join('');
+  html += `<h2>Next round fixtures</h2>${nxt || `<div class="empty">No fixtures match “${esc(state.q)}”.</div>`}`;
+  html += `<h2>Results</h2>`;
 
   let shown = 0;
   for (const l of view) {
@@ -80,7 +121,7 @@ function renderResults() {
       return h;
     }).join('');
     if (!body && state.q) continue;
-    html += `<h2>${esc(l.name)} <span class="muted lgc">${esc(l.country)}</span></h2>`;
+    html += `<h3>${esc(l.name)} <span class="muted">· ${esc(l.country)}</span></h3>`;
     html += body || `<div class="empty">No results stored for this league yet.</div>`;
     if (l.rounds.length > n) html += `<div class="row"><button class="btn" data-more="${l.key}">Show an earlier round</button></div>`;
   }
