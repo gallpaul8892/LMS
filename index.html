@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Results — English & Scottish leagues</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1><a href="./" class="home">Latest Results</a></h1>
+      <p class="sub" id="meta">Loading…</p>
+    </div>
+    <div class="filters">
+      <select id="league"><option value="">All my leagues</option></select>
+      <input id="search" type="search" placeholder="Find a team…">
+    </div>
+  </div>
+  <nav class="wrap tabs" id="tabs">
+    <button data-tab="results" class="on">Results</button>
+    <button data-tab="prefs">Preferences</button>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="results" class="tab on"></section>
+  <section id="prefs" class="tab"></section>
+</main>
+
+<footer class="wrap"><a href="./">Results</a> · <a href="about.html">About</a><br>Data: BBC Sport scores &amp; fixtures. Updated twice a day.</footer>
+<script src="app.js"></script>
+</body>
+</html>

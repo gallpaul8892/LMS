@@ -1,0 +1,36 @@
+name: Update (twice daily)
+
+on:
+  schedule:
+    # 07:23 and 22:47 UTC every day: the morning run picks up late/overnight results,
+    # the late run collects the day's matches.
+    - cron: '23 7 * * *'
+    - cron: '47 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull latest results and build rounds
+        run: node scripts/update.mjs
+      - name: Commit run output
+        run: |
+          git config user.name "lms-bot"
+          git config user.email "lms-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Update $(date -u +%F-%H%M)"
+          git pull --rebase --autostash
+          git push
