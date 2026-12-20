@@ -47,6 +47,7 @@ function filterMatches(list) {
 }
 
 function fixtureRow(m) {
+  if (m.hs != null) return matchRow(m); // already played: show the score
   return `<div class="match res">
     <span class="time">${fmtTime(m.ko)}</span>
     <span class="team home"><span class="nm">${esc(m.h)}</span></span>
@@ -61,18 +62,20 @@ function winnersBlock(l, r) {
   const wins = ms.filter(m => m.hs !== m.as).map(m => (m.hs > m.as ? { w: m.h, l: m.a, s: `${m.hs}–${m.as}` } : { w: m.a, l: m.h, s: `${m.as}–${m.hs}` }));
   const draws = ms.length - wins.length;
   if (!ms.length) return '';
-  return `<h3>${esc(l.name)} <span class="muted">· ${r.partial ? 'round in progress' : 'previous round'}, ${range(r)}</span></h3>
+  return `<h3>${esc(l.name)} <span class="muted">· previous round, ${range(r)}</span></h3>
   <div class="tbl"><table><tbody>${wins.map(w => `<tr><td class="l"><b class="win">${esc(w.w)}</b> <span class="muted">beat ${esc(w.l)}</span></td><td>${w.s}</td></tr>`).join('')
     || `<tr><td class="l muted">No winners — every match was drawn.</td><td></td></tr>`}</tbody></table></div>
   ${draws ? `<p class="muted small">${draws} draw${draws > 1 ? 's' : ''} not listed.</p>` : ''}`;
 }
 
 function nextBlock(l) {
-  const n = l.next;
-  const ms = n ? (state.q.trim() ? n.matches.filter(m => m.h.toLowerCase().includes(state.q.trim().toLowerCase()) || m.a.toLowerCase().includes(state.q.trim().toLowerCase())) : n.matches) : [];
+  const n = l.current || l.next;   // a part-played round stays here, with scores, until it is complete
+  const q = state.q.trim().toLowerCase();
+  const ms = n ? (q ? n.matches.filter(m => m.h.toLowerCase().includes(q) || m.a.toLowerCase().includes(q)) : n.matches) : [];
   if (n && !ms.length) return '';
-  let h = `<h3>${esc(l.name)}${n ? ` <span class="muted">· ${range(n)}</span>` : ''}</h3>`;
-  if (!n) return state.q.trim() ? '' : h + `<div class="empty">No fixtures announced yet.</div>`;
+  const tag = l.current ? `round in play, ${l.current.played} of ${l.current.total} played · ${range(n)}` : n ? range(n) : '';
+  let h = `<h3>${esc(l.name)}${tag ? ` <span class="muted">· ${tag}</span>` : ''}</h3>`;
+  if (!n) return q ? '' : h + `<div class="empty">No fixtures announced yet.</div>`;
   let day = '';
   for (const m of ms) {
     if (m.day !== day) { day = m.day; h += `<div class="lgname">${fmtDay(day)}</div>`; }
@@ -101,18 +104,18 @@ function renderResults() {
   const win = view.filter(l => l.rounds[0]).map(l => winnersBlock(l, l.rounds[0])).join('');
   html += `<h2>Winning teams · previous round</h2>${win || `<div class="empty">${state.q ? `No winning team matches “${esc(state.q)}”.` : 'No results stored yet.'}</div>`}`;
   const nxt = view.map(nextBlock).join('');
-  html += `<h2>Next round fixtures</h2>${nxt || `<div class="empty">No fixtures match “${esc(state.q)}”.</div>`}`;
+  html += `<h2>Next round fixtures <span class="muted lgc">(a part-played round stays here with scores until it's finished)</span></h2>${nxt || `<div class="empty">No fixtures match “${esc(state.q)}”.</div>`}`;
   html += `<h2>Results</h2>`;
 
   let shown = 0;
   for (const l of view) {
-    const n = (l.rounds[0]?.partial ? 2 : 1) + (extra[l.key] || 0);
+    const n = 1 + (extra[l.key] || 0);
     const rounds = l.rounds.slice(0, n);
     const body = rounds.map((r, i) => {
       const ms = filterMatches(r.matches);
       if (!ms.length) return '';
       shown += ms.length;
-      let h = `<div class="day">${i === 0 && r.partial ? 'Round in progress' : i === 0 || (i === 1 && l.rounds[0].partial) ? 'Previous round' : 'Earlier round'} · ${range(r)}</div>`;
+      let h = `<div class="day">${i === 0 ? 'Previous round' : 'Earlier round'} · ${range(r)}</div>`;
       let day = '';
       for (const m of ms) {
         if (m.day !== day) { day = m.day; h += `<div class="lgname">${fmtDay(day)}</div>`; }

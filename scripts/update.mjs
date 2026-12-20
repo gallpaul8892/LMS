@@ -5,20 +5,20 @@
 // 4. Work out the latest rounds per league and write data/latest.json for the site.
 import { pathToFileURL } from 'node:url';
 import { fetchLeague, asResult } from './lib/bbc.mjs';
-import { buildRounds, halfRound, nextRound } from './lib/rounds.mjs';
+import { buildRounds, halfRound, planAhead } from './lib/rounds.mjs';
 import { config, today, addDays, addMonths, ukDate, readJSON, writeJSON, loadResults, saveResults, mergeResults, log } from './lib/util.mjs';
 
 export async function runUpdate({ skipFetch = false } = {}) {
   const T = today();
   const leagues = [];
   const failed = [];
-  const prevNext = Object.fromEntries((readJSON('latest.json', { leagues: [] }).leagues).map(l => [l.key, l.next]));
+  const prev = Object.fromEntries((readJSON('latest.json', { leagues: [] }).leagues).map(l => [l.key, l]));
   const windowEnd = addDays(T, config.fixtureDaysAhead);
   let newResults = 0;
 
   for (const lg of config.leagues) {
     let results = loadResults(lg.key);
-    let next = prevNext[lg.key] ?? null; // kept if the fetch fails
+    let fixtures = null; // stays null if the fetch fails or is skipped → previous current/next are kept
     if (!skipFetch) {
       let from;
       if (!results.length) {
@@ -33,7 +33,7 @@ export async function runUpdate({ skipFetch = false } = {}) {
         const matches = await fetchLeague(lg, from, windowEnd);
         const added = mergeResults(results, matches.filter(m => m.kind === 'result').map(asResult));
         newResults += added;
-        next = { fixtures: matches.filter(m => m.kind === 'fixture' && m.day >= T) };
+        fixtures = matches.filter(m => m.kind === 'fixture' && m.day >= T);
         log(`${lg.name}: ${from} → ${T}, +${added} new results`);
       } catch (e) {
         failed.push(lg.key);
@@ -42,10 +42,13 @@ export async function runUpdate({ skipFetch = false } = {}) {
     }
     results = results.filter(r => ukDate(r.ko) >= addDays(T, -config.keepDays));
     saveResults(lg.key, results);
+    let { current, next } = fixtures ? planAhead(results, fixtures, halfRound(results)) : { current: prev[lg.key]?.current ?? null, next: prev[lg.key]?.next ?? null };
+    // matches of the round in play are shown with the fixtures, not repeated under Results
+    const inPlay = new Set((current?.matches || []).map(m => m.id));
     leagues.push({
       key: lg.key, name: lg.name, country: lg.country,
-      rounds: buildRounds(results, T, config.maxRounds),
-      next: next?.fixtures ? nextRound(next.fixtures, halfRound(results)) : (next ?? null),
+      rounds: buildRounds(results.filter(r => !inPlay.has(r.id)), T, config.maxRounds),
+      current, next,
     });
   }
 
