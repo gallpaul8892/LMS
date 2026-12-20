@@ -1,6 +1,6 @@
 // Front end: reads data/latest.json (written by the twice-daily GitHub Actions run) and renders it.
 // League choices are kept in the browser's localStorage.
-import { computeRounds, DEFAULT_ROUND, DAY_NAMES } from './rounds.js?v=3';
+import { computeRounds, DEFAULT_ROUND, DAY_NAMES } from './rounds.js?v=4';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PREFS_KEY = 'lms.prefs.v1';
@@ -107,6 +107,31 @@ function suggestedBlock(view) {
   return h + hiddenNote + `<p class="muted small">Ranked by the tuned model's points gap — the bigger the gap, the safer the pick. ★ = strong favourite (win or draw about 85% in backtest). Plan around a team you can use later, not just this round.</p>`;
 }
 
+// ---------------- fixtures with an unused team (leagues from Preferences) ----------------
+// Every unplayed fixture of the round in play / next round where at least one side is still available,
+// with the tuned model's points gap and which side it favours. Used teams are struck through.
+function openFixturesBlock(view) {
+  const q = state.q.trim().toLowerCase();
+  const per = view.map(l => {
+    const n = l.current || l.next;
+    const rows = n ? n.matches.filter(m => m.hs == null && (!used.has(m.h) || !used.has(m.a))
+      && (!q || m.h.toLowerCase().includes(q) || m.a.toLowerCase().includes(q))) : [];
+    return { l, n, rows };
+  }).filter(x => x.rows.length);
+  if (!per.length) return `<div class="empty">${state.q ? `No fixture with an unused team matches “${esc(state.q)}”.` : 'No upcoming fixtures involve a team you haven\'t used yet.'}</div>`;
+  const side = (name, fav) => `<span class="${used.has(name) ? 'usedteam' : ''} ${fav ? 'win' : ''}">${fav ? `<b>${esc(name)}</b>` : esc(name)}</span>`;
+  let h = '';
+  for (const { l, n, rows } of per) {
+    h += `<h3>${esc(l.name)} <span class="muted">· ${l.current ? 'round in play' : 'next round'}, ${range(n)}</span></h3>
+    <div class="tbl"><table><thead><tr><th class="l">Fixture</th><th>Date</th><th>Favoured</th><th>Gap</th></tr></thead><tbody>${rows.map(m => {
+      const p = m.p, hp = p?.pick === 'H', ap = p?.pick === 'A';
+      const fav = !p ? '–' : p.pick === 'D' ? 'Draw' : esc(hp ? m.h : m.a) + (used.has(hp ? m.h : m.a) ? ' <span class="muted">(used)</span>' : '');
+      return `<tr><td class="l">${side(m.h, hp)} <span class="muted">v</span> ${side(m.a, ap)}${p?.bank ? ' <span class="badge bank">★</span>' : ''}</td><td class="muted">${fmtShort(m.day)}</td><td>${fav}</td><td>${p ? p.gap : '–'}</td></tr>`;
+    }).join('')}</tbody></table></div>`;
+  }
+  return h + `<p class="muted small">Only fixtures where at least one team is still unused. Struck-through teams are ones you've already picked. Gap = tuned model's points gap (bigger = clearer favourite).</p>`;
+}
+
 // Winning teams of a round: one line per win, plus a count of draws.
 function winnersBlock(l, r) {
   const ms = filterMatches(r.matches);
@@ -155,6 +180,7 @@ function renderResults() {
   const win = view.filter(l => l.rounds[0]).map(l => winnersBlock(l, l.rounds[0])).join('');
   html += `<h2>Winning teams · previous round</h2>${win || `<div class="empty">${state.q ? `No winning team matches “${esc(state.q)}”.` : 'No results stored yet.'}</div>`}`;
   html += `<h2>Suggested winners <span class="muted lgc">(tuned prediction model)</span></h2>${suggestedBlock(view)}`;
+  html += `<h2>Fixtures with unused teams <span class="muted lgc">(leagues from Preferences · points gap)</span></h2>${openFixturesBlock(view)}`;
   const nxt = view.map(nextBlock).join('');
   html += `<h2>Next round fixtures <span class="muted lgc">(a part-played round stays here with scores until it's finished)</span></h2>${nxt || `<div class="empty">No fixtures match “${esc(state.q)}”.</div>`}`;
   html += `<h2>Results</h2>`;
