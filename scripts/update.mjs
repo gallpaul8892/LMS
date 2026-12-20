@@ -5,7 +5,7 @@
 // 4. Work out the latest rounds per league and write data/latest.json for the site.
 import { pathToFileURL } from 'node:url';
 import { fetchLeague, asResult } from './lib/bbc.mjs';
-import { buildRounds, halfRound, planAhead } from './lib/rounds.mjs';
+import { buildRounds, planAhead } from './lib/rounds.mjs';
 import { config, today, addDays, addMonths, ukDate, readJSON, writeJSON, loadResults, saveResults, mergeResults, log } from './lib/util.mjs';
 
 export async function runUpdate({ skipFetch = false } = {}) {
@@ -42,12 +42,12 @@ export async function runUpdate({ skipFetch = false } = {}) {
     }
     results = results.filter(r => ukDate(r.ko) >= addDays(T, -config.keepDays));
     saveResults(lg.key, results);
-    let { current, next } = fixtures ? planAhead(results, fixtures, halfRound(results)) : { current: prev[lg.key]?.current ?? null, next: prev[lg.key]?.next ?? null };
+    let { current, next } = fixtures ? planAhead(results, fixtures) : { current: prev[lg.key]?.current ?? null, next: prev[lg.key]?.next ?? null };
     // matches of the round in play are shown with the fixtures, not repeated under Results
     const inPlay = new Set((current?.matches || []).map(m => m.id));
     leagues.push({
       key: lg.key, name: lg.name, country: lg.country,
-      rounds: buildRounds(results.filter(r => !inPlay.has(r.id)), T, config.maxRounds),
+      rounds: buildRounds(results.filter(r => !inPlay.has(r.id)), config.maxRounds),
       current, next,
     });
   }

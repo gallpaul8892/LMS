@@ -18,7 +18,7 @@ The **Preferences** tab lets each visitor pick which leagues to show. The choice
 
 ## Files
 - `scripts/update.mjs`: fetches new results, keeps the last `keepDays` (120) per league, writes `data/latest.json`
-- `scripts/lib/rounds.mjs`: groups results into rounds; `planAhead` splits fixtures into the round in play (played matches keep their score) and the next round
+- `scripts/lib/rounds.mjs`: a round is Friday → Thursday. `buildRounds` groups results into rounds; `planAhead` splits fixtures into the round in play (played matches keep their score) and the next round
 - `scripts/lib/bbc.mjs`: BBC feed client
 - `data/results/<league>.json`: stored results
 - `data/latest.json`: what the site shows
