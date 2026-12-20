@@ -1,31 +1,26 @@
 // UPDATE RUN (twice a day from GitHub Actions)
-// 1. Pull results since the last stored one for each league (or 3 months for a new league).
+// 1. Pull results since the last stored one for each league (or `historyMonths` for a new league), plus
+//    upcoming fixtures for the next `fixtureDaysAhead` days.
 // 2. Drop results older than `keepDays`.
-// 3. Pull upcoming fixtures (next `fixtureDaysAhead` days) and work out the next round.
-// 4. Work out the latest rounds per league and write data/latest.json for the site.
+// 3. Attach the tuned model's pick to every upcoming fixture.
+// 4. Write data/latest.json: the last `shipDays` of results and the upcoming fixtures per league.
+//    Rounds are worked out in the browser (rounds.js) so each visitor can choose their own round days.
 import { pathToFileURL } from 'node:url';
 import { fetchLeague, asResult } from './lib/bbc.mjs';
-import { buildRounds, planAhead } from './lib/rounds.mjs';
 import { setConfig, buildContext, predict } from './lib/model.mjs';
 import { config, today, addDays, addMonths, ukDate, readJSON, writeJSON, loadResults, saveResults, mergeResults, log } from './lib/util.mjs';
 
-// Tuned-model pick for every unplayed match in the round in play and the next round.
+// Tuned-model pick for every unplayed fixture.
 // p = { pick: 'H'|'A'|'D', gap, pts: [home, away], bank?: true } (bank = strong favourite: win-or-draw ~85% in backtest)
 function addPredictions(leagues, resultsByLeague) {
   setConfig(config);
   const ctx = buildContext(resultsByLeague);
   for (const l of leagues) {
-    const slug = new Map();
-    for (const r of resultsByLeague[l.key] || []) { slug.set(r.hn, r.h); slug.set(r.an, r.a); }
-    for (const round of [l.current, l.next]) {
-      for (const m of round?.matches || []) {
-        if (m.hs != null) { delete m.p; continue; }
-        const h = m.hk || slug.get(m.h), a = m.ak || slug.get(m.a);
-        if (!h || !a) { delete m.p; continue; }
-        const pr = predict(ctx, { id: m.id, lg: l.key, ko: m.ko, day: m.day, h, a, hn: m.h, an: m.a });
-        const t = pr.tuned;
-        m.p = { pick: t.pick, gap: t.margin, pts: t.pts, ...(pr.banker ? { bank: true } : {}) };
-      }
+    for (const m of l.fresh || []) {
+      if (!m.h || !m.a) continue;
+      const pr = predict(ctx, { id: m.id, lg: l.key, ko: m.ko, day: m.day, h: m.h, a: m.a, hn: m.hn, an: m.an });
+      const t = pr.tuned;
+      m.p = { pick: t.pick, gap: t.margin, pts: t.pts, ...(pr.banker ? { bank: true } : {}) };
     }
   }
 }
@@ -41,7 +36,7 @@ export async function runUpdate({ skipFetch = false } = {}) {
 
   for (const lg of config.leagues) {
     let results = loadResults(lg.key);
-    let fixtures = null; // stays null if the fetch fails or is skipped → previous current/next are kept
+    let fresh = null; // stays null if the fetch fails or is skipped → previous fixtures are kept
     if (!skipFetch) {
       let from;
       if (!results.length) {
@@ -56,28 +51,30 @@ export async function runUpdate({ skipFetch = false } = {}) {
         const matches = await fetchLeague(lg, from, windowEnd);
         const added = mergeResults(results, matches.filter(m => m.kind === 'result').map(asResult));
         newResults += added;
-        fixtures = matches.filter(m => m.kind === 'fixture' && m.day >= T);
-        log(`${lg.name}: ${from} → ${T}, +${added} new results`);
+        fresh = matches.filter(m => m.kind === 'fixture' && m.day >= T).sort((a, b) => a.ko.localeCompare(b.ko) || a.id.localeCompare(b.id));
+        log(`${lg.name}: ${from} → ${windowEnd}, +${added} new results, ${fresh.length} upcoming fixtures`);
       } catch (e) {
         failed.push(lg.key);
-        log(`${lg.name}: fetch failed (${e.message}) — keeping stored results`);
+        log(`${lg.name}: fetch failed (${e.message}) — keeping stored results and fixtures`);
       }
     }
     results = results.filter(r => ukDate(r.ko) >= addDays(T, -config.keepDays));
     saveResults(lg.key, results);
     resultsByLeague[lg.key] = results;
-    let { current, next } = fixtures ? planAhead(results, fixtures) : { current: prev[lg.key]?.current ?? null, next: prev[lg.key]?.next ?? null };
-    // matches of the round in play are shown with the fixtures, not repeated under Results
-    const inPlay = new Set((current?.matches || []).map(m => m.id));
-    leagues.push({
-      key: lg.key, name: lg.name, country: lg.country,
-      rounds: buildRounds(results.filter(r => !inPlay.has(r.id)), config.maxRounds),
-      current, next,
-    });
+    leagues.push({ key: lg.key, name: lg.name, country: lg.country, results, fresh });
   }
 
   addPredictions(leagues, resultsByLeague);
-  writeJSON('latest.json', { generatedAt: new Date().toISOString(), today: T, failed, leagues });
+
+  const shipFrom = addDays(T, -config.shipDays);
+  const out = leagues.map(l => ({
+    key: l.key, name: l.name, country: l.country,
+    results: l.results.filter(r => ukDate(r.ko) >= shipFrom).map(r => ({ id: r.id, ko: r.ko, h: r.hn, a: r.an, hs: r.hs, as: r.as })),
+    fixtures: l.fresh
+      ? l.fresh.map(f => ({ id: f.id, ko: f.ko, h: f.hn, a: f.an, ...(f.p ? { p: f.p } : {}) }))
+      : (prev[l.key]?.fixtures ?? []).filter(f => ukDate(f.ko) >= T),
+  }));
+  writeJSON('latest.json', { generatedAt: new Date().toISOString(), today: T, failed, leagues: out });
   log(`\nRun ${T}: ${newResults} new results, ${failed.length} league(s) failed.`);
   return { newResults, failed };
 }

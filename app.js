@@ -1,8 +1,11 @@
 // Front end: reads data/latest.json (written by the twice-daily GitHub Actions run) and renders it.
 // League choices are kept in the browser's localStorage.
+import { computeRounds, DEFAULT_ROUND, DAY_NAMES } from './rounds.js?v=3';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PREFS_KEY = 'lms.prefs.v1';
+const USED_KEY = 'lms.used.v1';   // teams already picked (a team can only be used once)
+const MAX_ROUNDS = 6;
 const DEFAULT_LEAGUES = ['scottish-premiership', 'scottish-championship']; // shown until the visitor saves their own choice
 const state = { league: '', q: '' };
 const extra = {};          // league key -> extra older rounds revealed
@@ -13,7 +16,10 @@ let D = null;
 function loadPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY));
-    if (p && Array.isArray(p.leagues)) return p;
+    if (p && Array.isArray(p.leagues)) {
+      for (const k of ['start', 'end']) if (!Number.isInteger(p[k]) || p[k] < 0 || p[k] > 6) delete p[k];
+      return p;
+    }
   } catch { /* storage blocked or corrupt: fall back to defaults */ }
   return null; // null = never saved → use DEFAULT_LEAGUES
 }
@@ -21,6 +27,16 @@ function savePrefs(p) {
   try { localStorage.setItem(PREFS_KEY, JSON.stringify(p)); return true; } catch { return false; }
 }
 let prefs = loadPrefs();
+const roundPref = () => ({ start: prefs?.start ?? DEFAULT_ROUND.start, end: prefs?.end ?? DEFAULT_ROUND.end });
+function recompute() { for (const l of D.leagues) Object.assign(l, computeRounds(l.results || [], l.fixtures || [], roundPref(), MAX_ROUNDS)); }
+
+// used teams
+function loadUsed() {
+  try { const a = JSON.parse(localStorage.getItem(USED_KEY)); if (Array.isArray(a)) return new Set(a.filter(x => typeof x === 'string')); } catch { /* ignore */ }
+  return new Set();
+}
+function saveUsed() { try { localStorage.setItem(USED_KEY, JSON.stringify([...used])); return true; } catch { return false; } }
+let used = loadUsed();
 const allKeys = () => D.leagues.map(l => l.key);
 const selectedKeys = () => (prefs ? prefs.leagues : DEFAULT_LEAGUES);
 const chosen = () => D.leagues.filter(l => selectedKeys().includes(l.key));
@@ -62,20 +78,24 @@ function fixtureRow(m) {
 // ---------------- suggested winners (tuned model) ----------------
 const picksOf = l => {
   const n = l.current || l.next;
-  if (!n) return { n, list: [] };
-  const list = n.matches.filter(m => m.hs == null && m.p && m.p.pick !== 'D').map(m => {
+  if (!n) return { n, list: [], hidden: 0 };
+  const all = n.matches.filter(m => m.hs == null && m.p && m.p.pick !== 'D').map(m => {
     const home = m.p.pick === 'H';
     return { team: home ? m.h : m.a, opp: home ? m.a : m.h, home, gap: m.p.gap, bank: !!m.p.bank, day: m.day, league: l.name, key: l.key };
   }).sort((a, b) => b.gap - a.gap || a.team.localeCompare(b.team));
-  return { n, list };
+  const list = all.filter(s => !used.has(s.team)); // a team can only be picked once
+  return { n, list, hidden: all.length - list.length };
 };
 const pickRow = (s, withLeague) => `<tr><td class="l"><b class="win">${esc(s.team)}</b> <span class="muted">${s.home ? 'v' : 'at'} ${esc(s.opp)}${withLeague ? ` · ${esc(s.league)}` : ''}</span>${s.bank ? ' <span class="badge bank">★</span>' : ''}</td><td class="muted">${fmtShort(s.day)}</td><td>${s.gap}</td></tr>`;
 const picksTable = (rows, withLeague) => `<div class="tbl"><table><thead><tr><th class="l">Team to win</th><th>Date</th><th>Gap</th></tr></thead><tbody>${rows.map(r => pickRow(r, withLeague)).join('')}</tbody></table></div>`;
 
 function suggestedBlock(view) {
   const q = state.q.trim().toLowerCase();
-  const per = view.map(l => ({ l, ...picksOf(l) })).map(x => ({ ...x, list: q ? x.list.filter(s => s.team.toLowerCase().includes(q) || s.opp.toLowerCase().includes(q)) : x.list })).filter(x => x.list.length);
-  if (!per.length) return `<div class="empty">No suggestions yet — fixtures for the next round haven't been announced.</div>`;
+  const picks = view.map(l => ({ l, ...picksOf(l) }));
+  const hidden = picks.reduce((s, x) => s + x.hidden, 0);
+  const hiddenNote = hidden ? `<p class="muted small">${hidden} pick${hidden > 1 ? 's' : ''} left out because you've already used ${hidden > 1 ? 'those teams' : 'that team'} (see the <a href="#teams" data-go="teams">Teams</a> tab).</p>` : '';
+  const per = picks.map(x => ({ ...x, list: q ? x.list.filter(s => s.team.toLowerCase().includes(q) || s.opp.toLowerCase().includes(q)) : x.list })).filter(x => x.list.length);
+  if (!per.length) return `<div class="empty">${hidden ? 'Every suggested team has already been used.' : 'No suggestions yet — fixtures for the next round haven\'t been announced.'}</div>${hiddenNote}`;
   const all = per.flatMap(x => x.list).sort((a, b) => b.gap - a.gap || a.team.localeCompare(b.team));
   let h = '';
   if (per.length > 1) h += `<h3>Strongest picks across your leagues</h3>${picksTable(all.slice(0, 5), true)}`;
@@ -84,7 +104,7 @@ function suggestedBlock(view) {
     h += `<h3>${esc(x.l.name)} <span class="muted">· ${x.l.current ? 'round in play' : 'next round'}, ${range(x.n)}</span></h3>${picksTable(shown, false)}`;
     if (x.list.length > 5) h += `<div class="row"><button class="btn" data-allpicks="${x.l.key}">${showAllPicks[x.l.key] ? 'Show top 5 only' : `Show all ${x.list.length} picks`}</button></div>`;
   }
-  return h + `<p class="muted small">Ranked by the tuned model's points gap — the bigger the gap, the safer the pick. ★ = strong favourite (win or draw about 85% in backtest). Plan around a team you can use later, not just this round.</p>`;
+  return h + hiddenNote + `<p class="muted small">Ranked by the tuned model's points gap — the bigger the gap, the safer the pick. ★ = strong favourite (win or draw about 85% in backtest). Plan around a team you can use later, not just this round.</p>`;
 }
 
 // Winning teams of a round: one line per win, plus a count of draws.
@@ -171,7 +191,7 @@ function renderPrefs() {
   const on = new Set(selectedKeys());
   const countries = [...new Set(D.leagues.map(l => l.country))];
   let html = `<h2>Preferences</h2>
-  <p class="muted">Choose which leagues appear on the Results tab. Your choice is saved in this browser only (localStorage), so it stays after you close the page.</p>
+  <p class="muted">Choose which leagues appear on the Results tab and which days a round covers. Your choice is saved in this browser only (localStorage), so it stays after you close the page.</p>
   <div class="row">
     <button class="btn" data-sel="all">Select all</button>
     <button class="btn" data-sel="none">Clear all</button>
@@ -181,18 +201,70 @@ function renderPrefs() {
     html += `<h3>${esc(c)}</h3><div class="tbl"><table><tbody>${D.leagues.filter(l => l.country === c).map(l =>
       `<tr><td class="l"><label class="chk"><input type="checkbox" data-lg="${l.key}" ${on.has(l.key) ? 'checked' : ''}> ${esc(l.name)}</label></td></tr>`).join('')}</tbody></table></div>`;
   }
+  const r = roundPref();
+  const dayOpts = sel => [1, 2, 3, 4, 5, 6, 0].map(d => `<option value="${d}" ${d === sel ? 'selected' : ''}>${DAY_NAMES[d]}</option>`).join('');
+  html += `<h3>Rounds</h3><div class="tbl"><table><tbody>
+    <tr><td class="l">A round starts on</td><td><select id="round-start">${dayOpts(r.start)}</select></td></tr>
+    <tr><td class="l">and ends on</td><td><select id="round-end">${dayOpts(r.end)}</select></td></tr></tbody></table></div>
+  <p class="muted small">Default: ${DAY_NAMES[DEFAULT_ROUND.start]} to ${DAY_NAMES[DEFAULT_ROUND.end]}. Games on days outside the window (for example Tuesday to Thursday) are grouped with the next round.</p>`;
   html += `<p class="muted" id="prefs-note">${prefs ? `${on.size} of ${D.leagues.length} leagues selected.` : `Nothing saved yet — showing the default leagues (${on.size}).`}</p>
   <div class="row"><button class="btn" data-reset="1">Reset to defaults</button></div>`;
   el.innerHTML = html;
 }
 
-function applyPrefs(keys) {
-  prefs = { leagues: keys, savedAt: new Date().toISOString() };
+function updatePrefs(patch) {
+  const r = roundPref();
+  prefs = { leagues: selectedKeys(), start: r.start, end: r.end, ...patch, savedAt: new Date().toISOString() };
   const ok = savePrefs(prefs);
+  if ('start' in patch || 'end' in patch) recompute();
   refreshLeagueSelect();
-  renderResults(); renderPrefs();
+  renderResults(); renderPrefs(); renderTeams();
   if (!ok) $('#prefs-note').textContent = 'Your browser blocked storage, so this choice will be lost when you leave the page.';
 }
+const applyPrefs = keys => updatePrefs({ leagues: keys });
+
+// ---------------- teams tab ----------------
+function renderTeams() {
+  const el = $('#teams');
+  if (!D) return (el.innerHTML = '');
+  const wasOpen = new Map([...el.querySelectorAll('details')].map(d => [d.dataset.k, d.open]));
+  const q = state.q.trim().toLowerCase();
+  const sel = new Set(selectedKeys());
+  const idx = D.leagues.map(l => ({ l, teams: [...new Set([...(l.results || []), ...(l.fixtures || [])].flatMap(m => [m.h, m.a]))].sort((a, b) => a.localeCompare(b)) }));
+  let html = `<h2>Teams you've used</h2>
+  <p class="muted">Tick each team once you've picked it. Ticked teams are left out of <i>Suggested winners</i>, because a team can only be picked once. Saved in this browser only.</p>
+  <div class="row"><span><b id="used-count">${used.size}</b> team${used.size === 1 ? '' : 's'} used</span><button class="btn" data-clearused ${used.size ? '' : 'disabled'}>Clear all</button></div>`;
+  let any = false;
+  for (const { l, teams } of idx) {
+    const list = q ? teams.filter(t => t.toLowerCase().includes(q)) : teams;
+    if (!list.length) continue;
+    any = true;
+    const open = wasOpen.has(l.key) ? wasOpen.get(l.key) : (sel.has(l.key) || !!q);
+    html += `<details class="lgd" data-k="${l.key}" ${open ? 'open' : ''}><summary><b>${esc(l.name)}</b> <span class="muted">· ${esc(l.country)} · ${teams.filter(t => used.has(t)).length} of ${teams.length} used</span></summary>
+      <div class="tbl"><table><tbody>${list.map(t => `<tr><td class="l"><label class="chk"><input type="checkbox" data-team="${esc(t)}" ${used.has(t) ? 'checked' : ''}> ${esc(t)}</label></td></tr>`).join('')}</tbody></table></div></details>`;
+  }
+  if (!any) html += `<div class="empty">${q ? `No team matches “${esc(q)}”.` : 'No teams yet.'}</div>`;
+  el.innerHTML = html;
+}
+
+function toggleTeam(input) {
+  const t = input.dataset.team;
+  if (input.checked) used.add(t); else used.delete(t);
+  const ok = saveUsed();
+  renderTeams(); renderResults();
+  $(`#teams input[data-team="${CSS.escape(t)}"]`)?.focus();
+  if (!ok) $('#used-count').insertAdjacentHTML('afterend', ' <span class="muted">(browser blocked storage — not saved)</span>');
+}
+
+function askClearUsed() {
+  const dlg = $('#confirm');
+  $('#confirm-text').textContent = `This un-ticks all ${used.size} team${used.size === 1 ? '' : 's'}, so they can be suggested again. It can't be undone.`;
+  if (typeof dlg.showModal !== 'function') { if (confirm(`Clear all ${used.size} used teams?`)) clearUsed(); return; }
+  dlg.returnValue = '';
+  dlg.showModal();
+}
+function clearUsed() { used = new Set(); saveUsed(); renderTeams(); renderResults(); }
+$('#confirm').addEventListener('close', e => { if (e.target.returnValue === 'ok') clearUsed(); });
 
 function refreshLeagueSelect() {
   const mine = chosen();
@@ -209,6 +281,7 @@ function showTab(name) {
 document.addEventListener('click', e => {
   const t = e.target.closest('#tabs button, [data-go]');
   if (t) { e.preventDefault(); showTab(t.dataset.tab || t.dataset.go); return; }
+  if (e.target.closest('[data-clearused]')) { askClearUsed(); return; }
   const ap = e.target.closest('[data-allpicks]');
   if (ap) { showAllPicks[ap.dataset.allpicks] = !showAllPicks[ap.dataset.allpicks]; renderResults(); return; }
   const more = e.target.closest('[data-more]');
@@ -221,22 +294,25 @@ document.addEventListener('click', e => {
   }
   if (e.target.closest('[data-reset]')) {
     try { localStorage.removeItem(PREFS_KEY); } catch { /* ignore */ }
-    prefs = null; refreshLeagueSelect(); renderResults(); renderPrefs();
+    prefs = null; recompute(); refreshLeagueSelect(); renderResults(); renderPrefs(); renderTeams();
   }
 });
 document.addEventListener('change', e => {
+  if (e.target.matches('input[data-team]')) return toggleTeam(e.target);
+  if (e.target.matches('#round-start, #round-end')) return updatePrefs({ start: +$('#round-start').value, end: +$('#round-end').value });
   if (e.target.matches('input[data-lg]')) applyPrefs([...document.querySelectorAll('input[data-lg]:checked')].map(i => i.dataset.lg));
 });
 $('#league').addEventListener('change', e => { state.league = e.target.value; renderResults(); });
-$('#search').addEventListener('input', e => { state.q = e.target.value; renderResults(); });
+$('#search').addEventListener('input', e => { state.q = e.target.value; renderResults(); renderTeams(); });
 
 (async () => {
   try { const r = await fetch(`data/latest.json?v=${Date.now()}`); D = r.ok ? await r.json() : null; } catch { D = null; }
   if (D) {
+    recompute();
     refreshLeagueSelect();
     $('#meta').textContent = `English & Scottish leagues · updated ${new Date(D.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
   } else $('#meta').textContent = 'No data yet';
-  renderResults(); renderPrefs();
+  renderResults(); renderPrefs(); renderTeams();
   const h = location.hash.slice(1);
-  if (h === 'prefs') showTab('prefs');
+  if (h && $(`#tabs button[data-tab="${h}"]`)) showTab(h);
 })();

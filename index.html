@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Latest Results — English & Scottish leagues</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -20,6 +20,7 @@
   </div>
   <nav class="wrap tabs" id="tabs">
     <button data-tab="results" class="on">Results</button>
+    <button data-tab="teams">Teams</button>
     <button data-tab="prefs">Preferences</button>
     <a href="about.html">About</a>
   </nav>
@@ -27,10 +28,19 @@
 
 <main class="wrap">
   <section id="results" class="tab on"></section>
+  <section id="teams" class="tab"></section>
   <section id="prefs" class="tab"></section>
 </main>
 
+<dialog id="confirm">
+  <form method="dialog">
+    <h3>Clear all used teams?</h3>
+    <p class="muted" id="confirm-text"></p>
+    <div class="row end"><button class="btn" value="cancel">Cancel</button><button class="btn danger" value="ok">Clear all</button></div>
+  </form>
+</dialog>
+
 <footer class="wrap"><a href="./">Results</a> · <a href="about.html">About</a><br>Data: BBC Sport scores &amp; fixtures. Updated twice a day.</footer>
-<script src="app.js?v=2"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>

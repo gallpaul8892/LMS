@@ -1,7 +1,7 @@
 {
   "historyMonths": 6,
   "keepDays": 330,
-  "maxRounds": 5,
+  "shipDays": 60,
   "fixtureDaysAhead": 14,
   "requestDelayMs": 400,
   "leagues": [
