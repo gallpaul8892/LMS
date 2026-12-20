@@ -17,14 +17,14 @@ export function halfRound(results) {
   return Math.max(1, Math.floor(teams.size / 4));
 }
 
-/** The next round: upcoming fixtures from the first match day, joined to following days (consecutive, or within 3 days if the round is still small). */
+/** The next round: upcoming fixtures from the first match day, joined to following days (consecutive, or within a week if the round is still small). */
 export function nextRound(fixtures, minSize) {
   const fx = fixtures.map(f => ({ id: f.id, ko: f.ko, day: f.day, h: f.hn, a: f.an })).sort((a, b) => a.ko.localeCompare(b.ko) || a.id.localeCompare(b.id));
   if (!fx.length) return null;
   const out = [];
   for (const f of fx) {
     const gap = out.length && f.day > addDays(out.at(-1).day, 1);
-    if (gap && (out.length >= minSize || f.day > addDays(out.at(-1).day, 3))) break;
+    if (gap && (out.length >= minSize || f.day > addDays(out.at(-1).day, 7))) break;
     out.push(f);
   }
   return { from: out[0].day, to: out.at(-1).day, matches: out };
