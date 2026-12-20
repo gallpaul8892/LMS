@@ -6,11 +6,34 @@
 import { pathToFileURL } from 'node:url';
 import { fetchLeague, asResult } from './lib/bbc.mjs';
 import { buildRounds, planAhead } from './lib/rounds.mjs';
+import { setConfig, buildContext, predict } from './lib/model.mjs';
 import { config, today, addDays, addMonths, ukDate, readJSON, writeJSON, loadResults, saveResults, mergeResults, log } from './lib/util.mjs';
+
+// Tuned-model pick for every unplayed match in the round in play and the next round.
+// p = { pick: 'H'|'A'|'D', gap, pts: [home, away], bank?: true } (bank = strong favourite: win-or-draw ~85% in backtest)
+function addPredictions(leagues, resultsByLeague) {
+  setConfig(config);
+  const ctx = buildContext(resultsByLeague);
+  for (const l of leagues) {
+    const slug = new Map();
+    for (const r of resultsByLeague[l.key] || []) { slug.set(r.hn, r.h); slug.set(r.an, r.a); }
+    for (const round of [l.current, l.next]) {
+      for (const m of round?.matches || []) {
+        if (m.hs != null) { delete m.p; continue; }
+        const h = m.hk || slug.get(m.h), a = m.ak || slug.get(m.a);
+        if (!h || !a) { delete m.p; continue; }
+        const pr = predict(ctx, { id: m.id, lg: l.key, ko: m.ko, day: m.day, h, a, hn: m.h, an: m.a });
+        const t = pr.tuned;
+        m.p = { pick: t.pick, gap: t.margin, pts: t.pts, ...(pr.banker ? { bank: true } : {}) };
+      }
+    }
+  }
+}
 
 export async function runUpdate({ skipFetch = false } = {}) {
   const T = today();
   const leagues = [];
+  const resultsByLeague = {};
   const failed = [];
   const prev = Object.fromEntries((readJSON('latest.json', { leagues: [] }).leagues).map(l => [l.key, l]));
   const windowEnd = addDays(T, config.fixtureDaysAhead);
@@ -42,6 +65,7 @@ export async function runUpdate({ skipFetch = false } = {}) {
     }
     results = results.filter(r => ukDate(r.ko) >= addDays(T, -config.keepDays));
     saveResults(lg.key, results);
+    resultsByLeague[lg.key] = results;
     let { current, next } = fixtures ? planAhead(results, fixtures) : { current: prev[lg.key]?.current ?? null, next: prev[lg.key]?.next ?? null };
     // matches of the round in play are shown with the fixtures, not repeated under Results
     const inPlay = new Set((current?.matches || []).map(m => m.id));
@@ -52,6 +76,7 @@ export async function runUpdate({ skipFetch = false } = {}) {
     });
   }
 
+  addPredictions(leagues, resultsByLeague);
   writeJSON('latest.json', { generatedAt: new Date().toISOString(), today: T, failed, leagues });
   log(`\nRun ${T}: ${newResults} new results, ${failed.length} league(s) failed.`);
   return { newResults, failed };

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:49:22.346Z",
+ "generatedAt": "2026-12-20T23:12:39.216Z",
  "today": "2026-12-20",
  "failed": [],
  "leagues": [
@@ -675,7 +675,15 @@
       "ko": "2026-12-21T20:00:00Z",
       "day": "2026-12-21",
       "h": "Chelsea",
-      "a": "Aston Villa"
+      "a": "Aston Villa",
+      "p": {
+       "pick": "H",
+       "gap": 3.25,
+       "pts": [
+        5.25,
+        2
+       ]
+      }
      }
     ],
     "played": 9,
@@ -691,140 +699,300 @@
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Aston Villa",
-      "a": "Leeds United"
+      "a": "Leeds United",
+      "p": {
+       "pick": "H",
+       "gap": 0.75,
+       "pts": [
+        5,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-5gh2922vm05hyo8y0y5o4s6xg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Everton",
-      "a": "Sunderland"
+      "a": "Sunderland",
+      "p": {
+       "pick": "H",
+       "gap": 3,
+       "pts": [
+        4,
+        1
+       ]
+      }
      },
      {
       "id": "s-5gtu6qmzu4mcv4iiv79gp6az8",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Fulham",
-      "a": "Brighton & Hove Albion"
+      "a": "Brighton & Hove Albion",
+      "p": {
+       "pick": "A",
+       "gap": 3.25,
+       "pts": [
+        3,
+        6.25
+       ]
+      }
      },
      {
       "id": "s-5hiibs83bel1lssctvx4hgg0k",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Ipswich Town",
-      "a": "Brentford"
+      "a": "Brentford",
+      "p": {
+       "pick": "A",
+       "gap": 2.25,
+       "pts": [
+        3,
+        5.25
+       ]
+      }
      },
      {
       "id": "s-5ijft6cqa328msiqynqry2exg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Tottenham Hotspur",
-      "a": "Bournemouth"
+      "a": "Bournemouth",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        4,
+        1.75
+       ]
+      }
      },
      {
       "id": "s-5h67xupg12axj9m0v6e9t4ro4",
       "ko": "2026-12-26T17:30:00Z",
       "day": "2026-12-26",
       "h": "Hull City",
-      "a": "Liverpool"
+      "a": "Liverpool",
+      "p": {
+       "pick": "H",
+       "gap": 2.75,
+       "pts": [
+        6,
+        3.25
+       ]
+      }
      },
      {
       "id": "s-5i74bt2qby9nu2j4gxiauo1zo",
       "ko": "2026-12-26T20:00:00Z",
       "day": "2026-12-26",
       "h": "Newcastle United",
-      "a": "Manchester City"
+      "a": "Manchester City",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        7,
+        3.5
+       ]
+      }
      },
      {
       "id": "s-5fsam5dr4sedvr99z8il9rfv8",
       "ko": "2026-12-27T14:00:00Z",
       "day": "2026-12-27",
       "h": "Coventry City",
-      "a": "Chelsea"
+      "a": "Chelsea",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        4,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-5hus55kbhcz9ubuaihuqahudw",
       "ko": "2026-12-27T16:30:00Z",
       "day": "2026-12-27",
       "h": "Manchester United",
-      "a": "Nottingham Forest"
+      "a": "Nottingham Forest",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        4,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-5g4ndt2olustigl6demznb95g",
       "ko": "2026-12-27T19:00:00Z",
       "day": "2026-12-27",
       "h": "Crystal Palace",
-      "a": "Arsenal"
+      "a": "Arsenal",
+      "p": {
+       "pick": "A",
+       "gap": 4.25,
+       "pts": [
+        4,
+        8.25
+       ]
+      }
      },
      {
       "id": "s-5kljw23kqbjkysivw19vpu13o",
       "ko": "2026-12-29T19:30:00Z",
       "day": "2026-12-29",
       "h": "Hull City",
-      "a": "Leeds United"
+      "a": "Leeds United",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        6,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-5lz9rztmdq37vjj4017qc2n84",
       "ko": "2026-12-29T19:30:00Z",
       "day": "2026-12-29",
       "h": "Tottenham Hotspur",
-      "a": "Brighton & Hove Albion"
+      "a": "Brighton & Hove Albion",
+      "p": {
+       "pick": "A",
+       "gap": 0.5,
+       "pts": [
+        4,
+        4.5
+       ]
+      }
      },
      {
       "id": "s-5jwvtvkjnau94j6w7q0ytwnx0",
       "ko": "2026-12-29T20:15:00Z",
       "day": "2026-12-29",
       "h": "Everton",
-      "a": "Manchester City"
+      "a": "Manchester City",
+      "p": {
+       "pick": "A",
+       "gap": 2.25,
+       "pts": [
+        3,
+        5.25
+       ]
+      }
      },
      {
       "id": "s-5j846ncmq6iv3t0zewvgvxu6s",
       "ko": "2026-12-30T19:30:00Z",
       "day": "2026-12-30",
       "h": "Coventry City",
-      "a": "Brentford"
+      "a": "Brentford",
+      "p": {
+       "pick": "A",
+       "gap": 0.25,
+       "pts": [
+        4,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-5jkiu4ubr5wzrsymqf7bhxhxw",
       "ko": "2026-12-30T19:30:00Z",
       "day": "2026-12-30",
       "h": "Crystal Palace",
-      "a": "Bournemouth"
+      "a": "Bournemouth",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        4,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-5k98u10rvrdf6gp4vnc5fndas",
       "ko": "2026-12-30T19:30:00Z",
       "day": "2026-12-30",
       "h": "Fulham",
-      "a": "Arsenal"
+      "a": "Arsenal",
+      "p": {
+       "pick": "A",
+       "gap": 5,
+       "pts": [
+        3,
+        8
+       ]
+      }
      },
      {
       "id": "s-5la8l0tig69lnukmmmhy7ias4",
       "ko": "2026-12-30T19:30:00Z",
       "day": "2026-12-30",
       "h": "Manchester United",
-      "a": "Sunderland"
+      "a": "Sunderland",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        4,
+        1.75
+       ]
+      }
      },
      {
       "id": "s-5lmxochmkgj778qw80j3dkcno",
       "ko": "2026-12-30T19:30:00Z",
       "day": "2026-12-30",
       "h": "Newcastle United",
-      "a": "Nottingham Forest"
+      "a": "Nottingham Forest",
+      "p": {
+       "pick": "H",
+       "gap": 6.75,
+       "pts": [
+        8.75,
+        2
+       ]
+      }
      },
      {
       "id": "s-5ivrpxr22fwm3jjae8v2d65g4",
       "ko": "2026-12-30T20:15:00Z",
       "day": "2026-12-30",
       "h": "Aston Villa",
-      "a": "Liverpool"
+      "a": "Liverpool",
+      "p": {
+       "pick": "H",
+       "gap": 1.25,
+       "pts": [
+        5,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-5kxygexjnsjgg77hml9mv0is4",
       "ko": "2026-12-30T20:15:00Z",
       "day": "2026-12-30",
       "h": "Ipswich Town",
-      "a": "Chelsea"
+      "a": "Chelsea",
+      "p": {
+       "pick": "A",
+       "gap": 1.75,
+       "pts": [
+        3,
+        4.75
+       ]
+      }
      }
     ]
    }
@@ -1637,168 +1805,362 @@
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Bolton Wanderers",
-      "a": "Burnley"
+      "a": "Burnley",
+      "p": {
+       "pick": "H",
+       "gap": 9.25,
+       "pts": [
+        10.25,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2ur1z4cl8ab6h0zcod3w6tl3o",
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Sheffield United",
-      "a": "Middlesbrough"
+      "a": "Middlesbrough",
+      "p": {
+       "pick": "A",
+       "gap": 2.25,
+       "pts": [
+        4,
+        6.25
+       ]
+      }
      },
      {
       "id": "s-2s6huzqwy2ywb2xsoowlz1u6s",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Blackburn Rovers",
-      "a": "Birmingham City"
+      "a": "Birmingham City",
+      "p": {
+       "pick": "H",
+       "gap": 1.25,
+       "pts": [
+        4,
+        2.75
+       ]
+      }
      },
      {
       "id": "s-2stlixvo5hvekddqcweok44yc",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Cardiff City",
-      "a": "Millwall"
+      "a": "Millwall",
+      "p": {
+       "pick": "H",
+       "gap": 6,
+       "pts": [
+        7,
+        1
+       ]
+      }
      },
      {
       "id": "s-2t51vvt8rb9bjqsfvtb80knx0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Charlton Athletic",
-      "a": "Southampton"
+      "a": "Southampton",
+      "p": {
+       "pick": "A",
+       "gap": 1.5,
+       "pts": [
+        4,
+        5.5
+       ]
+      }
      },
      {
       "id": "s-2tgfu7kc682ld108nzv1vmej8",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Lincoln City",
-      "a": "West Bromwich Albion"
+      "a": "West Bromwich Albion",
+      "p": {
+       "pick": "A",
+       "gap": 4.25,
+       "pts": [
+        4,
+        8.25
+       ]
+      }
      },
      {
       "id": "s-2ts0ofhot4b43p48qwb16ufx0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Portsmouth",
-      "a": "Watford"
+      "a": "Watford",
+      "p": {
+       "pick": "H",
+       "gap": 5.25,
+       "pts": [
+        6.25,
+        1
+       ]
+      }
      },
      {
       "id": "s-2u3k9zgs8g5zrxwzc6ojqv95g",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Preston North End",
-      "a": "Derby County"
+      "a": "Derby County",
+      "p": {
+       "pick": "D",
+       "gap": 0,
+       "pts": [
+        3,
+        3
+       ]
+      }
      },
      {
       "id": "s-2ufisjzhtthwa8h0056zyskr8",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Queens Park Rangers",
-      "a": "Bristol City"
+      "a": "Bristol City",
+      "p": {
+       "pick": "H",
+       "gap": 7.25,
+       "pts": [
+        7.25,
+        0
+       ]
+      }
      },
      {
       "id": "s-2v2jk4wadjrus7ofhdksh0wlw",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Stoke City",
-      "a": "Wrexham"
+      "a": "Wrexham",
+      "p": {
+       "pick": "H",
+       "gap": 4.5,
+       "pts": [
+        7.5,
+        3
+       ]
+      }
      },
      {
       "id": "s-2vdyw49ahcplb43i8cya97uac",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "West Ham United",
-      "a": "Norwich City"
+      "a": "Norwich City",
+      "p": {
+       "pick": "H",
+       "gap": 5.5,
+       "pts": [
+        6.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-2vpohttangt09vrc56zen7xuc",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Wolverhampton Wanderers",
-      "a": "Swansea City"
+      "a": "Swansea City",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        6.75,
+        2
+       ]
+      }
      },
      {
       "id": "s-2zkncznwrhe2usrp2p8icgs2c",
       "ko": "2026-12-29T18:00:00Z",
       "day": "2026-12-29",
       "h": "Wrexham",
-      "a": "Blackburn Rovers"
+      "a": "Blackburn Rovers",
+      "p": {
+       "pick": "H",
+       "gap": 5.75,
+       "pts": [
+        6.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2wcofxuog4uqasulq41ai5lhw",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Bristol City",
-      "a": "Stoke City"
+      "a": "Stoke City",
+      "p": {
+       "pick": "A",
+       "gap": 4.75,
+       "pts": [
+        3,
+        7.75
+       ]
+      }
      },
      {
       "id": "s-2woam9hfs38071m9b09kk86c4",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Burnley",
-      "a": "Lincoln City"
+      "a": "Lincoln City",
+      "p": {
+       "pick": "H",
+       "gap": 2,
+       "pts": [
+        4,
+        2
+       ]
+      }
      },
      {
       "id": "s-2wzrcdb66px7b0x2trlobvhn8",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Derby County",
-      "a": "Sheffield United"
+      "a": "Sheffield United",
+      "p": {
+       "pick": "H",
+       "gap": 0.75,
+       "pts": [
+        5,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-2xb6dl6xszrq8w8v84vqwz6z8",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Middlesbrough",
-      "a": "Bolton Wanderers"
+      "a": "Bolton Wanderers",
+      "p": {
+       "pick": "H",
+       "gap": 5.75,
+       "pts": [
+        9.75,
+        4
+       ]
+      }
      },
      {
       "id": "s-2xmlxtcmjtifgq5ffspp72iok",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Millwall",
-      "a": "Portsmouth"
+      "a": "Portsmouth",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        4,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-2xy6kuo8tqvv4jhb2ica05s7o",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Norwich City",
-      "a": "Charlton Athletic"
+      "a": "Charlton Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        5.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2ylbqt0zbkj3v0o1oiedif3mc",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Swansea City",
-      "a": "Queens Park Rangers"
+      "a": "Queens Park Rangers",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        5.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2ywspwyls97zw2lteuiliy8lw",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Watford",
-      "a": "Wolverhampton Wanderers"
+      "a": "Wolverhampton Wanderers",
+      "p": {
+       "pick": "A",
+       "gap": 3.5,
+       "pts": [
+        4,
+        7.5
+       ]
+      }
      },
      {
       "id": "s-2z8s5ockwbh9smjxrl75sfu38",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "West Bromwich Albion",
-      "a": "Preston North End"
+      "a": "Preston North End",
+      "p": {
+       "pick": "H",
+       "gap": 12.75,
+       "pts": [
+        12.75,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2w15ua1ipswfybsoqfhfcksno",
       "ko": "2026-12-29T20:00:00Z",
       "day": "2026-12-29",
       "h": "Birmingham City",
-      "a": "Cardiff City"
+      "a": "Cardiff City",
+      "p": {
+       "pick": "H",
+       "gap": 3,
+       "pts": [
+        6,
+        3
+       ]
+      }
      },
      {
       "id": "s-2y9mgnbtotq6ajy7od41grhn8",
       "ko": "2026-12-29T20:15:00Z",
       "day": "2026-12-29",
       "h": "Southampton",
-      "a": "West Ham United"
+      "a": "West Ham United",
+      "p": {
+       "pick": "H",
+       "gap": 3.25,
+       "pts": [
+        6.25,
+        3
+       ]
+      }
      }
     ]
    }
@@ -2511,7 +2873,15 @@
       "ko": "2026-12-22T19:45:00Z",
       "day": "2026-12-22",
       "h": "Mansfield Town",
-      "a": "Leyton Orient"
+      "a": "Leyton Orient",
+      "p": {
+       "pick": "A",
+       "gap": 1.25,
+       "pts": [
+        3,
+        4.25
+       ]
+      }
      }
     ],
     "played": 12,
@@ -2527,168 +2897,364 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Bradford City",
-      "a": "Stockport County"
+      "a": "Stockport County",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        6,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-2l9y2u7mvb02g25w4uda3wjkk",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Burton Albion",
-      "a": "Sheffield Wednesday"
+      "a": "Sheffield Wednesday",
+      "p": {
+       "pick": "H",
+       "gap": 4,
+       "pts": [
+        5,
+        1
+       ]
+      }
      },
      {
       "id": "s-2lm4vjf9zqz5aprdy5yz2hv6c",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Doncaster Rovers",
-      "a": "Wigan Athletic"
+      "a": "Wigan Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 4,
+       "pts": [
+        6,
+        2
+       ]
+      }
      },
      {
       "id": "s-2lxl9cibhwejti1n50dbax6ok",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Huddersfield Town",
-      "a": "Blackpool"
+      "a": "Blackpool",
+      "p": {
+       "pick": "H",
+       "gap": 13.75,
+       "pts": [
+        13.75,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2m9e2zcte10pgiffbcbue5pg4",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Leicester City",
-      "a": "AFC Wimbledon"
+      "a": "AFC Wimbledon",
+      "p": {
+       "pick": "H",
+       "gap": 6.25,
+       "pts": [
+        7.25,
+        1
+       ]
+      }
      },
      {
       "id": "s-2ml3hy3i6avhmracrscsy2e50",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Luton Town",
-      "a": "Bromley"
+      "a": "Bromley",
+      "p": {
+       "pick": "H",
+       "gap": 9.25,
+       "pts": [
+        9.25,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2mwnuo5nzqzl14l2dctvs7pqs",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Mansfield Town",
-      "a": "Barnsley"
+      "a": "Barnsley",
+      "p": {
+       "pick": "H",
+       "gap": 5.25,
+       "pts": [
+        5.25,
+        0
+       ]
+      }
      },
      {
       "id": "s-2n8b8w7sl9y290z2j4qmkg4d0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "MK Dons",
-      "a": "Leyton Orient"
+      "a": "Leyton Orient",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        4.5,
+        3
+       ]
+      }
      },
      {
       "id": "s-2njxnnwegxmefhlh33mym9vkk",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Notts County",
-      "a": "Cambridge United"
+      "a": "Cambridge United",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        6,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-2nvhdexussf4f0w2fo1ywxfro",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Oxford United",
-      "a": "Plymouth Argyle"
+      "a": "Plymouth Argyle",
+      "p": {
+       "pick": "H",
+       "gap": 9.5,
+       "pts": [
+        9.5,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2o72cd4vqpva1c4bv0e53p0k4",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Peterborough United",
-      "a": "Wycombe Wanderers"
+      "a": "Wycombe Wanderers",
+      "p": {
+       "pick": "D",
+       "gap": 0,
+       "pts": [
+        3,
+        3
+       ]
+      }
      },
      {
       "id": "s-2oijto4369u8gkmd785ijqntg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Stevenage",
-      "a": "Reading"
+      "a": "Reading",
+      "p": {
+       "pick": "A",
+       "gap": 2.25,
+       "pts": [
+        3,
+        5.25
+       ]
+      }
      },
      {
       "id": "s-2ou7tyjoobumxicst86554aac",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "AFC Wimbledon",
-      "a": "Luton Town"
+      "a": "Luton Town",
+      "p": {
+       "pick": "A",
+       "gap": 1,
+       "pts": [
+        4,
+        5
+       ]
+      }
      },
      {
       "id": "s-2p5uh20ikgrv1o0z3kfpllxjo",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Barnsley",
-      "a": "Burton Albion"
+      "a": "Burton Albion",
+      "p": {
+       "pick": "A",
+       "gap": 2,
+       "pts": [
+        3,
+        5
+       ]
+      }
      },
      {
       "id": "s-2phi1xoqnexcap45a7di14aac",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Blackpool",
-      "a": "Bradford City"
+      "a": "Bradford City",
+      "p": {
+       "pick": "A",
+       "gap": 5,
+       "pts": [
+        3,
+        8
+       ]
+      }
      },
      {
       "id": "s-2pt8ourxfwspg8ggs1nztoh78",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Bromley",
-      "a": "Oxford United"
+      "a": "Oxford United",
+      "p": {
+       "pick": "A",
+       "gap": 6.25,
+       "pts": [
+        3,
+        9.25
+       ]
+      }
      },
      {
       "id": "s-2q4yljhp25oumknqvk4tgqivo",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Cambridge United",
-      "a": "Doncaster Rovers"
+      "a": "Doncaster Rovers",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        7.75,
+        3
+       ]
+      }
      },
      {
       "id": "s-2qgj75e4efqglhsfg036yoduc",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Leyton Orient",
-      "a": "Leicester City"
+      "a": "Leicester City",
+      "p": {
+       "pick": "H",
+       "gap": 3.25,
+       "pts": [
+        6,
+        2.75
+       ]
+      }
      },
      {
       "id": "s-2qsbjyhezqdacyengdfd505qs",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Plymouth Argyle",
-      "a": "MK Dons"
+      "a": "MK Dons",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        3,
+        1.5
+       ]
+      }
      },
      {
       "id": "s-2rffzs3b9nacwvmzf8rl8oq38",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Sheffield Wednesday",
-      "a": "Mansfield Town"
+      "a": "Mansfield Town",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        4.75,
+        0
+       ]
+      }
      },
      {
       "id": "s-2rrhiqhwme3dyzpw6ehkwfu38",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Stockport County",
-      "a": "Huddersfield Town"
+      "a": "Huddersfield Town",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        6,
+        4.5
+       ]
+      }
      },
      {
       "id": "s-2s326xuqno9gk5h7qmxcqa2ok",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Wigan Athletic",
-      "a": "Notts County"
+      "a": "Notts County",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        5,
+        3.5
+       ]
+      }
      },
      {
       "id": "s-2sekgd20r4z1hox20r6v56ivo",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Wycombe Wanderers",
-      "a": "Stevenage"
+      "a": "Stevenage",
+      "p": {
+       "pick": "H",
+       "gap": 4.5,
+       "pts": [
+        4.5,
+        0
+       ]
+      }
      },
      {
       "id": "s-2r3qymxeqvojaqmzyce200v84",
       "ko": "2026-12-29T20:00:00Z",
       "day": "2026-12-29",
       "h": "Reading",
-      "a": "Peterborough United"
+      "a": "Peterborough United",
+      "p": {
+       "pick": "H",
+       "gap": 9.75,
+       "pts": [
+        9.75,
+        0
+       ],
+       "bank": true
+      }
      }
     ]
    }
@@ -3321,168 +3887,362 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Barnet",
-      "a": "Colchester United"
+      "a": "Colchester United",
+      "p": {
+       "pick": "H",
+       "gap": 7,
+       "pts": [
+        9,
+        2
+       ]
+      }
      },
      {
       "id": "s-2owg4bbhriwlzcnh2n6ishkic",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Bristol Rovers",
-      "a": "Walsall"
+      "a": "Walsall",
+      "p": {
+       "pick": "A",
+       "gap": 0.5,
+       "pts": [
+        4,
+        4.5
+       ]
+      }
      },
      {
       "id": "s-2p8j9vqfnj04j590phzkdtzis",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Cheltenham Town",
-      "a": "Port Vale"
+      "a": "Port Vale",
+      "p": {
+       "pick": "D",
+       "gap": 0,
+       "pts": [
+        5,
+        5
+       ]
+      }
      },
      {
       "id": "s-2pkg11ub4zsthurniyvd02tjo",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Chesterfield",
-      "a": "Northampton Town"
+      "a": "Northampton Town",
+      "p": {
+       "pick": "H",
+       "gap": 10.5,
+       "pts": [
+        10.5,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2pwcg0me5cz25dwwlvuujz384",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Crawley Town",
-      "a": "Gillingham"
+      "a": "Gillingham",
+      "p": {
+       "pick": "A",
+       "gap": 2,
+       "pts": [
+        4,
+        6
+       ]
+      }
      },
      {
       "id": "s-2q89oi70nfswxm1d1mrb9npjo",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Exeter City",
-      "a": "Newport County"
+      "a": "Newport County",
+      "p": {
+       "pick": "H",
+       "gap": 3.75,
+       "pts": [
+        4.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2qk644nq4hwu0n5g48yntm0pg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Fleetwood Town",
-      "a": "Crewe Alexandra"
+      "a": "Crewe Alexandra",
+      "p": {
+       "pick": "H",
+       "gap": 5.5,
+       "pts": [
+        6.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-2qw2t8q6ufgkg37aoxa3ix89g",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Oldham Athletic",
-      "a": "York City"
+      "a": "York City",
+      "p": {
+       "pick": "A",
+       "gap": 0.25,
+       "pts": [
+        4,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-2r7zp0er1s7awnybagmkvidxw",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Rotherham United",
-      "a": "Rochdale"
+      "a": "Rochdale",
+      "p": {
+       "pick": "A",
+       "gap": 1,
+       "pts": [
+        4,
+        5
+       ]
+      }
      },
      {
       "id": "s-2rk55gsmu3km6pxdpqvsdy0wk",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Salford City",
-      "a": "Grimsby Town"
+      "a": "Grimsby Town",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        5.5,
+        2
+       ]
+      }
      },
      {
       "id": "s-2rw35ra8356j22cui4ub9lc7o",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Shrewsbury Town",
-      "a": "Swindon Town"
+      "a": "Swindon Town",
+      "p": {
+       "pick": "H",
+       "gap": 5,
+       "pts": [
+        5,
+        0
+       ]
+      }
      },
      {
       "id": "s-2s823n5eo8q0i8wy03e56ii38",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Tranmere Rovers",
-      "a": "Accrington Stanley"
+      "a": "Accrington Stanley",
+      "p": {
+       "pick": "H",
+       "gap": 6.25,
+       "pts": [
+        8.25,
+        2
+       ]
+      }
      },
      {
       "id": "s-2sjxqi4s2md1oq7ags06bnw9g",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Accrington Stanley",
-      "a": "Rotherham United"
+      "a": "Rotherham United",
+      "p": {
+       "pick": "H",
+       "gap": 6.75,
+       "pts": [
+        7.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2swljbhr6epk8z1o5tqrvjtas",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Colchester United",
-      "a": "Crawley Town"
+      "a": "Crawley Town",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        5.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2t8sjt2mdv20ycj2yisntu9sk",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Crewe Alexandra",
-      "a": "Tranmere Rovers"
+      "a": "Tranmere Rovers",
+      "p": {
+       "pick": "A",
+       "gap": 1,
+       "pts": [
+        4,
+        5
+       ]
+      }
      },
      {
       "id": "s-2tkykyjleo6iyt1ve44ymtd78",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Gillingham",
-      "a": "Barnet"
+      "a": "Barnet",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        6,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-2twxjx13bqvb2be888gj3m2ok",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Grimsby Town",
-      "a": "Oldham Athletic"
+      "a": "Oldham Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 6.5,
+       "pts": [
+        7.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-2u8wsxe2j0a8npzzyr2l8yal0",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Newport County",
-      "a": "Shrewsbury Town"
+      "a": "Shrewsbury Town",
+      "p": {
+       "pick": "H",
+       "gap": 3.25,
+       "pts": [
+        4.25,
+        1
+       ]
+      }
      },
      {
       "id": "s-2ukxdxeif2dgkszw4e8gu3qc4",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Northampton Town",
-      "a": "Cheltenham Town"
+      "a": "Cheltenham Town",
+      "p": {
+       "pick": "A",
+       "gap": 0.75,
+       "pts": [
+        3,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-2uws676piptahw281x84jn6z8",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Port Vale",
-      "a": "Bristol Rovers"
+      "a": "Bristol Rovers",
+      "p": {
+       "pick": "H",
+       "gap": 8.75,
+       "pts": [
+        9.75,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2v8p4d2iie6dzf2m4uueq9xxw",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Rochdale",
-      "a": "Salford City"
+      "a": "Salford City",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        6,
+        4.25
+       ]
+      }
      },
      {
       "id": "s-2vkouunmy7wmd8vbv78ciizh0",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Swindon Town",
-      "a": "Exeter City"
+      "a": "Exeter City",
+      "p": {
+       "pick": "D",
+       "gap": 0,
+       "pts": [
+        3,
+        3
+       ]
+      }
      },
      {
       "id": "s-2vwju1v9ria249hha08qpur6c",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Walsall",
-      "a": "Chesterfield"
+      "a": "Chesterfield",
+      "p": {
+       "pick": "D",
+       "gap": 0,
+       "pts": [
+        5,
+        5
+       ]
+      }
      },
      {
       "id": "s-2w8g30pvr56z65webrf1mj47o",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "York City",
-      "a": "Fleetwood Town"
+      "a": "Fleetwood Town",
+      "p": {
+       "pick": "H",
+       "gap": 2,
+       "pts": [
+        5,
+        3
+       ]
+      }
      }
     ]
    }
@@ -4241,168 +5001,365 @@
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Aldershot Town",
-      "a": "Woking"
+      "a": "Woking",
+      "p": {
+       "pick": "H",
+       "gap": 2,
+       "pts": [
+        5,
+        3
+       ]
+      }
      },
      {
       "id": "s-9ev3excwd5cv61rbyf1uyy7tg",
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Eastleigh",
-      "a": "Worthing"
+      "a": "Worthing",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        5,
+        4.75
+       ]
+      }
      },
      {
       "id": "s-9e7xjbjib9tv5qdjtxjioj9ck",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Barrow",
-      "a": "Fylde"
+      "a": "Fylde",
+      "p": {
+       "pick": "H",
+       "gap": 3.75,
+       "pts": [
+        6,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-9ejji7lx5w0a8to85k82i6k9g",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Boreham Wood",
-      "a": "Wealdstone"
+      "a": "Wealdstone",
+      "p": {
+       "pick": "H",
+       "gap": 12,
+       "pts": [
+        13,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-9f6o7wwjg45yahhyblyw6to9g",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Gateshead",
-      "a": "Carlisle United"
+      "a": "Carlisle United",
+      "p": {
+       "pick": "A",
+       "gap": 6.5,
+       "pts": [
+        5,
+        11.5
+       ]
+      }
      },
      {
       "id": "s-9fi692gespnqglaihpikzlvkk",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Harrogate Town",
-      "a": "Halifax Town"
+      "a": "Halifax Town",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        5.25,
+        3
+       ]
+      }
      },
      {
       "id": "s-9ftqoqruwu2tirmst6diwxfro",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Hartlepool United",
-      "a": "Boston United"
+      "a": "Boston United",
+      "p": {
+       "pick": "H",
+       "gap": 7.25,
+       "pts": [
+        7.25,
+        0
+       ]
+      }
      },
      {
       "id": "s-9g5ap5nyrvppaou1r5s5nqu50",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Kidderminster Harriers",
-      "a": "Forest Green Rovers"
+      "a": "Forest Green Rovers",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        5.5,
+        2
+       ]
+      }
      },
      {
       "id": "s-9gh0ttkrbw9wvs7m0rs388vmc",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Scunthorpe United",
-      "a": "Altrincham"
+      "a": "Altrincham",
+      "p": {
+       "pick": "A",
+       "gap": 3.25,
+       "pts": [
+        4,
+        7.25
+       ]
+      }
      },
      {
       "id": "s-9gsn582e1lfn6lz0idqon2w44",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Solihull Moors",
-      "a": "Tamworth"
+      "a": "Tamworth",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        5.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-9h47z8iw8ukctd6ax1wq6e6fo",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Southend United",
-      "a": "Hornchurch"
+      "a": "Hornchurch",
+      "p": {
+       "pick": "H",
+       "gap": 8.25,
+       "pts": [
+        9.25,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-9hfvoohpvx1mgi95wqx5nx2j8",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Yeovil Town",
-      "a": "Sutton United"
+      "a": "Sutton United",
+      "p": {
+       "pick": "H",
+       "gap": 7.5,
+       "pts": [
+        8.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-9hrhebwzm13zxhaxje7y2hz4k",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Fylde",
-      "a": "Gateshead"
+      "a": "Gateshead",
+      "p": {
+       "pick": "H",
+       "gap": 10,
+       "pts": [
+        12,
+        2
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-9i37iccu8bc8lp93z52cwzxuc",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Altrincham",
-      "a": "Barrow"
+      "a": "Barrow",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        5,
+        3.5
+       ]
+      }
      },
      {
       "id": "s-9irbi0b0ht609o4okkuut91qs",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Carlisle United",
-      "a": "Hartlepool United"
+      "a": "Hartlepool United",
+      "p": {
+       "pick": "H",
+       "gap": 8.5,
+       "pts": [
+        10.5,
+        2
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-9j31ju85adhejh9nczrqvo4yc",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Halifax Town",
-      "a": "Scunthorpe United"
+      "a": "Scunthorpe United",
+      "p": {
+       "pick": "H",
+       "gap": 10,
+       "pts": [
+        11,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-9jqa3h1wxj6nc5r9mewga58us",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Hornchurch",
-      "a": "Boreham Wood"
+      "a": "Boreham Wood",
+      "p": {
+       "pick": "A",
+       "gap": 5.5,
+       "pts": [
+        4,
+        9.5
+       ]
+      }
      },
      {
       "id": "s-9k1y6r8kezq03abf35rbx2uxg",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Sutton United",
-      "a": "Southend United"
+      "a": "Southend United",
+      "p": {
+       "pick": "A",
+       "gap": 2.25,
+       "pts": [
+        4,
+        6.25
+       ]
+      }
      },
      {
       "id": "s-9kdpj8dic5ts8n7li4gm0x9g4",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Tamworth",
-      "a": "Kidderminster Harriers"
+      "a": "Kidderminster Harriers",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        4,
+        3.75
+       ]
+      }
      },
      {
       "id": "s-9l1138g45t7119lrd8lu129lg",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Woking",
-      "a": "Yeovil Town"
+      "a": "Yeovil Town",
+      "p": {
+       "pick": "H",
+       "gap": 0.75,
+       "pts": [
+        6,
+        5.25
+       ]
+      }
      },
      {
       "id": "s-9lcs6dydl0qubqoqtj0kt2rro",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Worthing",
-      "a": "Aldershot Town"
+      "a": "Aldershot Town",
+      "p": {
+       "pick": "H",
+       "gap": 5.25,
+       "pts": [
+        7.25,
+        2
+       ]
+      }
      },
      {
       "id": "s-9jemkb99lbwq4pcafytkugjro",
       "ko": "2026-12-29T19:00:00Z",
       "day": "2026-12-29",
       "h": "Forest Green Rovers",
-      "a": "Solihull Moors"
+      "a": "Solihull Moors",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        5.5,
+        2
+       ]
+      }
      },
      {
       "id": "s-9if0101kob5o153fysl6r6ihg",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Boston United",
-      "a": "Harrogate Town"
+      "a": "Harrogate Town",
+      "p": {
+       "pick": "A",
+       "gap": 3.5,
+       "pts": [
+        3,
+        6.5
+       ]
+      }
      },
      {
       "id": "s-9kpds46zjy7yxgb052rtlf66s",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "Wealdstone",
-      "a": "Eastleigh"
+      "a": "Eastleigh",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        4,
+        2.25
+       ]
+      }
      }
     ]
    }
@@ -5134,168 +6091,363 @@
       "ko": "2026-12-26T12:30:00Z",
       "day": "2026-12-26",
       "h": "Hebburn Town",
-      "a": "South Shields"
+      "a": "South Shields",
+      "p": {
+       "pick": "A",
+       "gap": 5.25,
+       "pts": [
+        3,
+        8.25
+       ]
+      }
      },
      {
       "id": "s-1rqu0dvo6obwntmjgla2mf578",
       "ko": "2026-12-26T13:00:00Z",
       "day": "2026-12-26",
       "h": "Brackley Town",
-      "a": "Oxford City"
+      "a": "Oxford City",
+      "p": {
+       "pick": "H",
+       "gap": 2,
+       "pts": [
+        6,
+        4
+       ]
+      }
      },
      {
       "id": "s-1s25u4wemy39rnty2rn00hogk",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Chester",
-      "a": "AFC Telford United"
+      "a": "AFC Telford United",
+      "p": {
+       "pick": "H",
+       "gap": 5,
+       "pts": [
+        8,
+        3
+       ]
+      }
      },
      {
       "id": "s-1sdfrcaxszw68g2a5jx7diolw",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Chorley",
-      "a": "Morecambe"
+      "a": "Morecambe",
+      "p": {
+       "pick": "H",
+       "gap": 2,
+       "pts": [
+        5,
+        3
+       ]
+      }
      },
      {
       "id": "s-1sonc5bsrmnj1b5m3y69ljk7o",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Darlington",
-      "a": "Scarborough Athletic"
+      "a": "Scarborough Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 3.75,
+       "pts": [
+        6,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-1szwed8icjuqkqyusmh8tb0us",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Harborough Town",
-      "a": "Bedford Town"
+      "a": "Bedford Town",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        4,
+        0.5
+       ]
+      }
      },
      {
       "id": "s-1tng5gbuz7wtrwpqhuae02cyc",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Hereford",
-      "a": "Merthyr Town"
+      "a": "Merthyr Town",
+      "p": {
+       "pick": "H",
+       "gap": 9.5,
+       "pts": [
+        10.5,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-1tymb2wpvxkjw8rett04ix7h0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "King's Lynn Town",
-      "a": "Spalding United"
+      "a": "Spalding United",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        4.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-1uahpen0u6uw1439vvyzhhyj8",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Macclesfield",
-      "a": "Buxton"
+      "a": "Buxton",
+      "p": {
+       "pick": "H",
+       "gap": 3.25,
+       "pts": [
+        5.25,
+        2
+       ]
+      }
      },
      {
       "id": "s-1um0ziduohoc3p4nbopig3od0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Marine",
-      "a": "Southport"
+      "a": "Southport",
+      "p": {
+       "pick": "H",
+       "gap": 8,
+       "pts": [
+        9,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-1uxdxi6lf9ykavmeigmg8o1lg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Radcliffe",
-      "a": "Spennymoor Town"
+      "a": "Spennymoor Town",
+      "p": {
+       "pick": "H",
+       "gap": 4.25,
+       "pts": [
+        5.25,
+        1
+       ]
+      }
      },
      {
       "id": "s-1v8lt04ijwkmh9bmvg6ub4kyc",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Worksop Town",
-      "a": "Hednesford Town"
+      "a": "Hednesford Town",
+      "p": {
+       "pick": "H",
+       "gap": 1.25,
+       "pts": [
+        6,
+        4.75
+       ]
+      }
      },
      {
       "id": "s-1vjqx1q9nogqtdnjesjptzl04",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "AFC Telford United",
-      "a": "Macclesfield"
+      "a": "Macclesfield",
+      "p": {
+       "pick": "H",
+       "gap": 4.25,
+       "pts": [
+        6,
+        1.75
+       ]
+      }
      },
      {
       "id": "s-1vv13mgxjdnaa20nqxn6ra784",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Bedford Town",
-      "a": "King's Lynn Town"
+      "a": "King's Lynn Town",
+      "p": {
+       "pick": "H",
+       "gap": 0.25,
+       "pts": [
+        3,
+        2.75
+       ]
+      }
      },
      {
       "id": "s-1w67hbvec784lsf906ztyifpw",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Buxton",
-      "a": "Radcliffe"
+      "a": "Radcliffe",
+      "p": {
+       "pick": "H",
+       "gap": 7.25,
+       "pts": [
+        8.25,
+        1
+       ]
+      }
      },
      {
       "id": "s-1wicgjzr0blwtpw88q7hkbr4k",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Hednesford Town",
-      "a": "Chorley"
+      "a": "Chorley",
+      "p": {
+       "pick": "H",
+       "gap": 6.25,
+       "pts": [
+        8.25,
+        2
+       ]
+      }
      },
      {
       "id": "s-1wtlctgr98rrdwra135o39250",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Merthyr Town",
-      "a": "Brackley Town"
+      "a": "Brackley Town",
+      "p": {
+       "pick": "A",
+       "gap": 0.5,
+       "pts": [
+        4,
+        4.5
+       ]
+      }
      },
      {
       "id": "s-1x4qwptza7qyqw945fgyq2nmc",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Morecambe",
-      "a": "Marine"
+      "a": "Marine",
+      "p": {
+       "pick": "H",
+       "gap": 4,
+       "pts": [
+        6,
+        2
+       ]
+      }
      },
      {
       "id": "s-1xg1meh58t2qa6dn22843aadw",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Oxford City",
-      "a": "Hereford"
+      "a": "Hereford",
+      "p": {
+       "pick": "H",
+       "gap": 1,
+       "pts": [
+        5,
+        4
+       ]
+      }
      },
      {
       "id": "s-1xrcfphl0ouky0lgzypo3u4no",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Scarborough Athletic",
-      "a": "Worksop Town"
+      "a": "Worksop Town",
+      "p": {
+       "pick": "A",
+       "gap": 0.5,
+       "pts": [
+        5,
+        5.5
+       ]
+      }
      },
      {
       "id": "s-1ydwxbmxdvaegu4rq3vg9iiac",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Southport",
-      "a": "Chester"
+      "a": "Chester",
+      "p": {
+       "pick": "A",
+       "gap": 6,
+       "pts": [
+        4,
+        10
+       ]
+      }
      },
      {
       "id": "s-1yp7mkpcwalf8etisrvp8qqs4",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Spalding United",
-      "a": "Harborough Town"
+      "a": "Harborough Town",
+      "p": {
+       "pick": "H",
+       "gap": 4.75,
+       "pts": [
+        5.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-1z0h80cu1esm5q48yz0hxekus",
       "ko": "2026-12-28T15:00:00Z",
       "day": "2026-12-28",
       "h": "Spennymoor Town",
-      "a": "Hebburn Town"
+      "a": "Hebburn Town",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        4,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-1y2pfsti7qlqauc5kdncrpvdg",
       "ko": "2026-12-29T19:45:00Z",
       "day": "2026-12-29",
       "h": "South Shields",
-      "a": "Darlington"
+      "a": "Darlington",
+      "p": {
+       "pick": "H",
+       "gap": 8.75,
+       "pts": [
+        11.75,
+        3
+       ],
+       "bank": true
+      }
      }
     ]
    }
@@ -5676,84 +6828,183 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Celtic",
-      "a": "Motherwell"
+      "a": "Motherwell",
+      "p": {
+       "pick": "H",
+       "gap": 10.75,
+       "pts": [
+        12.75,
+        2
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2pr98ijn0kioaeqpjwrbomec4",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Dundee",
-      "a": "St. Mirren"
+      "a": "St. Mirren",
+      "p": {
+       "pick": "H",
+       "gap": 1.75,
+       "pts": [
+        4,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-2q3nntl573qmyd4t6xcgvb9xw",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Falkirk",
-      "a": "Dundee United"
+      "a": "Dundee United",
+      "p": {
+       "pick": "H",
+       "gap": 1.25,
+       "pts": [
+        3.25,
+        2
+       ]
+      }
      },
      {
       "id": "s-2r4x43geppd2vie6wit4oqexg",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "St. Johnstone",
-      "a": "Aberdeen"
+      "a": "Aberdeen",
+      "p": {
+       "pick": "H",
+       "gap": 3.75,
+       "pts": [
+        4.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-2qsiaus69efotjvm73c2vrdw4",
       "ko": "2026-12-26T17:45:00Z",
       "day": "2026-12-26",
       "h": "Kilmarnock",
-      "a": "Rangers"
+      "a": "Rangers",
+      "p": {
+       "pick": "A",
+       "gap": 5.75,
+       "pts": [
+        6,
+        11.75
+       ]
+      }
      },
      {
       "id": "s-2qg1b6dngn3tljpoff90wocno",
       "ko": "2026-12-27T12:00:00Z",
       "day": "2026-12-27",
       "h": "Heart of Midlothian",
-      "a": "Hibernian"
+      "a": "Hibernian",
+      "p": {
+       "pick": "H",
+       "gap": 9.25,
+       "pts": [
+        11.25,
+        2
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2rh8zr60ja1m3sx86rtz5os9g",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "Aberdeen",
-      "a": "Motherwell"
+      "a": "Motherwell",
+      "p": {
+       "pick": "H",
+       "gap": 1.5,
+       "pts": [
+        4,
+        2.5
+       ]
+      }
      },
      {
       "id": "s-2rtj62aihiu6t5c7phq6nubro",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "Dundee United",
-      "a": "Celtic"
+      "a": "Celtic",
+      "p": {
+       "pick": "A",
+       "gap": 3.25,
+       "pts": [
+        5,
+        8.25
+       ]
+      }
      },
      {
       "id": "s-2s5vjze72jfl4idgdt3xmwt90",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "Hibernian",
-      "a": "St. Mirren"
+      "a": "St. Mirren",
+      "p": {
+       "pick": "H",
+       "gap": 2.25,
+       "pts": [
+        5,
+        2.75
+       ]
+      }
      },
      {
       "id": "s-2si5fvez30429516ycoi551xw",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "Kilmarnock",
-      "a": "Falkirk"
+      "a": "Falkirk",
+      "p": {
+       "pick": "H",
+       "gap": 3.75,
+       "pts": [
+        6,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-2sunh9p9st2u5rc88um9jh444",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "Rangers",
-      "a": "Dundee"
+      "a": "Dundee",
+      "p": {
+       "pick": "H",
+       "gap": 13.25,
+       "pts": [
+        14.25,
+        1
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-2t7079v4bp8ifrxvf0lhzsvmc",
       "ko": "2026-12-30T19:45:00Z",
       "day": "2026-12-30",
       "h": "St. Johnstone",
-      "a": "Heart of Midlothian"
+      "a": "Heart of Midlothian",
+      "p": {
+       "pick": "A",
+       "gap": 3.5,
+       "pts": [
+        4,
+        7.5
+       ]
+      }
      }
     ]
    }
@@ -6034,14 +7285,30 @@
       "ko": "2026-12-23T19:30:00Z",
       "day": "2026-12-23",
       "h": "Arbroath",
-      "a": "Inverness CT"
+      "a": "Inverness CT",
+      "p": {
+       "pick": "H",
+       "gap": 3,
+       "pts": [
+        6,
+        3
+       ]
+      }
      },
      {
       "id": "s-3ev0fgnhdyvl4v9vgt0hd92j8",
       "ko": "2026-12-23T19:45:00Z",
       "day": "2026-12-23",
       "h": "Ayr United",
-      "a": "Greenock Morton"
+      "a": "Greenock Morton",
+      "p": {
+       "pick": "H",
+       "gap": 5.5,
+       "pts": [
+        6.5,
+        1
+       ]
+      }
      }
     ],
     "played": 5,
@@ -6057,21 +7324,47 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Dunfermline Athletic",
-      "a": "Raith Rovers"
+      "a": "Raith Rovers",
+      "p": {
+       "pick": "H",
+       "gap": 10,
+       "pts": [
+        10,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-3fgyji29rfohqzb7mfdsil05w",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Livingston",
-      "a": "Stenhousemuir"
+      "a": "Stenhousemuir",
+      "p": {
+       "pick": "H",
+       "gap": 2.5,
+       "pts": [
+        6,
+        3.5
+       ]
+      }
      },
      {
       "id": "s-3frxz2f9pzag212g5g70eygic",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Partick Thistle",
-      "a": "Queen's Park"
+      "a": "Queen's Park",
+      "p": {
+       "pick": "H",
+       "gap": 15.25,
+       "pts": [
+        15.25,
+        0
+       ],
+       "bank": true
+      }
      }
     ]
    }
@@ -6406,14 +7699,31 @@
       "ko": "2026-12-23T19:45:00Z",
       "day": "2026-12-23",
       "h": "Alloa Athletic",
-      "a": "East Fife"
+      "a": "East Fife",
+      "p": {
+       "pick": "H",
+       "gap": 0.75,
+       "pts": [
+        3,
+        2.25
+       ]
+      }
      },
      {
       "id": "s-3nw762erta73j0lehsryj3b4k",
       "ko": "2026-12-23T19:45:00Z",
       "day": "2026-12-23",
       "h": "Ross County",
-      "a": "Montrose"
+      "a": "Montrose",
+      "p": {
+       "pick": "H",
+       "gap": 15.75,
+       "pts": [
+        15.75,
+        0
+       ],
+       "bank": true
+      }
      }
     ],
     "played": 5,
@@ -6429,21 +7739,46 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Cove Rangers",
-      "a": "Peterhead"
+      "a": "Peterhead",
+      "p": {
+       "pick": "H",
+       "gap": 3.5,
+       "pts": [
+        5.5,
+        2
+       ]
+      }
      },
      {
       "id": "s-3n69t4sky60vurntnmw400zys",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "East Kilbride",
-      "a": "Queen of the South"
+      "a": "Queen of the South",
+      "p": {
+       "pick": "H",
+       "gap": 10.75,
+       "pts": [
+        10.75,
+        0
+       ],
+       "bank": true
+      }
      },
      {
       "id": "s-3njbkcu2tksn75r2zz20f7od0",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Hamilton Academical",
-      "a": "Airdrieonians"
+      "a": "Airdrieonians",
+      "p": {
+       "pick": "H",
+       "gap": 4.25,
+       "pts": [
+        8.25,
+        4
+       ]
+      }
      }
     ]
    }
@@ -6760,14 +8095,31 @@
       "ko": "2026-12-23T19:45:00Z",
       "day": "2026-12-23",
       "h": "Elgin City",
-      "a": "Forfar Athletic"
+      "a": "Forfar Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 5.5,
+       "pts": [
+        6.5,
+        1
+       ]
+      }
      },
      {
       "id": "s-39c9slc93ap913vw6vy9uo93o",
       "ko": "2026-12-23T19:45:00Z",
       "day": "2026-12-23",
       "h": "Stranraer",
-      "a": "Annan Athletic"
+      "a": "Annan Athletic",
+      "p": {
+       "pick": "H",
+       "gap": 11.75,
+       "pts": [
+        13.75,
+        2
+       ],
+       "bank": true
+      }
      }
     ],
     "played": 5,
@@ -6783,21 +8135,45 @@
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Dumbarton",
-      "a": "Clyde"
+      "a": "Clyde",
+      "p": {
+       "pick": "A",
+       "gap": 5,
+       "pts": [
+        4,
+        9
+       ]
+      }
      },
      {
       "id": "s-391024jcs4j9u7x0enlw1op3o",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "Kelty Hearts",
-      "a": "Stirling Albion"
+      "a": "Stirling Albion",
+      "p": {
+       "pick": "H",
+       "gap": 5.75,
+       "pts": [
+        6.75,
+        1
+       ]
+      }
      },
      {
       "id": "s-39ngpen7z0fbfg1w0mylhti50",
       "ko": "2026-12-26T15:00:00Z",
       "day": "2026-12-26",
       "h": "The Spartans",
-      "a": "Edinburgh City"
+      "a": "Edinburgh City",
+      "p": {
+       "pick": "H",
+       "gap": 2.75,
+       "pts": [
+        5,
+        2.25
+       ]
+      }
      }
     ]
    }

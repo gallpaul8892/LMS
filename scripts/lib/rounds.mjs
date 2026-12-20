@@ -37,7 +37,7 @@ export function buildRounds(results, maxRounds = 5) {
  * - next: the first round after that (or that same round, if none of it is played yet).
  */
 export function planAhead(results, fixtures) {
-  const fx = fixtures.filter(f => f.day).map(f => ({ id: f.id, ko: f.ko, day: f.day, h: f.hn, a: f.an }));
+  const fx = fixtures.filter(f => f.day).map(f => ({ id: f.id, ko: f.ko, day: f.day, h: f.hn, a: f.an, hk: f.h, ak: f.a }));
   if (!fx.length) return { current: null, next: null };
   const fxBy = group(fx);
   const starts = [...fxBy.keys()].sort();

@@ -1,19 +1,103 @@
 {
-  "historyMonths": 3,
-  "keepDays": 120,
+  "historyMonths": 6,
+  "keepDays": 330,
   "maxRounds": 5,
   "fixtureDaysAhead": 14,
   "requestDelayMs": 400,
   "leagues": [
-    { "key": "premier-league",         "name": "Premier League",                "country": "England",  "slug": "premier-league" },
-    { "key": "championship",           "name": "Championship",                  "country": "England",  "slug": "championship" },
-    { "key": "league-one",             "name": "League One",                    "country": "England",  "slug": "league-one" },
-    { "key": "league-two",             "name": "League Two",                    "country": "England",  "slug": "league-two" },
-    { "key": "national-league",        "name": "National League",               "country": "England",  "slug": "national-league" },
-    { "key": "national-league-ns",     "name": "National League North / South", "country": "England",  "slug": "national-league-north" },
-    { "key": "scottish-premiership",   "name": "Scottish Premiership",          "country": "Scotland", "slug": "scottish-premiership" },
-    { "key": "scottish-championship",  "name": "Scottish Championship",         "country": "Scotland", "slug": "scottish-championship" },
-    { "key": "scottish-league-one",    "name": "Scottish League One",           "country": "Scotland", "slug": "scottish-league-one" },
-    { "key": "scottish-league-two",    "name": "Scottish League Two",           "country": "Scotland", "slug": "scottish-league-two" }
-  ]
+    {
+      "key": "premier-league",
+      "name": "Premier League",
+      "country": "England",
+      "slug": "premier-league"
+    },
+    {
+      "key": "championship",
+      "name": "Championship",
+      "country": "England",
+      "slug": "championship"
+    },
+    {
+      "key": "league-one",
+      "name": "League One",
+      "country": "England",
+      "slug": "league-one"
+    },
+    {
+      "key": "league-two",
+      "name": "League Two",
+      "country": "England",
+      "slug": "league-two"
+    },
+    {
+      "key": "national-league",
+      "name": "National League",
+      "country": "England",
+      "slug": "national-league"
+    },
+    {
+      "key": "national-league-ns",
+      "name": "National League North / South",
+      "country": "England",
+      "slug": "national-league-north"
+    },
+    {
+      "key": "scottish-premiership",
+      "name": "Scottish Premiership",
+      "country": "Scotland",
+      "slug": "scottish-premiership"
+    },
+    {
+      "key": "scottish-championship",
+      "name": "Scottish Championship",
+      "country": "Scotland",
+      "slug": "scottish-championship"
+    },
+    {
+      "key": "scottish-league-one",
+      "name": "Scottish League One",
+      "country": "Scotland",
+      "slug": "scottish-league-one"
+    },
+    {
+      "key": "scottish-league-two",
+      "name": "Scottish League Two",
+      "country": "Scotland",
+      "slug": "scottish-league-two"
+    }
+  ],
+  "formGames": 10,
+  "venueFormMode": "lastNAtVenue",
+  "drawMargin": 1,
+  "drawValue": 0.5,
+  "positionMode": "points",
+  "pointsPerUnit": 3,
+  "weights": {
+    "form": 1,
+    "venueForm": 1,
+    "position": 1,
+    "h2h": 1
+  },
+  "homeBonus": 0,
+  "overUnderLine": 2.5,
+  "tuned": {
+    "_note": "Weights found by backtesting; table-points position added 29 Nov 2026 (48.7% vs 47.1% for the original rules)",
+    "formGames": 5,
+    "venueFormMode": "lastNAtVenue",
+    "weights": {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0.5,
+      "h2h": 0
+    },
+    "homeBonus": 3,
+    "drawMargin": 0,
+    "drawValue": 0,
+    "positionMode": "points",
+    "pointsPerUnit": 2
+  },
+  "bankers": {
+    "_note": "Tuned-model favourites with a points gap of at least minGap; call = favourite wins OR draws (~85% in backtest)",
+    "minGap": 8
+  }
 }

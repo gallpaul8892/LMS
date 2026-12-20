@@ -115,3 +115,6 @@ h2 .lgc { font-size: 13px; font-weight: 400; margin-left: 6px; }
 }
 .win { color: var(--accent); }
 .small { font-size: 13px; margin: 6px 0 0; }
+
+.match.res .pickline { grid-column: 1 / -1; margin: 0; }
+.badge.bank { background: #fff1c2; color: #7a5a00; margin-left: 4px; }

@@ -6,6 +6,7 @@ const PREFS_KEY = 'lms.prefs.v1';
 const DEFAULT_LEAGUES = ['scottish-premiership', 'scottish-championship']; // shown until the visitor saves their own choice
 const state = { league: '', q: '' };
 const extra = {};          // league key -> extra older rounds revealed
+const showAllPicks = {};   // league key -> show every suggested winner, not just the top 5
 let D = null;
 
 // ---------------- preferences (localStorage) ----------------
@@ -48,12 +49,42 @@ function filterMatches(list) {
 
 function fixtureRow(m) {
   if (m.hs != null) return matchRow(m); // already played: show the score
+  const p = m.p, hp = p?.pick === 'H', ap = p?.pick === 'A';
   return `<div class="match res">
     <span class="time">${fmtTime(m.ko)}</span>
-    <span class="team home"><span class="nm">${esc(m.h)}</span></span>
+    <span class="team home ${hp ? 'fav' : ''}"><span class="nm">${esc(m.h)}</span></span>
     <span class="score"><span class="pts muted">v</span></span>
-    <span class="team"><span class="nm">${esc(m.a)}</span></span>
+    <span class="team ${ap ? 'fav' : ''}"><span class="nm">${esc(m.a)}</span></span>
+    ${p ? `<span class="pickline muted small">Tuned pick: <b class="win">${p.pick === 'D' ? 'Draw' : esc(hp ? m.h : m.a) + ' win'}</b> · gap ${p.gap}${p.bank ? ' <span class="badge bank">★ win or draw</span>' : ''}</span>` : ''}
   </div>`;
+}
+
+// ---------------- suggested winners (tuned model) ----------------
+const picksOf = l => {
+  const n = l.current || l.next;
+  if (!n) return { n, list: [] };
+  const list = n.matches.filter(m => m.hs == null && m.p && m.p.pick !== 'D').map(m => {
+    const home = m.p.pick === 'H';
+    return { team: home ? m.h : m.a, opp: home ? m.a : m.h, home, gap: m.p.gap, bank: !!m.p.bank, day: m.day, league: l.name, key: l.key };
+  }).sort((a, b) => b.gap - a.gap || a.team.localeCompare(b.team));
+  return { n, list };
+};
+const pickRow = (s, withLeague) => `<tr><td class="l"><b class="win">${esc(s.team)}</b> <span class="muted">${s.home ? 'v' : 'at'} ${esc(s.opp)}${withLeague ? ` · ${esc(s.league)}` : ''}</span>${s.bank ? ' <span class="badge bank">★</span>' : ''}</td><td class="muted">${fmtShort(s.day)}</td><td>${s.gap}</td></tr>`;
+const picksTable = (rows, withLeague) => `<div class="tbl"><table><thead><tr><th class="l">Team to win</th><th>Date</th><th>Gap</th></tr></thead><tbody>${rows.map(r => pickRow(r, withLeague)).join('')}</tbody></table></div>`;
+
+function suggestedBlock(view) {
+  const q = state.q.trim().toLowerCase();
+  const per = view.map(l => ({ l, ...picksOf(l) })).map(x => ({ ...x, list: q ? x.list.filter(s => s.team.toLowerCase().includes(q) || s.opp.toLowerCase().includes(q)) : x.list })).filter(x => x.list.length);
+  if (!per.length) return `<div class="empty">No suggestions yet — fixtures for the next round haven't been announced.</div>`;
+  const all = per.flatMap(x => x.list).sort((a, b) => b.gap - a.gap || a.team.localeCompare(b.team));
+  let h = '';
+  if (per.length > 1) h += `<h3>Strongest picks across your leagues</h3>${picksTable(all.slice(0, 5), true)}`;
+  for (const x of per) {
+    const shown = showAllPicks[x.l.key] ? x.list : x.list.slice(0, 5);
+    h += `<h3>${esc(x.l.name)} <span class="muted">· ${x.l.current ? 'round in play' : 'next round'}, ${range(x.n)}</span></h3>${picksTable(shown, false)}`;
+    if (x.list.length > 5) h += `<div class="row"><button class="btn" data-allpicks="${x.l.key}">${showAllPicks[x.l.key] ? 'Show top 5 only' : `Show all ${x.list.length} picks`}</button></div>`;
+  }
+  return h + `<p class="muted small">Ranked by the tuned model's points gap — the bigger the gap, the safer the pick. ★ = strong favourite (win or draw about 85% in backtest). Plan around a team you can use later, not just this round.</p>`;
 }
 
 // Winning teams of a round: one line per win, plus a count of draws.
@@ -103,6 +134,7 @@ function renderResults() {
 
   const win = view.filter(l => l.rounds[0]).map(l => winnersBlock(l, l.rounds[0])).join('');
   html += `<h2>Winning teams · previous round</h2>${win || `<div class="empty">${state.q ? `No winning team matches “${esc(state.q)}”.` : 'No results stored yet.'}</div>`}`;
+  html += `<h2>Suggested winners <span class="muted lgc">(tuned prediction model)</span></h2>${suggestedBlock(view)}`;
   const nxt = view.map(nextBlock).join('');
   html += `<h2>Next round fixtures <span class="muted lgc">(a part-played round stays here with scores until it's finished)</span></h2>${nxt || `<div class="empty">No fixtures match “${esc(state.q)}”.</div>`}`;
   html += `<h2>Results</h2>`;
@@ -177,6 +209,8 @@ function showTab(name) {
 document.addEventListener('click', e => {
   const t = e.target.closest('#tabs button, [data-go]');
   if (t) { e.preventDefault(); showTab(t.dataset.tab || t.dataset.go); return; }
+  const ap = e.target.closest('[data-allpicks]');
+  if (ap) { showAllPicks[ap.dataset.allpicks] = !showAllPicks[ap.dataset.allpicks]; renderResults(); return; }
   const more = e.target.closest('[data-more]');
   if (more) { extra[more.dataset.more] = (extra[more.dataset.more] || 0) + 1; renderResults(); return; }
   const sel = e.target.closest('[data-sel]');
