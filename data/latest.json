@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:45:13.674Z",
+ "generatedAt": "2026-12-20T17:47:49.758Z",
  "today": "2026-12-20",
  "failed": [],
  "leagues": [
@@ -9,88 +9,8 @@
    "country": "England",
    "rounds": [
     {
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "partial": false,
-     "matches": [
-      {
-       "id": "s-5cl8cy4rbw4u9xs79uquqml1w",
-       "ko": "2026-12-19T12:30:00Z",
-       "day": "2026-12-19",
-       "h": "Brentford",
-       "a": "Newcastle United",
-       "hs": 1,
-       "as": 4
-      },
-      {
-       "id": "s-5bwga14g8hm7pvkxffghi85xw",
-       "ko": "2026-12-19T15:00:00Z",
-       "day": "2026-12-19",
-       "h": "Bournemouth",
-       "a": "Coventry City",
-       "hs": 1,
-       "as": 1
-      },
-      {
-       "id": "s-5dpqwsgft7uxzwl6nfh7zoj6c",
-       "ko": "2026-12-19T15:00:00Z",
-       "day": "2026-12-19",
-       "h": "Leeds United",
-       "a": "Fulham",
-       "hs": 3,
-       "as": 0
-      },
-      {
-       "id": "s-5eelckwx8xntlz5dl200pg844",
-       "ko": "2026-12-19T15:00:00Z",
-       "day": "2026-12-19",
-       "h": "Manchester City",
-       "a": "Hull City",
-       "hs": 2,
-       "as": 1
-      },
-      {
-       "id": "s-5e238cfa8puivg2aniwviz8yc",
-       "ko": "2026-12-19T17:30:00Z",
-       "day": "2026-12-19",
-       "h": "Liverpool",
-       "a": "Tottenham Hotspur",
-       "hs": 2,
-       "as": 1
-      },
-      {
-       "id": "s-5cxhx0hckrs87gnahaky1zz84",
-       "ko": "2026-12-20T14:00:00Z",
-       "day": "2026-12-20",
-       "h": "Brighton & Hove Albion",
-       "a": "Ipswich Town",
-       "hs": 4,
-       "as": 0
-      },
-      {
-       "id": "s-5eqvg5gnv3uxa1yy7xun6e8t0",
-       "ko": "2026-12-20T14:00:00Z",
-       "day": "2026-12-20",
-       "h": "Nottingham Forest",
-       "a": "Everton",
-       "hs": 2,
-       "as": 1
-      },
-      {
-       "id": "s-5f3djj870wu5if9dt7ko50cus",
-       "ko": "2026-12-20T14:00:00Z",
-       "day": "2026-12-20",
-       "h": "Sunderland",
-       "a": "Crystal Palace",
-       "hs": 2,
-       "as": 2
-      }
-     ]
-    },
-    {
      "from": "2026-12-12",
      "to": "2026-12-14",
-     "partial": false,
      "matches": [
       {
        "id": "s-59uetp1np8jwtpme47ah0vm6s",
@@ -187,7 +107,6 @@
     {
      "from": "2026-12-05",
      "to": "2026-12-06",
-     "partial": false,
      "matches": [
       {
        "id": "s-5624cul5b9zx5jb207e8ea51w",
@@ -284,7 +203,6 @@
     {
      "from": "2026-12-01",
      "to": "2026-12-03",
-     "partial": false,
      "matches": [
       {
        "id": "s-52xqxvu7y7hc67mvhinj4cums",
@@ -381,7 +299,6 @@
     {
      "from": "2026-11-27",
      "to": "2026-11-29",
-     "partial": false,
      "matches": [
       {
        "id": "s-50voo5vk1cmq1r4gjo2dwh4pg",
@@ -474,18 +391,264 @@
        "as": 2
       }
      ]
+    },
+    {
+     "from": "2026-11-21",
+     "to": "2026-11-23",
+     "matches": [
+      {
+       "id": "s-4x42j8f8ikdvp1z6nmqoxstn8",
+       "ko": "2026-11-21T12:30:00Z",
+       "day": "2026-11-21",
+       "h": "Manchester City",
+       "a": "Fulham",
+       "hs": 1,
+       "as": 1
+      },
+      {
+       "id": "s-4uq3dwjemb2o2xavhsk9wszdg",
+       "ko": "2026-11-21T15:00:00Z",
+       "day": "2026-11-21",
+       "h": "Bournemouth",
+       "a": "Nottingham Forest",
+       "hs": 2,
+       "as": 0
+      },
+      {
+       "id": "s-4v2b3zg4479svvku6mezupfro",
+       "ko": "2026-11-21T15:00:00Z",
+       "day": "2026-11-21",
+       "h": "Aston Villa",
+       "a": "Sunderland",
+       "hs": 0,
+       "as": 0
+      },
+      {
+       "id": "s-4vqxpltefcdchpzkgwz3yr310",
+       "ko": "2026-11-21T15:00:00Z",
+       "day": "2026-11-21",
+       "h": "Chelsea",
+       "a": "Leeds United",
+       "hs": 1,
+       "as": 4
+      },
+      {
+       "id": "s-4w3atupelzlb2at14x7zk7578",
+       "ko": "2026-11-21T15:00:00Z",
+       "day": "2026-11-21",
+       "h": "Coventry City",
+       "a": "Crystal Palace",
+       "hs": 3,
+       "as": 2
+      },
+      {
+       "id": "s-4xsnkddrdioejztg91k7ducyc",
+       "ko": "2026-11-21T15:00:00Z",
+       "day": "2026-11-21",
+       "h": "Tottenham Hotspur",
+       "a": "Ipswich Town",
+       "hs": 2,
+       "as": 0
+      },
+      {
+       "id": "s-4xgd5lkdaorn0jxd9qsx1rqxg",
+       "ko": "2026-11-21T17:30:00Z",
+       "day": "2026-11-21",
+       "h": "Newcastle United",
+       "a": "Arsenal",
+       "hs": 2,
+       "as": 2
+      },
+      {
+       "id": "s-4wfi4qj9ndn19vvw8gc5e71n8",
+       "ko": "2026-11-22T14:00:00Z",
+       "day": "2026-11-22",
+       "h": "Hull City",
+       "a": "Brighton & Hove Albion",
+       "hs": 2,
+       "as": 0
+      },
+      {
+       "id": "s-4wrsp64aq5fpx9pq0b76gdlhw",
+       "ko": "2026-11-22T16:30:00Z",
+       "day": "2026-11-22",
+       "h": "Liverpool",
+       "a": "Manchester United",
+       "hs": 4,
+       "as": 0
+      },
+      {
+       "id": "s-4veowc3ye0ziovl62553c2g44",
+       "ko": "2026-11-23T20:00:00Z",
+       "day": "2026-11-23",
+       "h": "Brentford",
+       "a": "Everton",
+       "hs": 4,
+       "as": 0
+      }
+     ]
     }
    ],
-   "next": {
-    "from": "2026-12-21",
+   "current": {
+    "from": "2026-12-19",
     "to": "2026-12-21",
+    "played": 8,
+    "total": 9,
     "matches": [
+     {
+      "id": "s-5cl8cy4rbw4u9xs79uquqml1w",
+      "ko": "2026-12-19T12:30:00Z",
+      "day": "2026-12-19",
+      "h": "Brentford",
+      "a": "Newcastle United",
+      "hs": 1,
+      "as": 4
+     },
+     {
+      "id": "s-5bwga14g8hm7pvkxffghi85xw",
+      "ko": "2026-12-19T15:00:00Z",
+      "day": "2026-12-19",
+      "h": "Bournemouth",
+      "a": "Coventry City",
+      "hs": 1,
+      "as": 1
+     },
+     {
+      "id": "s-5dpqwsgft7uxzwl6nfh7zoj6c",
+      "ko": "2026-12-19T15:00:00Z",
+      "day": "2026-12-19",
+      "h": "Leeds United",
+      "a": "Fulham",
+      "hs": 3,
+      "as": 0
+     },
+     {
+      "id": "s-5eelckwx8xntlz5dl200pg844",
+      "ko": "2026-12-19T15:00:00Z",
+      "day": "2026-12-19",
+      "h": "Manchester City",
+      "a": "Hull City",
+      "hs": 2,
+      "as": 1
+     },
+     {
+      "id": "s-5e238cfa8puivg2aniwviz8yc",
+      "ko": "2026-12-19T17:30:00Z",
+      "day": "2026-12-19",
+      "h": "Liverpool",
+      "a": "Tottenham Hotspur",
+      "hs": 2,
+      "as": 1
+     },
+     {
+      "id": "s-5cxhx0hckrs87gnahaky1zz84",
+      "ko": "2026-12-20T14:00:00Z",
+      "day": "2026-12-20",
+      "h": "Brighton & Hove Albion",
+      "a": "Ipswich Town",
+      "hs": 4,
+      "as": 0
+     },
+     {
+      "id": "s-5eqvg5gnv3uxa1yy7xun6e8t0",
+      "ko": "2026-12-20T14:00:00Z",
+      "day": "2026-12-20",
+      "h": "Nottingham Forest",
+      "a": "Everton",
+      "hs": 2,
+      "as": 1
+     },
+     {
+      "id": "s-5f3djj870wu5if9dt7ko50cus",
+      "ko": "2026-12-20T14:00:00Z",
+      "day": "2026-12-20",
+      "h": "Sunderland",
+      "a": "Crystal Palace",
+      "hs": 2,
+      "as": 2
+     },
      {
       "id": "s-5d9p7pp3ad4zdmz8jxoj8azh0",
       "ko": "2026-12-21T20:00:00Z",
       "day": "2026-12-21",
       "h": "Chelsea",
       "a": "Aston Villa"
+     }
+    ]
+   },
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-27",
+    "matches": [
+     {
+      "id": "s-5ffrow0svll0h4kpb0z4e347o",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Aston Villa",
+      "a": "Leeds United"
+     },
+     {
+      "id": "s-5gh2922vm05hyo8y0y5o4s6xg",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Everton",
+      "a": "Sunderland"
+     },
+     {
+      "id": "s-5gtu6qmzu4mcv4iiv79gp6az8",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Fulham",
+      "a": "Brighton & Hove Albion"
+     },
+     {
+      "id": "s-5hiibs83bel1lssctvx4hgg0k",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Ipswich Town",
+      "a": "Brentford"
+     },
+     {
+      "id": "s-5ijft6cqa328msiqynqry2exg",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Tottenham Hotspur",
+      "a": "Bournemouth"
+     },
+     {
+      "id": "s-5h67xupg12axj9m0v6e9t4ro4",
+      "ko": "2026-12-26T17:30:00Z",
+      "day": "2026-12-26",
+      "h": "Hull City",
+      "a": "Liverpool"
+     },
+     {
+      "id": "s-5i74bt2qby9nu2j4gxiauo1zo",
+      "ko": "2026-12-26T20:00:00Z",
+      "day": "2026-12-26",
+      "h": "Newcastle United",
+      "a": "Manchester City"
+     },
+     {
+      "id": "s-5fsam5dr4sedvr99z8il9rfv8",
+      "ko": "2026-12-27T14:00:00Z",
+      "day": "2026-12-27",
+      "h": "Coventry City",
+      "a": "Chelsea"
+     },
+     {
+      "id": "s-5hus55kbhcz9ubuaihuqahudw",
+      "ko": "2026-12-27T16:30:00Z",
+      "day": "2026-12-27",
+      "h": "Manchester United",
+      "a": "Nottingham Forest"
+     },
+     {
+      "id": "s-5g4ndt2olustigl6demznb95g",
+      "ko": "2026-12-27T19:00:00Z",
+      "day": "2026-12-27",
+      "h": "Crystal Palace",
+      "a": "Arsenal"
      }
     ]
    }
@@ -498,7 +661,6 @@
     {
      "from": "2026-12-18",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-2rjln97whmnglid1y27y97kt0",
@@ -613,7 +775,6 @@
     {
      "from": "2026-12-11",
      "to": "2026-12-13",
-     "partial": false,
      "matches": [
       {
        "id": "s-2ksdlz3a96vx8z1ydk395q8es",
@@ -728,7 +889,6 @@
     {
      "from": "2026-12-08",
      "to": "2026-12-09",
-     "partial": false,
      "matches": [
       {
        "id": "s-2gxhpeh4bb27g5vgf7cc9rzmc",
@@ -843,7 +1003,6 @@
     {
      "from": "2026-12-04",
      "to": "2026-12-06",
-     "partial": false,
      "matches": [
       {
        "id": "s-2fbr0zet60ejrjj1i92i6s844",
@@ -958,7 +1117,6 @@
     {
      "from": "2026-11-27",
      "to": "2026-11-29",
-     "partial": false,
      "matches": [
       {
        "id": "s-2b4yiu3wy119f2tpqstsc3h90",
@@ -1071,6 +1229,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-26",
     "to": "2026-12-26",
@@ -1170,7 +1329,6 @@
     {
      "from": "2026-12-15",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-17dedx6nb4qg1fatpmy1q8nbo",
@@ -1312,7 +1470,6 @@
     {
      "from": "2026-12-05",
      "to": "2026-12-12",
-     "partial": false,
      "matches": [
       {
        "id": "s-1zov085980rq9jvuhhc5pgn4k",
@@ -1436,7 +1593,6 @@
     {
      "from": "2026-12-01",
      "to": "2026-12-01",
-     "partial": false,
      "matches": [
       {
        "id": "s-2barnoy58womc9pxw3jh8qkgk",
@@ -1551,7 +1707,6 @@
     {
      "from": "2026-11-24",
      "to": "2026-11-28",
-     "partial": false,
      "matches": [
       {
        "id": "s-16qdwf025flh3uils5440ror8",
@@ -1702,7 +1857,6 @@
     {
      "from": "2026-11-14",
      "to": "2026-11-21",
-     "partial": false,
      "matches": [
       {
        "id": "s-1xr5r3qyvbozt8hsjx52uwe8k",
@@ -1860,6 +2014,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-22",
     "to": "2026-12-22",
@@ -1882,7 +2037,6 @@
     {
      "from": "2026-12-15",
      "to": "2026-12-20",
-     "partial": false,
      "matches": [
       {
        "id": "s-1dpzvse1ext503cc7y0qd68lw",
@@ -2006,7 +2160,6 @@
     {
      "from": "2026-12-05",
      "to": "2026-12-12",
-     "partial": false,
      "matches": [
       {
        "id": "s-1gdg34knsb6zlretf6nzor504",
@@ -2139,7 +2292,6 @@
     {
      "from": "2026-12-01",
      "to": "2026-12-01",
-     "partial": false,
      "matches": [
       {
        "id": "s-2ckef7bou7hzqtatgp0tcoftg",
@@ -2245,7 +2397,6 @@
     {
      "from": "2026-11-24",
      "to": "2026-11-28",
-     "partial": false,
      "matches": [
       {
        "id": "s-19egxpgnsarp66shee8a1ghlg",
@@ -2378,7 +2529,6 @@
     {
      "from": "2026-11-21",
      "to": "2026-11-21",
-     "partial": false,
      "matches": [
       {
        "id": "s-268188z5sco1f5m1hzmebm51w",
@@ -2491,6 +2641,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-26",
     "to": "2026-12-26",
@@ -2590,7 +2741,6 @@
     {
      "from": "2026-12-18",
      "to": "2026-12-20",
-     "partial": false,
      "matches": [
       {
        "id": "s-99z5fx4oz5a91d32dzn9ez504",
@@ -2696,7 +2846,6 @@
     {
      "from": "2026-12-08",
      "to": "2026-12-09",
-     "partial": false,
      "matches": [
       {
        "id": "s-9902nbgpoy6sgv4c43btyoems",
@@ -2811,7 +2960,6 @@
     {
      "from": "2026-12-04",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-925f1gh5td36kaxqkxbraeec4",
@@ -2890,7 +3038,6 @@
     {
      "from": "2026-11-27",
      "to": "2026-11-28",
-     "partial": false,
      "matches": [
       {
        "id": "s-8y80grdjifseerrmnqk7o213o",
@@ -2996,7 +3143,6 @@
     {
      "from": "2026-11-24",
      "to": "2026-11-25",
-     "partial": false,
      "matches": [
       {
        "id": "s-8uciwtjin8w5ly2evul4t1mok",
@@ -3109,6 +3255,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-26",
     "to": "2026-12-26",
@@ -3208,7 +3355,6 @@
     {
      "from": "2026-12-12",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-13fayya7pv0hsuiy3lvksv4t0",
@@ -3350,7 +3496,6 @@
     {
      "from": "2026-12-08",
      "to": "2026-12-08",
-     "partial": false,
      "matches": [
       {
        "id": "s-1k68lyeo0ca87bc1i5ucn4wt0",
@@ -3447,7 +3592,6 @@
     {
      "from": "2026-12-01",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-12hgjijheo2204kmfto48hgk4",
@@ -3580,7 +3724,6 @@
     {
      "from": "2026-11-28",
      "to": "2026-11-28",
-     "partial": false,
      "matches": [
       {
        "id": "s-1cl9oxiuauofd56gclhcy4rh0",
@@ -3695,7 +3838,6 @@
     {
      "from": "2026-11-24",
      "to": "2026-11-24",
-     "partial": false,
      "matches": [
       {
        "id": "s-18u3jf19fow11426p3mj6vw2c",
@@ -3808,6 +3950,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-26",
     "to": "2026-12-26",
@@ -3907,7 +4050,6 @@
     {
      "from": "2026-12-19",
      "to": "2026-12-20",
-     "partial": false,
      "matches": [
       {
        "id": "s-2no50wyzjfa6l6c54lqmg3uok",
@@ -3968,7 +4110,6 @@
     {
      "from": "2026-12-07",
      "to": "2026-12-13",
-     "partial": false,
      "matches": [
       {
        "id": "s-2k7jx4rgv70g09gmfyzupwidw",
@@ -4020,7 +4161,6 @@
     {
      "from": "2026-12-05",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-2j6bu6rn2mchcaots8s3gmj2s",
@@ -4072,7 +4212,6 @@
     {
      "from": "2026-12-02",
      "to": "2026-12-02",
-     "partial": false,
      "matches": [
       {
        "id": "s-2h2moqyh619c1qm5ncmb627tg",
@@ -4133,7 +4272,6 @@
     {
      "from": "2026-11-24",
      "to": "2026-11-29",
-     "partial": false,
      "matches": [
       {
        "id": "s-29fl3qsqjct3iiy6p7piaszro",
@@ -4210,6 +4348,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-26",
     "to": "2026-12-27",
@@ -4267,7 +4406,6 @@
     {
      "from": "2026-12-15",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-38rvjphn5ckhihoga1ztyk6xg",
@@ -4328,7 +4466,6 @@
     {
      "from": "2026-12-11",
      "to": "2026-12-12",
-     "partial": false,
      "matches": [
       {
        "id": "s-3bi5323c8d7fyjmtu4o7up6ac",
@@ -4380,7 +4517,6 @@
     {
      "from": "2026-12-01",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-378yjvtswbdr3i61txt9dysk4",
@@ -4441,7 +4577,6 @@
     {
      "from": "2026-11-20",
      "to": "2026-11-21",
-     "partial": false,
      "matches": [
       {
        "id": "s-392t25jcqfq7zr22jof8qlkpg",
@@ -4484,7 +4619,6 @@
     {
      "from": "2026-11-14",
      "to": "2026-11-14",
-     "partial": false,
      "matches": [
       {
        "id": "s-36y0qztn9lp2z0vdyssuhs93o",
@@ -4525,6 +4659,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-23",
     "to": "2026-12-23",
@@ -4554,7 +4689,6 @@
     {
      "from": "2026-12-15",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-38gync12zr2dsw6pmhqn9pzpw",
@@ -4615,7 +4749,6 @@
     {
      "from": "2026-12-12",
      "to": "2026-12-12",
-     "partial": false,
      "matches": [
       {
        "id": "s-3iv1o37vdesg4mhe2tmk7w7pw",
@@ -4667,7 +4800,6 @@
     {
      "from": "2026-12-05",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-3h2pdcknd6pfd4iv0d82fk3kk",
@@ -4719,7 +4851,6 @@
     {
      "from": "2026-11-21",
      "to": "2026-11-21",
-     "partial": false,
      "matches": [
       {
        "id": "s-3fa3m2shthycu0l37yi5u74t0",
@@ -4771,7 +4902,6 @@
     {
      "from": "2026-11-14",
      "to": "2026-11-14",
-     "partial": false,
      "matches": [
       {
        "id": "s-3dhqmz752rg3l67dz2ts5llp0",
@@ -4821,6 +4951,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-23",
     "to": "2026-12-23",
@@ -4850,7 +4981,6 @@
     {
      "from": "2026-12-15",
      "to": "2026-12-19",
-     "partial": false,
      "matches": [
       {
        "id": "s-33e4jy1252k4p52cui46pvjmc",
@@ -4911,7 +5041,6 @@
     {
      "from": "2026-12-12",
      "to": "2026-12-12",
-     "partial": false,
      "matches": [
       {
        "id": "s-359ngt68omj2apofiuez4ep04",
@@ -4954,7 +5083,6 @@
     {
      "from": "2026-12-04",
      "to": "2026-12-05",
-     "partial": false,
      "matches": [
       {
        "id": "s-33pdnqwocmrldr4gt5s8i7hg4",
@@ -5006,7 +5134,6 @@
     {
      "from": "2026-11-21",
      "to": "2026-11-21",
-     "partial": false,
      "matches": [
       {
        "id": "s-324wdaksgeezyh6ywpe7fxc0k",
@@ -5049,7 +5176,6 @@
     {
      "from": "2026-11-14",
      "to": "2026-11-14",
-     "partial": false,
      "matches": [
       {
        "id": "s-30kp3b5px3awt2myzm30q81zo",
@@ -5099,6 +5225,7 @@
      ]
     }
    ],
+   "current": null,
    "next": {
     "from": "2026-12-23",
     "to": "2026-12-23",
