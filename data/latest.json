@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:40:16.457Z",
+ "generatedAt": "2026-12-20T17:45:13.674Z",
  "today": "2026-12-20",
  "failed": [],
  "leagues": [
@@ -475,7 +475,20 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-21",
+    "to": "2026-12-21",
+    "matches": [
+     {
+      "id": "s-5d9p7pp3ad4zdmz8jxoj8azh0",
+      "ko": "2026-12-21T20:00:00Z",
+      "day": "2026-12-21",
+      "h": "Chelsea",
+      "a": "Aston Villa"
+     }
+    ]
+   }
   },
   {
    "key": "championship",
@@ -1057,7 +1070,97 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-26",
+    "matches": [
+     {
+      "id": "s-2si4at741vdp2d6nxhbbgja50",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Bolton Wanderers",
+      "a": "Burnley"
+     },
+     {
+      "id": "s-2ur1z4cl8ab6h0zcod3w6tl3o",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Sheffield United",
+      "a": "Middlesbrough"
+     },
+     {
+      "id": "s-2s6huzqwy2ywb2xsoowlz1u6s",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Blackburn Rovers",
+      "a": "Birmingham City"
+     },
+     {
+      "id": "s-2stlixvo5hvekddqcweok44yc",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Cardiff City",
+      "a": "Millwall"
+     },
+     {
+      "id": "s-2t51vvt8rb9bjqsfvtb80knx0",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Charlton Athletic",
+      "a": "Southampton"
+     },
+     {
+      "id": "s-2tgfu7kc682ld108nzv1vmej8",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Lincoln City",
+      "a": "West Bromwich Albion"
+     },
+     {
+      "id": "s-2ts0ofhot4b43p48qwb16ufx0",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Portsmouth",
+      "a": "Watford"
+     },
+     {
+      "id": "s-2u3k9zgs8g5zrxwzc6ojqv95g",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Preston North End",
+      "a": "Derby County"
+     },
+     {
+      "id": "s-2ufisjzhtthwa8h0056zyskr8",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Queens Park Rangers",
+      "a": "Bristol City"
+     },
+     {
+      "id": "s-2v2jk4wadjrus7ofhdksh0wlw",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Stoke City",
+      "a": "Wrexham"
+     },
+     {
+      "id": "s-2vdyw49ahcplb43i8cya97uac",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "West Ham United",
+      "a": "Norwich City"
+     },
+     {
+      "id": "s-2vpohttangt09vrc56zen7xuc",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Wolverhampton Wanderers",
+      "a": "Swansea City"
+     }
+    ]
+   }
   },
   {
    "key": "league-one",
@@ -1756,7 +1859,20 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-22",
+    "to": "2026-12-22",
+    "matches": [
+     {
+      "id": "s-18byzq89uf3a5noswyudeblzo",
+      "ko": "2026-12-22T19:45:00Z",
+      "day": "2026-12-22",
+      "h": "Mansfield Town",
+      "a": "Leyton Orient"
+     }
+    ]
+   }
   },
   {
    "key": "league-two",
@@ -2374,7 +2490,97 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-26",
+    "matches": [
+     {
+      "id": "s-2okhjpm3igql0asgt8d2ruhas",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Barnet",
+      "a": "Colchester United"
+     },
+     {
+      "id": "s-2owg4bbhriwlzcnh2n6ishkic",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Bristol Rovers",
+      "a": "Walsall"
+     },
+     {
+      "id": "s-2p8j9vqfnj04j590phzkdtzis",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Cheltenham Town",
+      "a": "Port Vale"
+     },
+     {
+      "id": "s-2pkg11ub4zsthurniyvd02tjo",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Chesterfield",
+      "a": "Northampton Town"
+     },
+     {
+      "id": "s-2pwcg0me5cz25dwwlvuujz384",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Crawley Town",
+      "a": "Gillingham"
+     },
+     {
+      "id": "s-2q89oi70nfswxm1d1mrb9npjo",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Exeter City",
+      "a": "Newport County"
+     },
+     {
+      "id": "s-2qk644nq4hwu0n5g48yntm0pg",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Fleetwood Town",
+      "a": "Crewe Alexandra"
+     },
+     {
+      "id": "s-2qw2t8q6ufgkg37aoxa3ix89g",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Oldham Athletic",
+      "a": "York City"
+     },
+     {
+      "id": "s-2r7zp0er1s7awnybagmkvidxw",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Rotherham United",
+      "a": "Rochdale"
+     },
+     {
+      "id": "s-2rk55gsmu3km6pxdpqvsdy0wk",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Salford City",
+      "a": "Grimsby Town"
+     },
+     {
+      "id": "s-2rw35ra8356j22cui4ub9lc7o",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Shrewsbury Town",
+      "a": "Swindon Town"
+     },
+     {
+      "id": "s-2s823n5eo8q0i8wy03e56ii38",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Tranmere Rovers",
+      "a": "Accrington Stanley"
+     }
+    ]
+   }
   },
   {
    "key": "national-league",
@@ -2902,7 +3108,97 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-26",
+    "matches": [
+     {
+      "id": "s-9dwb0vkhvoa272sss6bpgvm6s",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Aldershot Town",
+      "a": "Woking"
+     },
+     {
+      "id": "s-9ev3excwd5cv61rbyf1uyy7tg",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Eastleigh",
+      "a": "Worthing"
+     },
+     {
+      "id": "s-9e7xjbjib9tv5qdjtxjioj9ck",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Barrow",
+      "a": "Fylde"
+     },
+     {
+      "id": "s-9ejji7lx5w0a8to85k82i6k9g",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Boreham Wood",
+      "a": "Wealdstone"
+     },
+     {
+      "id": "s-9f6o7wwjg45yahhyblyw6to9g",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Gateshead",
+      "a": "Carlisle United"
+     },
+     {
+      "id": "s-9fi692gespnqglaihpikzlvkk",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Harrogate Town",
+      "a": "Halifax Town"
+     },
+     {
+      "id": "s-9ftqoqruwu2tirmst6diwxfro",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Hartlepool United",
+      "a": "Boston United"
+     },
+     {
+      "id": "s-9g5ap5nyrvppaou1r5s5nqu50",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Kidderminster Harriers",
+      "a": "Forest Green Rovers"
+     },
+     {
+      "id": "s-9gh0ttkrbw9wvs7m0rs388vmc",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Scunthorpe United",
+      "a": "Altrincham"
+     },
+     {
+      "id": "s-9gsn582e1lfn6lz0idqon2w44",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Solihull Moors",
+      "a": "Tamworth"
+     },
+     {
+      "id": "s-9h47z8iw8ukctd6ax1wq6e6fo",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Southend United",
+      "a": "Hornchurch"
+     },
+     {
+      "id": "s-9hfvoohpvx1mgi95wqx5nx2j8",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Yeovil Town",
+      "a": "Sutton United"
+     }
+    ]
+   }
   },
   {
    "key": "national-league-ns",
@@ -3511,7 +3807,97 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-26",
+    "matches": [
+     {
+      "id": "s-1tbdgvuvnxa73tjrq5zlf7nkk",
+      "ko": "2026-12-26T12:30:00Z",
+      "day": "2026-12-26",
+      "h": "Hebburn Town",
+      "a": "South Shields"
+     },
+     {
+      "id": "s-1rqu0dvo6obwntmjgla2mf578",
+      "ko": "2026-12-26T13:00:00Z",
+      "day": "2026-12-26",
+      "h": "Brackley Town",
+      "a": "Oxford City"
+     },
+     {
+      "id": "s-1s25u4wemy39rnty2rn00hogk",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Chester",
+      "a": "AFC Telford United"
+     },
+     {
+      "id": "s-1sdfrcaxszw68g2a5jx7diolw",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Chorley",
+      "a": "Morecambe"
+     },
+     {
+      "id": "s-1sonc5bsrmnj1b5m3y69ljk7o",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Darlington",
+      "a": "Scarborough Athletic"
+     },
+     {
+      "id": "s-1szwed8icjuqkqyusmh8tb0us",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Harborough Town",
+      "a": "Bedford Town"
+     },
+     {
+      "id": "s-1tng5gbuz7wtrwpqhuae02cyc",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Hereford",
+      "a": "Merthyr Town"
+     },
+     {
+      "id": "s-1tymb2wpvxkjw8rett04ix7h0",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "King's Lynn Town",
+      "a": "Spalding United"
+     },
+     {
+      "id": "s-1uahpen0u6uw1439vvyzhhyj8",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Macclesfield",
+      "a": "Buxton"
+     },
+     {
+      "id": "s-1um0ziduohoc3p4nbopig3od0",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Marine",
+      "a": "Southport"
+     },
+     {
+      "id": "s-1uxdxi6lf9ykavmeigmg8o1lg",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Radcliffe",
+      "a": "Spennymoor Town"
+     },
+     {
+      "id": "s-1v8lt04ijwkmh9bmvg6ub4kyc",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Worksop Town",
+      "a": "Hednesford Town"
+     }
+    ]
+   }
   },
   {
    "key": "scottish-premiership",
@@ -3823,7 +4209,55 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-26",
+    "to": "2026-12-27",
+    "matches": [
+     {
+      "id": "s-2pevxt30q803rd1w7lmnnp7o4",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Celtic",
+      "a": "Motherwell"
+     },
+     {
+      "id": "s-2pr98ijn0kioaeqpjwrbomec4",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Dundee",
+      "a": "St. Mirren"
+     },
+     {
+      "id": "s-2q3nntl573qmyd4t6xcgvb9xw",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "Falkirk",
+      "a": "Dundee United"
+     },
+     {
+      "id": "s-2r4x43geppd2vie6wit4oqexg",
+      "ko": "2026-12-26T15:00:00Z",
+      "day": "2026-12-26",
+      "h": "St. Johnstone",
+      "a": "Aberdeen"
+     },
+     {
+      "id": "s-2qsiaus69efotjvm73c2vrdw4",
+      "ko": "2026-12-26T17:45:00Z",
+      "day": "2026-12-26",
+      "h": "Kilmarnock",
+      "a": "Rangers"
+     },
+     {
+      "id": "s-2qg1b6dngn3tljpoff90wocno",
+      "ko": "2026-12-27T12:00:00Z",
+      "day": "2026-12-27",
+      "h": "Heart of Midlothian",
+      "a": "Hibernian"
+     }
+    ]
+   }
   },
   {
    "key": "scottish-championship",
@@ -4090,7 +4524,27 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-23",
+    "to": "2026-12-23",
+    "matches": [
+     {
+      "id": "s-3ek12rcjtoizq8gh85m0d8e1g",
+      "ko": "2026-12-23T19:30:00Z",
+      "day": "2026-12-23",
+      "h": "Arbroath",
+      "a": "Inverness CT"
+     },
+     {
+      "id": "s-3ev0fgnhdyvl4v9vgt0hd92j8",
+      "ko": "2026-12-23T19:45:00Z",
+      "day": "2026-12-23",
+      "h": "Ayr United",
+      "a": "Greenock Morton"
+     }
+    ]
+   }
   },
   {
    "key": "scottish-league-one",
@@ -4366,7 +4820,27 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-23",
+    "to": "2026-12-23",
+    "matches": [
+     {
+      "id": "s-3mgbvz5szgc6u7efrz4gisdn8",
+      "ko": "2026-12-23T19:45:00Z",
+      "day": "2026-12-23",
+      "h": "Alloa Athletic",
+      "a": "East Fife"
+     },
+     {
+      "id": "s-3nw762erta73j0lehsryj3b4k",
+      "ko": "2026-12-23T19:45:00Z",
+      "day": "2026-12-23",
+      "h": "Ross County",
+      "a": "Montrose"
+     }
+    ]
+   }
   },
   {
    "key": "scottish-league-two",
@@ -4624,7 +5098,27 @@
       }
      ]
     }
-   ]
+   ],
+   "next": {
+    "from": "2026-12-23",
+    "to": "2026-12-23",
+    "matches": [
+     {
+      "id": "s-38psbxk71rmlq7ql448ry28lw",
+      "ko": "2026-12-23T19:45:00Z",
+      "day": "2026-12-23",
+      "h": "Elgin City",
+      "a": "Forfar Athletic"
+     },
+     {
+      "id": "s-39c9slc93ap913vw6vy9uo93o",
+      "ko": "2026-12-23T19:45:00Z",
+      "day": "2026-12-23",
+      "h": "Stranraer",
+      "a": "Annan Athletic"
+     }
+    ]
+   }
   }
  ]
 }
