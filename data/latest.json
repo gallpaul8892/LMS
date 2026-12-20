@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:31:26.998Z",
+ "generatedAt": "2026-12-20T17:40:16.457Z",
  "today": "2026-12-20",
  "failed": [],
  "leagues": [
@@ -10,7 +10,7 @@
    "rounds": [
     {
      "from": "2026-12-19",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "partial": false,
      "matches": [
       {
@@ -57,6 +57,33 @@
        "a": "Tottenham Hotspur",
        "hs": 2,
        "as": 1
+      },
+      {
+       "id": "s-5cxhx0hckrs87gnahaky1zz84",
+       "ko": "2026-12-20T14:00:00Z",
+       "day": "2026-12-20",
+       "h": "Brighton & Hove Albion",
+       "a": "Ipswich Town",
+       "hs": 4,
+       "as": 0
+      },
+      {
+       "id": "s-5eqvg5gnv3uxa1yy7xun6e8t0",
+       "ko": "2026-12-20T14:00:00Z",
+       "day": "2026-12-20",
+       "h": "Nottingham Forest",
+       "a": "Everton",
+       "hs": 2,
+       "as": 1
+      },
+      {
+       "id": "s-5f3djj870wu5if9dt7ko50cus",
+       "ko": "2026-12-20T14:00:00Z",
+       "day": "2026-12-20",
+       "h": "Sunderland",
+       "a": "Crystal Palace",
+       "hs": 2,
+       "as": 2
       }
      ]
     },
@@ -1738,7 +1765,7 @@
    "rounds": [
     {
      "from": "2026-12-15",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "partial": false,
      "matches": [
       {
@@ -1847,6 +1874,15 @@
        "h": "York City",
        "a": "Crawley Town",
        "hs": 4,
+       "as": 1
+      },
+      {
+       "id": "s-2kvta0rs0mznh9z35s064g178",
+       "ko": "2026-12-20T13:00:00Z",
+       "day": "2026-12-20",
+       "h": "Colchester United",
+       "a": "Fleetwood Town",
+       "hs": 0,
        "as": 1
       }
      ]
@@ -2347,7 +2383,7 @@
    "rounds": [
     {
      "from": "2026-12-18",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "partial": false,
      "matches": [
       {
@@ -2428,6 +2464,24 @@
        "day": "2026-12-19",
        "h": "Tamworth",
        "a": "Hartlepool United",
+       "hs": 1,
+       "as": 1
+      },
+      {
+       "id": "s-9d8ymimaas89bh94ph3ex9afo",
+       "ko": "2026-12-20T12:00:00Z",
+       "day": "2026-12-20",
+       "h": "Halifax Town",
+       "a": "Solihull Moors",
+       "hs": 2,
+       "as": 1
+      },
+      {
+       "id": "s-9dkm5jakzx163wpbzvm3nmuc4",
+       "ko": "2026-12-20T14:00:00Z",
+       "day": "2026-12-20",
+       "h": "Wealdstone",
+       "a": "Barrow",
        "hs": 1,
        "as": 1
       }
@@ -3466,7 +3520,7 @@
    "rounds": [
     {
      "from": "2026-12-19",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "partial": false,
      "matches": [
       {
@@ -3504,6 +3558,24 @@
        "a": "Falkirk",
        "hs": 2,
        "as": 2
+      },
+      {
+       "id": "s-2nbj7o9cv11c1xj8spb1n58no",
+       "ko": "2026-12-20T12:00:00Z",
+       "day": "2026-12-20",
+       "h": "Aberdeen",
+       "a": "Celtic",
+       "hs": 0,
+       "as": 3
+      },
+      {
+       "id": "s-2oq52ioqo6c2q5mbhn12ay9ec",
+       "ko": "2026-12-20T14:30:00Z",
+       "day": "2026-12-20",
+       "h": "Rangers",
+       "a": "Heart of Midlothian",
+       "hs": 4,
+       "as": 1
       }
      ]
     },
