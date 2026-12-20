@@ -229,17 +229,19 @@ function renderTeams() {
   if (!D) return (el.innerHTML = '');
   const wasOpen = new Map([...el.querySelectorAll('details')].map(d => [d.dataset.k, d.open]));
   const q = state.q.trim().toLowerCase();
-  const sel = new Set(selectedKeys());
-  const idx = D.leagues.map(l => ({ l, teams: [...new Set([...(l.results || []), ...(l.fixtures || [])].flatMap(m => [m.h, m.a]))].sort((a, b) => a.localeCompare(b)) }));
+  const idx = chosen().map(l => ({ l, teams: [...new Set([...(l.results || []), ...(l.fixtures || [])].flatMap(m => [m.h, m.a]))].sort((a, b) => a.localeCompare(b)) }));
+  const shownTeams = new Set(idx.flatMap(x => x.teams));
+  const hiddenUsed = [...used].filter(t => !shownTeams.has(t)).length;
+  if (!idx.length) return (el.innerHTML = `<h2>Teams you've used</h2><div class="empty">No leagues selected. Pick some under <a href="#prefs" data-go="prefs">Preferences</a>.</div>`);
   let html = `<h2>Teams you've used</h2>
-  <p class="muted">Tick each team once you've picked it. Ticked teams are left out of <i>Suggested winners</i>, because a team can only be picked once. Saved in this browser only.</p>
-  <div class="row"><span><b id="used-count">${used.size}</b> team${used.size === 1 ? '' : 's'} used</span><button class="btn" data-clearused ${used.size ? '' : 'disabled'}>Clear all</button></div>`;
+  <p class="muted">Showing teams from the leagues chosen under <a href="#prefs" data-go="prefs">Preferences</a>. Tick each team once you've picked it. Ticked teams are left out of <i>Suggested winners</i>, because a team can only be picked once. Saved in this browser only.</p>
+  <div class="row"><span><b id="used-count">${used.size}</b> team${used.size === 1 ? '' : 's'} used${hiddenUsed ? ` <span class="muted">(${hiddenUsed} in leagues you've hidden)</span>` : ''}</span><button class="btn" data-clearused ${used.size ? '' : 'disabled'}>Clear all</button></div>`;
   let any = false;
   for (const { l, teams } of idx) {
     const list = q ? teams.filter(t => t.toLowerCase().includes(q)) : teams;
     if (!list.length) continue;
     any = true;
-    const open = wasOpen.has(l.key) ? wasOpen.get(l.key) : (sel.has(l.key) || !!q);
+    const open = wasOpen.has(l.key) ? wasOpen.get(l.key) : true;
     html += `<details class="lgd" data-k="${l.key}" ${open ? 'open' : ''}><summary><b>${esc(l.name)}</b> <span class="muted">· ${esc(l.country)} · ${teams.filter(t => used.has(t)).length} of ${teams.length} used</span></summary>
       <div class="tbl"><table><tbody>${list.map(t => `<tr><td class="l"><label class="chk"><input type="checkbox" data-team="${esc(t)}" ${used.has(t) ? 'checked' : ''}> ${esc(t)}</label></td></tr>`).join('')}</tbody></table></div></details>`;
   }
