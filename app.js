@@ -3,6 +3,7 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PREFS_KEY = 'lms.prefs.v1';
+const DEFAULT_LEAGUES = ['scottish-premiership', 'scottish-championship']; // shown until the visitor saves their own choice
 const state = { league: '', q: '' };
 const extra = {};          // league key -> extra older rounds revealed
 let D = null;
@@ -13,14 +14,15 @@ function loadPrefs() {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY));
     if (p && Array.isArray(p.leagues)) return p;
   } catch { /* storage blocked or corrupt: fall back to defaults */ }
-  return null; // null = never saved → show every league
+  return null; // null = never saved → use DEFAULT_LEAGUES
 }
 function savePrefs(p) {
   try { localStorage.setItem(PREFS_KEY, JSON.stringify(p)); return true; } catch { return false; }
 }
 let prefs = loadPrefs();
 const allKeys = () => D.leagues.map(l => l.key);
-const chosen = () => (prefs ? D.leagues.filter(l => prefs.leagues.includes(l.key)) : D.leagues);
+const selectedKeys = () => (prefs ? prefs.leagues : DEFAULT_LEAGUES);
+const chosen = () => D.leagues.filter(l => selectedKeys().includes(l.key));
 
 // ---------------- formatting ----------------
 const fmtDay = ymd => new Date(ymd + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -90,7 +92,7 @@ function renderResults() {
 function renderPrefs() {
   const el = $('#prefs');
   if (!D) return (el.innerHTML = '');
-  const on = new Set(prefs ? prefs.leagues : allKeys());
+  const on = new Set(selectedKeys());
   const countries = [...new Set(D.leagues.map(l => l.country))];
   let html = `<h2>Preferences</h2>
   <p class="muted">Choose which leagues appear on the Results tab. Your choice is saved in this browser only (localStorage), so it stays after you close the page.</p>
@@ -103,7 +105,7 @@ function renderPrefs() {
     html += `<h3>${esc(c)}</h3><div class="tbl"><table><tbody>${D.leagues.filter(l => l.country === c).map(l =>
       `<tr><td class="l"><label class="chk"><input type="checkbox" data-lg="${l.key}" ${on.has(l.key) ? 'checked' : ''}> ${esc(l.name)}</label></td></tr>`).join('')}</tbody></table></div>`;
   }
-  html += `<p class="muted" id="prefs-note">${prefs ? `${on.size} of ${D.leagues.length} leagues selected.` : 'Nothing saved yet — showing every league.'}</p>
+  html += `<p class="muted" id="prefs-note">${prefs ? `${on.size} of ${D.leagues.length} leagues selected.` : `Nothing saved yet — showing the default leagues (${on.size}).`}</p>
   <div class="row"><button class="btn" data-reset="1">Reset to defaults</button></div>`;
   el.innerHTML = html;
 }
