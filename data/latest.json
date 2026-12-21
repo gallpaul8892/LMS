@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:30:09.585Z",
+ "generatedAt": "2026-12-21T22:48:38.737Z",
  "today": "2026-12-21",
  "failed": [],
  "leagues": [
@@ -719,23 +719,17 @@
      "a": "Manchester United",
      "hs": 3,
      "as": 2
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-5d9p7pp3ad4zdmz8jxoj8azh0",
      "ko": "2026-12-21T20:00:00Z",
      "h": "Chelsea",
      "a": "Aston Villa",
-     "p": {
-      "pick": "H",
-      "gap": 3.25,
-      "pts": [
-       5.25,
-       2
-      ]
-     }
-    },
+     "hs": 0,
+     "as": 2
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-5ffrow0svll0h4kpb0z4e347o",
      "ko": "2026-12-26T12:30:00Z",
@@ -743,10 +737,10 @@
      "a": "Leeds United",
      "p": {
       "pick": "H",
-      "gap": 0.75,
+      "gap": 2.5,
       "pts": [
-       5,
-       4.25
+       6,
+       3.5
       ]
      }
     },
@@ -995,10 +989,10 @@
      "a": "Liverpool",
      "p": {
       "pick": "H",
-      "gap": 1.25,
+      "gap": 3,
       "pts": [
-       5,
-       3.75
+       6,
+       3
       ]
      }
     },
@@ -1124,10 +1118,10 @@
      "a": "Aston Villa",
      "p": {
       "pick": "H",
-      "gap": 2.25,
+      "gap": 0.5,
       "pts": [
-       4.25,
-       2
+       4,
+       3.5
       ]
      }
     },
