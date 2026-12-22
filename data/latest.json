@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T22:48:38.737Z",
- "today": "2026-12-21",
+ "generatedAt": "2026-12-22T07:26:45.544Z",
+ "today": "2026-12-22",
  "failed": [],
  "leagues": [
   {
@@ -1150,6 +1150,76 @@
       "pts": [
        7.75,
        1
+      ]
+     }
+    },
+    {
+     "id": "s-5prc4y9luqzf0nopn2hwbgkd0",
+     "ko": "2027-01-05T19:30:00Z",
+     "h": "Arsenal",
+     "a": "Brentford",
+     "p": {
+      "pick": "H",
+      "gap": 6,
+      "pts": [
+       8,
+       2
+      ]
+     }
+    },
+    {
+     "id": "s-5q3ub3oazfknvf9sxcl7pk0t0",
+     "ko": "2027-01-05T19:30:00Z",
+     "h": "Brighton & Hove Albion",
+     "a": "Bournemouth",
+     "p": {
+      "pick": "H",
+      "gap": 5.75,
+      "pts": [
+       6.75,
+       1
+      ]
+     }
+    },
+    {
+     "id": "s-5qsfs53qz9rxw8llefvvhzv9w",
+     "ko": "2027-01-05T19:30:00Z",
+     "h": "Everton",
+     "a": "Aston Villa",
+     "p": {
+      "pick": "A",
+      "gap": 1.75,
+      "pts": [
+       3,
+       4.75
+      ]
+     }
+    },
+    {
+     "id": "s-5sjghl2duu3e3sx1x1z1x9r10",
+     "ko": "2027-01-05T19:30:00Z",
+     "h": "Nottingham Forest",
+     "a": "Hull City",
+     "p": {
+      "pick": "H",
+      "gap": 0.5,
+      "pts": [
+       5,
+       4.5
+      ]
+     }
+    },
+    {
+     "id": "s-5sw99vgpykkktj0zryw8rfor8",
+     "ko": "2027-01-05T20:15:00Z",
+     "h": "Sunderland",
+     "a": "Liverpool",
+     "p": {
+      "pick": "A",
+      "gap": 1.75,
+      "pts": [
+       4,
+       5.75
       ]
      }
     }
@@ -6827,6 +6897,34 @@
        2
       ]
      }
+    },
+    {
+     "id": "s-85lmjb8kwnin4re3b5ux00pp0",
+     "ko": "2027-01-05T19:45:00Z",
+     "h": "Scunthorpe United",
+     "a": "Forest Green Rovers",
+     "p": {
+      "pick": "A",
+      "gap": 1,
+      "pts": [
+       4,
+       5
+      ]
+     }
+    },
+    {
+     "id": "s-934ib2igq6uy1rey1oa4barro",
+     "ko": "2027-01-05T19:45:00Z",
+     "h": "Halifax Town",
+     "a": "Carlisle United",
+     "p": {
+      "pick": "H",
+      "gap": 0.5,
+      "pts": [
+       6,
+       5.5
+      ]
+     }
     }
    ]
   },
@@ -9526,6 +9624,20 @@
       "pts": [
        6,
        6.25
+      ]
+     }
+    },
+    {
+     "id": "s-32dyofdsf9qy4miysn3hf4xlg",
+     "ko": "2027-01-05T19:45:00Z",
+     "h": "Greenock Morton",
+     "a": "Ayr United",
+     "p": {
+      "pick": "H",
+      "gap": 0.5,
+      "pts": [
+       4,
+       3.5
       ]
      }
     }
