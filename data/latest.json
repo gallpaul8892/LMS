@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:26:45.544Z",
+ "generatedAt": "2026-12-22T22:49:03.047Z",
  "today": "2026-12-22",
  "failed": [],
  "leagues": [
@@ -3641,23 +3641,17 @@
      "a": "Doncaster Rovers",
      "hs": 0,
      "as": 1
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-18byzq89uf3a5noswyudeblzo",
      "ko": "2026-12-22T19:45:00Z",
      "h": "Mansfield Town",
      "a": "Leyton Orient",
-     "p": {
-      "pick": "A",
-      "gap": 1.25,
-      "pts": [
-       3,
-       4.25
-      ]
-     }
-    },
+     "hs": 1,
+     "as": 1
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-2kycn0rmxtcmbtdxeoyd1ugwk",
      "ko": "2026-12-26T15:00:00Z",
@@ -3751,9 +3745,9 @@
      "a": "Barnsley",
      "p": {
       "pick": "H",
-      "gap": 5.25,
+      "gap": 5.5,
       "pts": [
-       5.25,
+       5.5,
        0
       ]
      }
@@ -3765,10 +3759,10 @@
      "a": "Leyton Orient",
      "p": {
       "pick": "H",
-      "gap": 1.5,
+      "gap": 2.25,
       "pts": [
-       4.5,
-       3
+       4.25,
+       2
       ]
      }
     },
@@ -3906,10 +3900,10 @@
      "a": "Leicester City",
      "p": {
       "pick": "H",
-      "gap": 3.25,
+      "gap": 2.5,
       "pts": [
-       6,
-       2.75
+       5,
+       2.5
       ]
      }
     },
@@ -3934,9 +3928,9 @@
      "a": "Mansfield Town",
      "p": {
       "pick": "H",
-      "gap": 4.75,
+      "gap": 4.5,
       "pts": [
-       4.75,
+       4.5,
        0
       ]
      }
@@ -4061,10 +4055,10 @@
      "a": "Oxford United",
      "p": {
       "pick": "A",
-      "gap": 0.5,
+      "gap": 1.25,
       "pts": [
-       6,
-       6.5
+       5,
+       6.25
       ]
      }
     },
@@ -4131,9 +4125,9 @@
      "a": "Mansfield Town",
      "p": {
       "pick": "H",
-      "gap": 8.25,
+      "gap": 8,
       "pts": [
-       8.25,
+       8,
        0
       ],
       "bank": true
