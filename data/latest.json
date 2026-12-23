@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:28:45.536Z",
+ "generatedAt": "2026-12-23T22:49:03.410Z",
  "today": "2026-12-23",
  "failed": [],
  "leagues": [
@@ -9516,37 +9516,25 @@
      "a": "Inverness CT",
      "hs": 2,
      "as": 1
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-3ek12rcjtoizq8gh85m0d8e1g",
      "ko": "2026-12-23T19:30:00Z",
      "h": "Arbroath",
      "a": "Inverness CT",
-     "p": {
-      "pick": "H",
-      "gap": 3,
-      "pts": [
-       6,
-       3
-      ]
-     }
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "s-3ev0fgnhdyvl4v9vgt0hd92j8",
      "ko": "2026-12-23T19:45:00Z",
      "h": "Ayr United",
      "a": "Greenock Morton",
-     "p": {
-      "pick": "H",
-      "gap": 5.5,
-      "pts": [
-       6.5,
-       1
-      ]
-     }
-    },
+     "hs": 1,
+     "as": 0
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-3f5z3mtixvbe2002tt96dfdas",
      "ko": "2026-12-26T15:00:00Z",
@@ -9611,11 +9599,11 @@
      "h": "Inverness CT",
      "a": "Dunfermline Athletic",
      "p": {
-      "pick": "A",
-      "gap": 1.75,
+      "pick": "D",
+      "gap": 0,
       "pts": [
-       5,
-       6.75
+       6,
+       6
       ]
      }
     },
@@ -9626,10 +9614,10 @@
      "a": "Ayr United",
      "p": {
       "pick": "A",
-      "gap": 2.5,
+      "gap": 3.25,
       "pts": [
        3,
-       5.5
+       6.25
       ]
      }
     },
@@ -9640,10 +9628,10 @@
      "a": "Arbroath",
      "p": {
       "pick": "H",
-      "gap": 0.75,
+      "gap": 1.75,
       "pts": [
        3.75,
-       3
+       2
       ]
      }
     },
@@ -9667,11 +9655,11 @@
      "h": "Greenock Morton",
      "a": "Ayr United",
      "p": {
-      "pick": "H",
-      "gap": 0.5,
+      "pick": "A",
+      "gap": 0.25,
       "pts": [
        4,
-       3.5
+       4.25
       ]
      }
     }
@@ -10009,38 +9997,25 @@
      "a": "Peterhead",
      "hs": 1,
      "as": 4
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-3mgbvz5szgc6u7efrz4gisdn8",
      "ko": "2026-12-23T19:45:00Z",
      "h": "Alloa Athletic",
      "a": "East Fife",
-     "p": {
-      "pick": "H",
-      "gap": 0.75,
-      "pts": [
-       3,
-       2.25
-      ]
-     }
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "s-3nw762erta73j0lehsryj3b4k",
      "ko": "2026-12-23T19:45:00Z",
      "h": "Ross County",
      "a": "Montrose",
-     "p": {
-      "pick": "H",
-      "gap": 15.75,
-      "pts": [
-       15.75,
-       0
-      ],
-      "bank": true
-     }
-    },
+     "hs": 0,
+     "as": 0
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-3mta1tzmkuxm2bhj8pvcszitw",
      "ko": "2026-12-26T15:00:00Z",
@@ -10105,10 +10080,10 @@
      "a": "Hamilton Academical",
      "p": {
       "pick": "A",
-      "gap": 3.75,
+      "gap": 3,
       "pts": [
        4,
-       7.75
+       7
       ]
      }
     },
@@ -10119,9 +10094,9 @@
      "a": "Cove Rangers",
      "p": {
       "pick": "H",
-      "gap": 1,
+      "gap": 1.25,
       "pts": [
-       3,
+       3.25,
        2
       ]
      }
@@ -10133,12 +10108,11 @@
      "a": "Ross County",
      "p": {
       "pick": "A",
-      "gap": 8.25,
+      "gap": 7.5,
       "pts": [
        5,
-       13.25
-      ],
-      "bank": true
+       12.5
+      ]
      }
     },
     {
@@ -10433,38 +10407,25 @@
      "a": "Annan Athletic",
      "hs": 2,
      "as": 3
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-38psbxk71rmlq7ql448ry28lw",
      "ko": "2026-12-23T19:45:00Z",
      "h": "Elgin City",
      "a": "Forfar Athletic",
-     "p": {
-      "pick": "H",
-      "gap": 5.5,
-      "pts": [
-       6.5,
-       1
-      ]
-     }
+     "hs": 0,
+     "as": 4
     },
     {
      "id": "s-39c9slc93ap913vw6vy9uo93o",
      "ko": "2026-12-23T19:45:00Z",
      "h": "Stranraer",
      "a": "Annan Athletic",
-     "p": {
-      "pick": "H",
-      "gap": 11.75,
-      "pts": [
-       13.75,
-       2
-      ],
-      "bank": true
-     }
-    },
+     "hs": 2,
+     "as": 4
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-38eloksks4bt35t3z90u202dw",
      "ko": "2026-12-26T15:00:00Z",
@@ -10514,10 +10475,10 @@
      "a": "The Spartans",
      "p": {
       "pick": "H",
-      "gap": 0.75,
+      "gap": 1.5,
       "pts": [
        5,
-       4.25
+       3.5
       ]
      }
     },
@@ -10528,10 +10489,10 @@
      "a": "Stranraer",
      "p": {
       "pick": "H",
-      "gap": 2.25,
+      "gap": 3.25,
       "pts": [
        7.25,
-       5
+       4
       ]
      }
     },
@@ -10555,11 +10516,11 @@
      "h": "Forfar Athletic",
      "a": "Kelty Hearts",
      "p": {
-      "pick": "A",
-      "gap": 0.25,
+      "pick": "H",
+      "gap": 1.5,
       "pts": [
-       4,
-       4.25
+       5,
+       3.5
       ]
      }
     },

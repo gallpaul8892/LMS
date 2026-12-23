@@ -168,5 +168,7 @@
 {"id":"s-3d1gjbi7gz7n2btt013owku8k","ko":"2026-12-19T15:00:00Z","h":"greenock-morton","hn":"Greenock Morton","a":"arbroath","an":"Arbroath","hs":0,"as":1},
 {"id":"s-3dchgy0bgkzpi76vxd208mzo4","ko":"2026-12-19T15:00:00Z","h":"livingston","hn":"Livingston","a":"dunfermline-athletic","an":"Dunfermline Athletic","hs":0,"as":2},
 {"id":"s-3dnflizo9qfvg0ebl8de6h5w4","ko":"2026-12-19T15:00:00Z","h":"partick-thistle","hn":"Partick Thistle","a":"ayr-united","an":"Ayr United","hs":2,"as":1},
-{"id":"s-3e9435td56zak12ie9z9qplas","ko":"2026-12-19T15:00:00Z","h":"stenhousemuir","hn":"Stenhousemuir","a":"inverness-caledonian-thistle","an":"Inverness CT","hs":2,"as":1}
+{"id":"s-3e9435td56zak12ie9z9qplas","ko":"2026-12-19T15:00:00Z","h":"stenhousemuir","hn":"Stenhousemuir","a":"inverness-caledonian-thistle","an":"Inverness CT","hs":2,"as":1},
+{"id":"s-3ek12rcjtoizq8gh85m0d8e1g","ko":"2026-12-23T19:30:00Z","h":"arbroath","hn":"Arbroath","a":"inverness-caledonian-thistle","an":"Inverness CT","hs":0,"as":1},
+{"id":"s-3ev0fgnhdyvl4v9vgt0hd92j8","ko":"2026-12-23T19:45:00Z","h":"ayr-united","hn":"Ayr United","a":"greenock-morton","an":"Greenock Morton","hs":1,"as":0}
 ]
