@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T22:49:32.250Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-25T07:27:21.866Z",
+ "today": "2026-12-25",
  "failed": [],
  "leagues": [
   {
@@ -8,46 +8,6 @@
    "name": "Premier League",
    "country": "England",
    "results": [
-    {
-     "id": "s-4lpv8sflfhjjzuchmwc3ra044",
-     "ko": "2026-10-25T14:00:00Z",
-     "h": "Crystal Palace",
-     "a": "Newcastle United",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "id": "s-4m2a2k3grc513iy0rnlif3uvo",
-     "ko": "2026-10-25T14:00:00Z",
-     "h": "Hull City",
-     "a": "Brentford",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "id": "s-4mr2fpdoxrh2o9m6dj4lpopw4",
-     "ko": "2026-10-25T14:00:00Z",
-     "h": "Liverpool",
-     "a": "Brighton & Hove Albion",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "id": "s-4n3frqf8oggpkxs3v2rc0ry8k",
-     "ko": "2026-10-25T14:00:00Z",
-     "h": "Manchester United",
-     "a": "Bournemouth",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "id": "s-4nfrui6ejgrtoklvnhthn7itw",
-     "ko": "2026-10-25T16:30:00Z",
-     "h": "Sunderland",
-     "a": "Leeds United",
-     "hs": 0,
-     "as": 0
-    },
     {
      "id": "s-4othg6zhiyox0rivijbld3swk",
      "ko": "2026-10-31T12:30:00Z",
@@ -6589,6 +6549,20 @@
        5.5
       ]
      }
+    },
+    {
+     "id": "s-9pl7y0z3ujry9ehogvymt982c",
+     "ko": "2027-01-08T19:45:00Z",
+     "h": "Aldershot Town",
+     "a": "Sutton United",
+     "p": {
+      "pick": "H",
+      "gap": 4.25,
+      "pts": [
+       5.25,
+       1
+      ]
+     }
     }
    ]
   },
@@ -8010,22 +7984,6 @@
    "name": "Scottish Premiership",
    "country": "Scotland",
    "results": [
-    {
-     "id": "s-25a2iah5xtaqdxug5aug195p0",
-     "ko": "2026-10-25T12:00:00Z",
-     "h": "Hibernian",
-     "a": "Celtic",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "id": "s-25ml5uc5gkd2azlnbjv7fjwgk",
-     "ko": "2026-10-25T14:00:00Z",
-     "h": "Motherwell",
-     "a": "Heart of Midlothian",
-     "hs": 0,
-     "as": 2
-    },
     {
      "id": "s-26o0dbdvvl20qlerfsq32i7tg",
      "ko": "2026-10-28T19:45:00Z",
