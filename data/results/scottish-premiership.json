@@ -205,5 +205,6 @@
 {"id":"s-2pr98ijn0kioaeqpjwrbomec4","ko":"2026-12-26T15:00:00Z","h":"dundee","hn":"Dundee","a":"st-mirren","an":"St. Mirren","hs":3,"as":2},
 {"id":"s-2q3nntl573qmyd4t6xcgvb9xw","ko":"2026-12-26T15:00:00Z","h":"falkirk","hn":"Falkirk","a":"dundee-united","an":"Dundee United","hs":0,"as":1},
 {"id":"s-2r4x43geppd2vie6wit4oqexg","ko":"2026-12-26T15:00:00Z","h":"st-johnstone","hn":"St. Johnstone","a":"aberdeen","an":"Aberdeen","hs":2,"as":3},
-{"id":"s-2qsiaus69efotjvm73c2vrdw4","ko":"2026-12-26T17:45:00Z","h":"kilmarnock","hn":"Kilmarnock","a":"rangers","an":"Rangers","hs":1,"as":4}
+{"id":"s-2qsiaus69efotjvm73c2vrdw4","ko":"2026-12-26T17:45:00Z","h":"kilmarnock","hn":"Kilmarnock","a":"rangers","an":"Rangers","hs":1,"as":4},
+{"id":"s-2qg1b6dngn3tljpoff90wocno","ko":"2026-12-27T12:00:00Z","h":"heart-of-midlothian","hn":"Heart of Midlothian","a":"hibernian","an":"Hibernian","hs":1,"as":0}
 ]

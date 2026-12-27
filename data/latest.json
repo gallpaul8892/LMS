@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:26:41.511Z",
+ "generatedAt": "2026-12-27T22:48:35.702Z",
  "today": "2026-12-27",
  "failed": [],
  "leagues": [
@@ -703,51 +703,33 @@
      "a": "Manchester City",
      "hs": 1,
      "as": 2
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-5fsam5dr4sedvr99z8il9rfv8",
      "ko": "2026-12-27T14:00:00Z",
      "h": "Coventry City",
      "a": "Chelsea",
-     "p": {
-      "pick": "H",
-      "gap": 0.25,
-      "pts": [
-       4,
-       3.75
-      ]
-     }
+     "hs": 1,
+     "as": 3
     },
     {
      "id": "s-5hus55kbhcz9ubuaihuqahudw",
      "ko": "2026-12-27T16:30:00Z",
      "h": "Manchester United",
      "a": "Nottingham Forest",
-     "p": {
-      "pick": "H",
-      "gap": 0.25,
-      "pts": [
-       4,
-       3.75
-      ]
-     }
+     "hs": 2,
+     "as": 0
     },
     {
      "id": "s-5g4ndt2olustigl6demznb95g",
      "ko": "2026-12-27T19:00:00Z",
      "h": "Crystal Palace",
      "a": "Arsenal",
-     "p": {
-      "pick": "A",
-      "gap": 4.25,
-      "pts": [
-       4,
-       8.25
-      ]
-     }
-    },
+     "hs": 1,
+     "as": 1
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-5kljw23kqbjkysivw19vpu13o",
      "ko": "2026-12-29T19:30:00Z",
@@ -811,10 +793,10 @@
      "a": "Bournemouth",
      "p": {
       "pick": "H",
-      "gap": 1.25,
+      "gap": 1.5,
       "pts": [
        4,
-       2.75
+       2.5
       ]
      }
     },
@@ -825,10 +807,10 @@
      "a": "Arsenal",
      "p": {
       "pick": "A",
-      "gap": 5,
+      "gap": 5.25,
       "pts": [
        3,
-       8
+       8.25
       ]
      }
     },
@@ -839,10 +821,10 @@
      "a": "Sunderland",
      "p": {
       "pick": "H",
-      "gap": 0.5,
+      "gap": 2.25,
       "pts": [
-       4,
-       3.5
+       5,
+       2.75
       ]
      }
     },
@@ -853,10 +835,10 @@
      "a": "Nottingham Forest",
      "p": {
       "pick": "H",
-      "gap": 5.75,
+      "gap": 6.75,
       "pts": [
        7.75,
-       2
+       1
       ]
      }
     },
@@ -881,10 +863,10 @@
      "a": "Chelsea",
      "p": {
       "pick": "A",
-      "gap": 1.5,
+      "gap": 3.25,
       "pts": [
        3,
-       4.5
+       6.25
       ]
      }
     },
@@ -909,10 +891,10 @@
      "a": "Manchester United",
      "p": {
       "pick": "H",
-      "gap": 10.5,
+      "gap": 8.75,
       "pts": [
-       11.5,
-       1
+       10.75,
+       2
       ],
       "bank": true
      }
@@ -924,9 +906,9 @@
      "a": "Ipswich Town",
      "p": {
       "pick": "H",
-      "gap": 11,
+      "gap": 11.25,
       "pts": [
-       11,
+       11.25,
        0
       ],
       "bank": true
@@ -939,9 +921,9 @@
      "a": "Crystal Palace",
      "p": {
       "pick": "H",
-      "gap": 6.5,
+      "gap": 6.25,
       "pts": [
-       7.5,
+       7.25,
        1
       ]
      }
@@ -967,9 +949,9 @@
      "a": "Fulham",
      "p": {
       "pick": "H",
-      "gap": 6.25,
+      "gap": 5.25,
       "pts": [
-       6.25,
+       5.25,
        0
       ]
      }
@@ -1009,10 +991,10 @@
      "a": "Newcastle United",
      "p": {
       "pick": "H",
-      "gap": 1.5,
+      "gap": 3.25,
       "pts": [
-       5,
-       3.5
+       6.25,
+       3
       ]
      }
     },
@@ -1037,9 +1019,9 @@
      "a": "Brentford",
      "p": {
       "pick": "H",
-      "gap": 6.75,
+      "gap": 7,
       "pts": [
-       7.75,
+       8,
        1
       ]
      }
@@ -1080,9 +1062,9 @@
      "a": "Hull City",
      "p": {
       "pick": "H",
-      "gap": 1.25,
+      "gap": 0.25,
       "pts": [
-       5,
+       4,
        3.75
       ]
      }
@@ -1108,10 +1090,10 @@
      "a": "Chelsea",
      "p": {
       "pick": "A",
-      "gap": 0.75,
+      "gap": 2.25,
       "pts": [
        4,
-       4.75
+       6.25
       ]
      }
     },
@@ -1164,10 +1146,10 @@
      "a": "Newcastle United",
      "p": {
       "pick": "A",
-      "gap": 2.5,
+      "gap": 0.75,
       "pts": [
-       4,
-       6.5
+       5,
+       5.75
       ]
      }
     }
@@ -8231,24 +8213,17 @@
      "a": "Rangers",
      "hs": 1,
      "as": 4
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-2qg1b6dngn3tljpoff90wocno",
      "ko": "2026-12-27T12:00:00Z",
      "h": "Heart of Midlothian",
      "a": "Hibernian",
-     "p": {
-      "pick": "H",
-      "gap": 9.25,
-      "pts": [
-       11.25,
-       2
-      ],
-      "bank": true
-     }
-    },
+     "hs": 1,
+     "as": 0
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-2rh8zr60ja1m3sx86rtz5os9g",
      "ko": "2026-12-30T19:45:00Z",
@@ -8284,9 +8259,9 @@
      "a": "St. Mirren",
      "p": {
       "pick": "H",
-      "gap": 2.25,
+      "gap": 1.25,
       "pts": [
-       5,
+       4,
        2.75
       ]
      }
@@ -8327,10 +8302,10 @@
      "a": "Heart of Midlothian",
      "p": {
       "pick": "A",
-      "gap": 3.5,
+      "gap": 4.25,
       "pts": [
        4,
-       7.5
+       8.25
       ]
      }
     },
@@ -8355,10 +8330,10 @@
      "a": "Hibernian",
      "p": {
       "pick": "H",
-      "gap": 3.25,
+      "gap": 4.25,
       "pts": [
        5.25,
-       2
+       1
       ]
      }
     },
@@ -8369,9 +8344,9 @@
      "a": "Kilmarnock",
      "p": {
       "pick": "H",
-      "gap": 9.25,
+      "gap": 10,
       "pts": [
-       11.25,
+       12,
        2
       ],
       "bank": true
@@ -8426,10 +8401,10 @@
      "a": "Heart of Midlothian",
      "p": {
       "pick": "A",
-      "gap": 3.5,
+      "gap": 4.25,
       "pts": [
        4,
-       7.5
+       8.25
       ]
      }
     },
@@ -8455,9 +8430,9 @@
      "a": "Motherwell",
      "p": {
       "pick": "H",
-      "gap": 3.25,
+      "gap": 2.25,
       "pts": [
-       5,
+       4,
        1.75
       ]
      }
