@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T22:49:19.548Z",
- "today": "2026-12-26",
+ "generatedAt": "2026-12-27T07:26:41.511Z",
+ "today": "2026-12-27",
  "failed": [],
  "leagues": [
   {
@@ -2582,46 +2582,6 @@
    "country": "England",
    "results": [
     {
-     "id": "s-180gilfmifuj3jdvrbz3mfk7o",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Leicester City",
-     "a": "Wigan Athletic",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "id": "s-18njunz27maki364lx5mi5c0k",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "MK Dons",
-     "a": "Bromley",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "id": "s-1citigo0k5og06tdrdifr9kb8",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Luton Town",
-     "a": "Doncaster Rovers",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "id": "s-1cu9onkl9680oevqo2ch3kpp0",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Oxford United",
-     "a": "Stockport County",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "id": "s-1du5a08fxj92iq75k9wb4gsus",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Sheffield Wednesday",
-     "a": "Cambridge United",
-     "hs": 1,
-     "as": 1
-    },
-    {
      "id": "s-1u7e6g34bdtcszmhvc47yuf4k",
      "ko": "2026-10-31T12:30:00Z",
      "h": "Bradford City",
@@ -3836,14 +3796,6 @@
    "country": "England",
    "results": [
     {
-     "id": "s-1d2b6g7oabue8fmdqwf9fdjbo",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Barnet",
-     "a": "York City",
-     "hs": 3,
-     "as": 1
-    },
-    {
      "id": "s-1y9agp9ut998xes3f53brzjtg",
      "ko": "2026-10-30T19:45:00Z",
      "h": "Newport County",
@@ -5038,78 +4990,6 @@
    "name": "National League",
    "country": "England",
    "results": [
-    {
-     "id": "s-8epgz3hlblg56a7nqu6or3klw",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Fylde",
-     "a": "Hartlepool United",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "id": "s-8f10gr2e6gimejizolrrj7uok",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Altrincham",
-     "a": "Kidderminster Harriers",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "id": "s-8fcl3lrw4l730y3yafdrom80k",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Boston United",
-     "a": "Gateshead",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "id": "s-8fo63ba4hjtyvehogo1lmd8gk",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Halifax Town",
-     "a": "Barrow",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "id": "s-8fzs8a9jqcpmsw2z35g3zzy1g",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Hornchurch",
-     "a": "Yeovil Town",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "id": "s-8gbavj1m3bo6ajdrctd1q582c",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Tamworth",
-     "a": "Scunthorpe United",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "id": "s-8gmudaocyg74coymdg6ltatqs",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Wealdstone",
-     "a": "Solihull Moors",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "id": "s-8gyfbmoj4exk5w06xxraye42c",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Woking",
-     "a": "Boreham Wood",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "id": "s-8ha40vtr30vhw19l9jolxlij8",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Worthing",
-     "a": "Southend United",
-     "hs": 3,
-     "as": 3
-    },
     {
      "id": "s-8hlmu7y6w3qp9bxw5qg6ru4no",
      "ko": "2026-10-28T19:45:00Z",
@@ -6475,86 +6355,6 @@
    "name": "National League North / South",
    "country": "England",
    "results": [
-    {
-     "id": "s-to1nh6haw9wqvj6m06kzrhuc",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Bedford Town",
-     "a": "Hednesford Town",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "id": "s-tzcy01351tvfl67ezl0ctq8k",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Buxton",
-     "a": "Harborough Town",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "id": "s-ub3kdpa02tqi5co5tygqf5zo",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Chester",
-     "a": "Marine",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "id": "s-uy4ir4u5c5zxnole4v5b6mfo",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Hereford",
-     "a": "AFC Telford United",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "id": "s-v9foluky2jewzluh10sl8yl0",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Morecambe",
-     "a": "Darlington",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "id": "s-vkod361mxxl534fful4ej3f8",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Oxford City",
-     "a": "Merthyr Town",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "id": "s-vvz0x0yqoihqe5fm2zicnw2c",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Radcliffe",
-     "a": "Chorley",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "id": "s-wiyltof1t0z0bkg2b5fy10d0",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Spalding United",
-     "a": "Brackley Town",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "id": "s-wu74lb4033ugua8s20yipixg",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Spennymoor Town",
-     "a": "South Shields",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "id": "s-x5fhn1cot9pn5nt2w5bkqgic",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Worksop Town",
-     "a": "King's Lynn Town",
-     "hs": 5,
-     "as": 0
-    },
     {
      "id": "s-10anoefuzw5gvkn75pn3bbl04",
      "ko": "2026-10-31T15:00:00Z",
@@ -8712,14 +8512,6 @@
    "country": "Scotland",
    "results": [
     {
-     "id": "s-2z1tbzh24plyyzb9hq5d3avpw",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Stenhousemuir",
-     "a": "Dunfermline Athletic",
-     "hs": 0,
-     "as": 1
-    },
-    {
      "id": "s-354a9xvk3q0bpam0jthy41mvo",
      "ko": "2026-10-30T19:30:00Z",
      "h": "Stenhousemuir",
@@ -9204,14 +8996,6 @@
    "name": "Scottish League One",
    "country": "Scotland",
    "results": [
-    {
-     "id": "s-30k0d7rv6qk9vx711zykzs74k",
-     "ko": "2026-10-27T19:45:00Z",
-     "h": "Ross County",
-     "a": "Hamilton Academical",
-     "hs": 1,
-     "as": 1
-    },
     {
      "id": "s-39wmiwwu8henfokbxf8mkgnbo",
      "ko": "2026-10-31T15:00:00Z",
