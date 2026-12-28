@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:30:21.519Z",
+ "generatedAt": "2026-12-28T22:50:14.440Z",
  "today": "2026-12-28",
  "failed": [],
  "leagues": [
@@ -5779,138 +5779,81 @@
      "a": "Sutton United",
      "hs": 3,
      "as": 0
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-9hrhebwzm13zxhaxje7y2hz4k",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Fylde",
      "a": "Gateshead",
-     "p": {
-      "pick": "H",
-      "gap": 11,
-      "pts": [
-       12,
-       1
-      ],
-      "bank": true
-     }
+     "hs": 2,
+     "as": 1
     },
     {
      "id": "s-9i37iccu8bc8lp93z52cwzxuc",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Altrincham",
      "a": "Barrow",
-     "p": {
-      "pick": "H",
-      "gap": 2.25,
-      "pts": [
-       5.25,
-       3
-      ]
-     }
+     "hs": 1,
+     "as": 1
     },
     {
      "id": "s-9irbi0b0ht609o4okkuut91qs",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Carlisle United",
      "a": "Hartlepool United",
-     "p": {
-      "pick": "H",
-      "gap": 8.5,
-      "pts": [
-       10.5,
-       2
-      ],
-      "bank": true
-     }
+     "hs": 1,
+     "as": 2
     },
     {
      "id": "s-9j31ju85adhejh9nczrqvo4yc",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Halifax Town",
      "a": "Scunthorpe United",
-     "p": {
-      "pick": "H",
-      "gap": 10.75,
-      "pts": [
-       11.75,
-       1
-      ],
-      "bank": true
-     }
+     "hs": 1,
+     "as": 2
     },
     {
      "id": "s-9jqa3h1wxj6nc5r9mewga58us",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Hornchurch",
      "a": "Boreham Wood",
-     "p": {
-      "pick": "A",
-      "gap": 4.75,
-      "pts": [
-       4,
-       8.75
-      ]
-     }
+     "hs": 0,
+     "as": 3
     },
     {
      "id": "s-9k1y6r8kezq03abf35rbx2uxg",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Sutton United",
      "a": "Southend United",
-     "p": {
-      "pick": "A",
-      "gap": 4,
-      "pts": [
-       3,
-       7
-      ]
-     }
+     "hs": 0,
+     "as": 3
     },
     {
      "id": "s-9kdpj8dic5ts8n7li4gm0x9g4",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Tamworth",
      "a": "Kidderminster Harriers",
-     "p": {
-      "pick": "A",
-      "gap": 0.75,
-      "pts": [
-       3,
-       3.75
-      ]
-     }
+     "hs": 2,
+     "as": 6
     },
     {
      "id": "s-9l1138g45t7119lrd8lu129lg",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Woking",
      "a": "Yeovil Town",
-     "p": {
-      "pick": "H",
-      "gap": 0.75,
-      "pts": [
-       6,
-       5.25
-      ]
-     }
+     "hs": 2,
+     "as": 1
     },
     {
      "id": "s-9lcs6dydl0qubqoqtj0kt2rro",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Worthing",
      "a": "Aldershot Town",
-     "p": {
-      "pick": "H",
-      "gap": 5.25,
-      "pts": [
-       7.25,
-       2
-      ]
-     }
-    },
+     "hs": 3,
+     "as": 1
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-9jemkb99lbwq4pcafytkugjro",
      "ko": "2026-12-29T19:00:00Z",
@@ -5960,10 +5903,10 @@
      "a": "Aldershot Town",
      "p": {
       "pick": "H",
-      "gap": 1.5,
+      "gap": 2.5,
       "pts": [
        4,
-       2.5
+       1.5
       ]
      }
     },
@@ -5974,9 +5917,9 @@
      "a": "Boreham Wood",
      "p": {
       "pick": "A",
-      "gap": 1.25,
+      "gap": 0.25,
       "pts": [
-       5,
+       6,
        6.25
       ]
      }
@@ -5988,10 +5931,10 @@
      "a": "Yeovil Town",
      "p": {
       "pick": "H",
-      "gap": 1.25,
+      "gap": 2.5,
       "pts": [
        5,
-       3.75
+       2.5
       ]
      }
     },
@@ -6030,11 +5973,11 @@
      "h": "Halifax Town",
      "a": "Southend United",
      "p": {
-      "pick": "H",
-      "gap": 1.25,
+      "pick": "A",
+      "gap": 0.5,
       "pts": [
-       6,
-       4.75
+       5,
+       5.5
       ]
      }
     },
@@ -6045,10 +5988,10 @@
      "a": "Barrow",
      "p": {
       "pick": "H",
-      "gap": 1,
+      "gap": 0.75,
       "pts": [
        6,
-       5
+       5.25
       ]
      }
     },
@@ -6058,11 +6001,11 @@
      "h": "Hornchurch",
      "a": "Hartlepool United",
      "p": {
-      "pick": "H",
-      "gap": 1.75,
+      "pick": "A",
+      "gap": 1,
       "pts": [
-       4,
-       2.25
+       3,
+       4
       ]
      }
     },
@@ -6103,8 +6046,8 @@
       "pick": "H",
       "gap": 9.5,
       "pts": [
-       10.5,
-       1
+       11.5,
+       2
       ],
       "bank": true
      }
@@ -6118,8 +6061,8 @@
       "pick": "H",
       "gap": 5.5,
       "pts": [
-       7.5,
-       2
+       8.5,
+       3
       ]
      }
     },
@@ -6130,10 +6073,10 @@
      "a": "Forest Green Rovers",
      "p": {
       "pick": "A",
-      "gap": 2.75,
+      "gap": 1,
       "pts": [
-       4,
-       6.75
+       5,
+       6
       ]
      }
     },
@@ -6143,10 +6086,10 @@
      "h": "Halifax Town",
      "a": "Carlisle United",
      "p": {
-      "pick": "H",
+      "pick": "A",
       "gap": 0.5,
       "pts": [
-       6,
+       5,
        5.5
       ]
      }
@@ -6158,9 +6101,9 @@
      "a": "Sutton United",
      "p": {
       "pick": "H",
-      "gap": 5.25,
+      "gap": 4.25,
       "pts": [
-       5.25,
+       4.25,
        0
       ]
      }
@@ -6172,10 +6115,10 @@
      "a": "Woking",
      "p": {
       "pick": "H",
-      "gap": 7.75,
+      "gap": 6.75,
       "pts": [
        10.75,
-       3
+       4
       ]
      }
     },
@@ -6188,8 +6131,8 @@
       "pick": "H",
       "gap": 0.75,
       "pts": [
-       5,
-       4.25
+       6,
+       5.25
       ]
      }
     },
@@ -6242,10 +6185,10 @@
      "a": "Altrincham",
      "p": {
       "pick": "H",
-      "gap": 0.5,
+      "gap": 2,
       "pts": [
-       5,
-       4.5
+       6,
+       4
       ]
      }
     },
@@ -6256,10 +6199,10 @@
      "a": "Tamworth",
      "p": {
       "pick": "H",
-      "gap": 2.25,
+      "gap": 4,
       "pts": [
-       4,
-       1.75
+       5,
+       1
       ]
      }
     },
@@ -6284,10 +6227,10 @@
      "a": "Worthing",
      "p": {
       "pick": "H",
-      "gap": 5.5,
+      "gap": 4.5,
       "pts": [
        7.5,
-       2
+       3
       ]
      }
     },
@@ -6300,8 +6243,8 @@
       "pick": "H",
       "gap": 8.25,
       "pts": [
-       9.25,
-       1
+       8.25,
+       0
       ],
       "bank": true
      }
@@ -7224,163 +7167,97 @@
      "a": "Hednesford Town",
      "hs": 2,
      "as": 3
-    }
-   ],
-   "fixtures": [
+    },
     {
      "id": "s-1vjqx1q9nogqtdnjesjptzl04",
      "ko": "2026-12-28T15:00:00Z",
      "h": "AFC Telford United",
      "a": "Macclesfield",
-     "p": {
-      "pick": "H",
-      "gap": 3.25,
-      "pts": [
-       5,
-       1.75
-      ]
-     }
+     "hs": 0,
+     "as": 3
     },
     {
      "id": "s-1vv13mgxjdnaa20nqxn6ra784",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Bedford Town",
      "a": "King's Lynn Town",
-     "p": {
-      "pick": "A",
-      "gap": 0.25,
-      "pts": [
-       3,
-       3.25
-      ]
-     }
+     "hs": 1,
+     "as": 2
     },
     {
      "id": "s-1w67hbvec784lsf906ztyifpw",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Buxton",
      "a": "Radcliffe",
-     "p": {
-      "pick": "H",
-      "gap": 5.75,
-      "pts": [
-       7.75,
-       2
-      ]
-     }
+     "hs": 2,
+     "as": 3
     },
     {
      "id": "s-1wicgjzr0blwtpw88q7hkbr4k",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Hednesford Town",
      "a": "Chorley",
-     "p": {
-      "pick": "H",
-      "gap": 6.75,
-      "pts": [
-       8.75,
-       2
-      ]
-     }
+     "hs": 1,
+     "as": 1
     },
     {
      "id": "s-1wtlctgr98rrdwra135o39250",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Merthyr Town",
      "a": "Brackley Town",
-     "p": {
-      "pick": "A",
-      "gap": 0.5,
-      "pts": [
-       3,
-       3.5
-      ]
-     }
+     "hs": 1,
+     "as": 2
     },
     {
      "id": "s-1x4qwptza7qyqw945fgyq2nmc",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Morecambe",
      "a": "Marine",
-     "p": {
-      "pick": "H",
-      "gap": 4,
-      "pts": [
-       6,
-       2
-      ]
-     }
+     "hs": 3,
+     "as": 3
     },
     {
      "id": "s-1xg1meh58t2qa6dn22843aadw",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Oxford City",
      "a": "Hereford",
-     "p": {
-      "pick": "H",
-      "gap": 2,
-      "pts": [
-       6,
-       4
-      ]
-     }
+     "hs": 4,
+     "as": 1
     },
     {
      "id": "s-1xrcfphl0ouky0lgzypo3u4no",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Scarborough Athletic",
      "a": "Worksop Town",
-     "p": {
-      "pick": "H",
-      "gap": 1.25,
-      "pts": [
-       5,
-       3.75
-      ]
-     }
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "s-1ydwxbmxdvaegu4rq3vg9iiac",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Southport",
      "a": "Chester",
-     "p": {
-      "pick": "A",
-      "gap": 5,
-      "pts": [
-       4,
-       9
-      ]
-     }
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "s-1yp7mkpcwalf8etisrvp8qqs4",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Spalding United",
      "a": "Harborough Town",
-     "p": {
-      "pick": "H",
-      "gap": 5.5,
-      "pts": [
-       5.5,
-       0
-      ]
-     }
+     "hs": 2,
+     "as": 0
     },
     {
      "id": "s-1z0h80cu1esm5q48yz0hxekus",
      "ko": "2026-12-28T15:00:00Z",
      "h": "Spennymoor Town",
      "a": "Hebburn Town",
-     "p": {
-      "pick": "H",
-      "gap": 1.75,
-      "pts": [
-       4,
-       2.25
-      ]
-     }
-    },
+     "hs": 1,
+     "as": 0
+    }
+   ],
+   "fixtures": [
     {
      "id": "s-1y2pfsti7qlqauc5kdncrpvdg",
      "ko": "2026-12-29T19:45:00Z",
@@ -7403,10 +7280,10 @@
      "a": "Marine",
      "p": {
       "pick": "H",
-      "gap": 4,
+      "gap": 4.75,
       "pts": [
-       6,
-       2
+       5.75,
+       1
       ]
      }
     },
@@ -7416,11 +7293,11 @@
      "h": "Bedford Town",
      "a": "Brackley Town",
      "p": {
-      "pick": "D",
-      "gap": 0,
+      "pick": "A",
+      "gap": 0.75,
       "pts": [
        3,
-       3
+       3.75
       ]
      }
     },
@@ -7445,10 +7322,10 @@
      "a": "Macclesfield",
      "p": {
       "pick": "H",
-      "gap": 6,
+      "gap": 4.5,
       "pts": [
-       7,
-       1
+       6.5,
+       2
       ]
      }
     },
@@ -7473,9 +7350,9 @@
      "a": "Hebburn Town",
      "p": {
       "pick": "H",
-      "gap": 8,
+      "gap": 8.25,
       "pts": [
-       8,
+       8.25,
        0
       ],
       "bank": true
@@ -7490,8 +7367,8 @@
       "pick": "H",
       "gap": 6.5,
       "pts": [
-       7.5,
-       1
+       8.5,
+       2
       ]
      }
     },
@@ -7502,10 +7379,10 @@
      "a": "Chester",
      "p": {
       "pick": "A",
-      "gap": 1.5,
+      "gap": 2.25,
       "pts": [
        5,
-       6.5
+       7.25
       ]
      }
     },
@@ -7516,10 +7393,10 @@
      "a": "Radcliffe",
      "p": {
       "pick": "H",
-      "gap": 10.25,
+      "gap": 8.5,
       "pts": [
-       12.25,
-       2
+       11.5,
+       3
       ],
       "bank": true
      }
@@ -7531,10 +7408,10 @@
      "a": "Chorley",
      "p": {
       "pick": "A",
-      "gap": 2,
+      "gap": 1.25,
       "pts": [
        4,
-       6
+       5.25
       ]
      }
     },
@@ -7544,11 +7421,11 @@
      "h": "Spalding United",
      "a": "Hereford",
      "p": {
-      "pick": "A",
-      "gap": 2.75,
+      "pick": "D",
+      "gap": 0,
       "pts": [
-       4,
-       6.75
+       5,
+       5
       ]
      }
     },
@@ -7573,10 +7450,10 @@
      "a": "Hednesford Town",
      "p": {
       "pick": "A",
-      "gap": 1.25,
+      "gap": 0.75,
       "pts": [
        5,
-       6.25
+       5.75
       ]
      }
     },
@@ -7602,9 +7479,9 @@
      "a": "Bedford Town",
      "p": {
       "pick": "H",
-      "gap": 6.5,
+      "gap": 5.75,
       "pts": [
-       6.5,
+       5.75,
        0
       ]
      }
@@ -7643,11 +7520,11 @@
      "h": "Hebburn Town",
      "a": "Spalding United",
      "p": {
-      "pick": "H",
-      "gap": 0.5,
+      "pick": "A",
+      "gap": 1.25,
       "pts": [
        3,
-       2.5
+       4.25
       ]
      }
     },
@@ -7658,9 +7535,9 @@
      "a": "Morecambe",
      "p": {
       "pick": "H",
-      "gap": 6.25,
+      "gap": 5,
       "pts": [
-       8.25,
+       7,
        2
       ]
      }
@@ -7672,11 +7549,12 @@
      "a": "Merthyr Town",
      "p": {
       "pick": "H",
-      "gap": 6.75,
+      "gap": 8.5,
       "pts": [
-       6.75,
+       8.5,
        0
-      ]
+      ],
+      "bank": true
      }
     },
     {
@@ -7688,8 +7566,8 @@
       "pick": "H",
       "gap": 0.5,
       "pts": [
-       4,
-       3.5
+       5,
+       4.5
       ]
      }
     },
@@ -7700,9 +7578,9 @@
      "a": "Scarborough Athletic",
      "p": {
       "pick": "H",
-      "gap": 4.5,
+      "gap": 3.75,
       "pts": [
-       6.5,
+       5.75,
        2
       ]
      }
@@ -7714,9 +7592,9 @@
      "a": "Southport",
      "p": {
       "pick": "H",
-      "gap": 5.75,
+      "gap": 7.5,
       "pts": [
-       6.75,
+       8.5,
        1
       ]
      }
@@ -7728,10 +7606,10 @@
      "a": "Buxton",
      "p": {
       "pick": "H",
-      "gap": 2.75,
+      "gap": 3.5,
       "pts": [
-       5,
-       2.25
+       5.5,
+       2
       ]
      }
     }
