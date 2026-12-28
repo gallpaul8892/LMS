@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T22:48:35.702Z",
- "today": "2026-12-27",
+ "generatedAt": "2026-12-28T07:30:21.519Z",
+ "today": "2026-12-28",
  "failed": [],
  "leagues": [
   {
@@ -4973,30 +4973,6 @@
    "country": "England",
    "results": [
     {
-     "id": "s-8hlmu7y6w3qp9bxw5qg6ru4no",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Carlisle United",
-     "a": "Harrogate Town",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "id": "s-8hx591bga97b0n09xtw3ce4gk",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Forest Green Rovers",
-     "a": "Eastleigh",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "id": "s-8i8nb2g5l3xzrera3j29h91qs",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Sutton United",
-     "a": "Aldershot Town",
-     "hs": 2,
-     "as": 0
-    },
-    {
      "id": "s-8ik9w7ah539lmbluqfsxhohzo",
      "ko": "2026-10-30T19:45:00Z",
      "h": "Fylde",
@@ -7766,54 +7742,6 @@
    "name": "Scottish Premiership",
    "country": "Scotland",
    "results": [
-    {
-     "id": "s-26o0dbdvvl20qlerfsq32i7tg",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Aberdeen",
-     "a": "Falkirk",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "id": "s-270nf05k9zda73jb9etiandhw",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Celtic",
-     "a": "Dundee United",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "id": "s-27cxuso4y4zyq8cm4crgo3uok",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "Dundee",
-     "a": "Kilmarnock",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "id": "s-281pmail3bhp9rhrmgqjpczys",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "St. Johnstone",
-     "a": "Motherwell",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "id": "s-28e5z7slw1tf83n75165gyyac",
-     "ko": "2026-10-28T19:45:00Z",
-     "h": "St. Mirren",
-     "a": "Hibernian",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "id": "s-27pcd3gp42qvodkfm46uwcpw4",
-     "ko": "2026-10-28T20:00:00Z",
-     "h": "Heart of Midlothian",
-     "a": "Rangers",
-     "hs": 2,
-     "as": 2
-    },
     {
      "id": "s-29s6k3fjn5h9pypmhop7n36dw",
      "ko": "2026-10-31T15:00:00Z",
