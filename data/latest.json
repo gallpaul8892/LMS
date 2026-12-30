@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T22:49:02.689Z",
- "today": "2026-12-29",
+ "generatedAt": "2026-12-30T07:27:35.021Z",
+ "today": "2026-12-30",
  "failed": [],
  "leagues": [
   {
@@ -1143,14 +1143,6 @@
    "name": "Championship",
    "country": "England",
    "results": [
-    {
-     "id": "s-1rjosjniba1oou9wkuj9m0oic",
-     "ko": "2026-10-30T20:00:00Z",
-     "h": "Sheffield United",
-     "a": "Wrexham",
-     "hs": 1,
-     "as": 0
-    },
     {
      "id": "s-1q9qlzon16eh3rdnxn2jxw9p0",
      "ko": "2026-10-31T12:30:00Z",
@@ -3615,14 +3607,6 @@
    "country": "England",
    "results": [
     {
-     "id": "s-1y9agp9ut998xes3f53brzjtg",
-     "ko": "2026-10-30T19:45:00Z",
-     "h": "Newport County",
-     "a": "Chesterfield",
-     "hs": 4,
-     "as": 1
-    },
-    {
      "id": "s-1xx7lbfdsl5h9abu920a0duz8",
      "ko": "2026-10-31T12:30:00Z",
      "h": "Grimsby Town",
@@ -4736,14 +4720,6 @@
    "name": "National League",
    "country": "England",
    "results": [
-    {
-     "id": "s-8ik9w7ah539lmbluqfsxhohzo",
-     "ko": "2026-10-30T19:45:00Z",
-     "h": "Fylde",
-     "a": "Hornchurch",
-     "hs": 3,
-     "as": 1
-    },
     {
      "id": "s-8ki8zvnn7frfzn7cvw6fyd7o4",
      "ko": "2026-10-31T12:30:00Z",
@@ -8107,6 +8083,35 @@
        6.25
       ]
      }
+    },
+    {
+     "id": "s-2l8os6ykmhdmmdalz1ql8bthw",
+     "ko": "2027-01-13T19:45:00Z",
+     "h": "Celtic",
+     "a": "Hibernian",
+     "p": {
+      "pick": "H",
+      "gap": 11.5,
+      "pts": [
+       12.5,
+       1
+      ],
+      "bank": true
+     }
+    },
+    {
+     "id": "s-2myzpm6qf07q494bczkoq02dw",
+     "ko": "2027-01-13T20:00:00Z",
+     "h": "St. Johnstone",
+     "a": "Rangers",
+     "p": {
+      "pick": "A",
+      "gap": 7.75,
+      "pts": [
+       4,
+       11.75
+      ]
+     }
     }
    ]
   },
@@ -8115,14 +8120,6 @@
    "name": "Scottish Championship",
    "country": "Scotland",
    "results": [
-    {
-     "id": "s-354a9xvk3q0bpam0jthy41mvo",
-     "ko": "2026-10-30T19:30:00Z",
-     "h": "Stenhousemuir",
-     "a": "Livingston",
-     "hs": 0,
-     "as": 3
-    },
     {
      "id": "s-33wocsclt9ddfews54juu7q50",
      "ko": "2026-10-31T15:00:00Z",
