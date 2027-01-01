@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T22:48:52.403Z",
- "today": "2026-12-31",
+ "generatedAt": "2027-01-01T07:27:27.972Z",
+ "today": "2027-01-01",
  "failed": [],
  "leagues": [
   {
@@ -8,14 +8,6 @@
    "name": "Premier League",
    "country": "England",
    "results": [
-    {
-     "id": "s-4puow2c0vlsgh93x62dhbymms",
-     "ko": "2026-11-01T16:30:00Z",
-     "h": "Liverpool",
-     "a": "Arsenal",
-     "hs": 0,
-     "as": 1
-    },
     {
      "id": "s-4qjixhdd2f9gezkf1h74ret5g",
      "ko": "2026-11-02T20:00:00Z",
@@ -2263,6 +2255,20 @@
        6
       ]
      }
+    },
+    {
+     "id": "s-36y4yzwcyftpbf2urrqdikpw4",
+     "ko": "2027-01-15T20:00:00Z",
+     "h": "West Ham United",
+     "a": "Swansea City",
+     "p": {
+      "pick": "H",
+      "gap": 6.25,
+      "pts": [
+       6.25,
+       0
+      ]
+     }
     }
    ]
   },
@@ -2271,14 +2277,6 @@
    "name": "League One",
    "country": "England",
    "results": [
-    {
-     "id": "s-1wgmp4lk1y8bqacmbv2g2znys",
-     "ko": "2026-11-01T14:00:00Z",
-     "h": "Sheffield Wednesday",
-     "a": "Blackpool",
-     "hs": 1,
-     "as": 1
-    },
     {
      "id": "s-17ozn7pjccghib9hzarfa7zmc",
      "ko": "2026-11-03T19:45:00Z",
@@ -6851,14 +6849,6 @@
    "name": "Scottish Premiership",
    "country": "Scotland",
    "results": [
-    {
-     "id": "s-29336am6lpge6wg5cx2wwt6hg",
-     "ko": "2026-11-01T13:00:00Z",
-     "h": "Falkirk",
-     "a": "Celtic",
-     "hs": 2,
-     "as": 0
-    },
     {
      "id": "s-2bipgabla4yqpxx6b0yogtslw",
      "ko": "2026-11-07T15:00:00Z",
